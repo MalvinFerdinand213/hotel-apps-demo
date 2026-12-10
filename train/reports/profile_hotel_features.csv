@@ -1,0 +1,713 @@
+place_id,hotel_name,tier,region,n,Keramahan staf,Kebersihan,Keluhan kebersihan,Kamar dan tempat tidur,Kamar mandi dan air,Kolam dan fasilitas luar,Sarapan dan makanan,Lokasi dan akses,Harga dan nilai,Pemandangan dan suasana,Kebisingan
+ChIJ-3LGN8hB0i0RgO034qtmCkw,Suwardika homestay & dormitory,1,bali,5,0.2,0.4,0.0,0.4,0.2,0.0,0.4,0.2,0.2,0.4,0.0
+ChIJ-4MEDQ0y0i0RLbDNiOBu_wY,Villa Rumah Pantai Bali,3,bali,11,0.6364,0.1818,0.0909,0.2727,0.0,0.5455,0.3636,0.0,0.0909,0.3636,0.0909
+ChIJ-SVIrcjzaS4RdOz-C8mpfbI,ARTOTEL Casa Kuningan,4,jakarta,20,0.6,0.25,0.0,0.55,0.15,0.3,0.7,0.35,0.25,0.35,0.25
+ChIJ-TgTOJ490i0R0Q5zq_HrIvI,Bhuwana Ubud Hotel,4,bali,20,0.55,0.35,0.05,0.5,0.1,0.2,0.2,0.15,0.2,0.4,0.0
+ChIJ-UFFw3TuaS4Rbxfg9Ug7bvI,Hotel House Of Eva,2,jakarta,8,0.0,0.125,0.0,0.875,0.25,0.375,0.0,0.75,0.25,0.0,0.0
+ChIJ-V_7P6fxaS4RGzPb7WOxaLU,Dwijaya House,4,jakarta,20,0.75,0.55,0.05,0.75,0.1,0.5,0.25,0.55,0.3,0.25,0.05
+ChIJ-YnAy6T2aS4RpChbK0TKU5Q,RedDoorz near Palmerah Station,2,jakarta,10,0.4,0.6,0.2,0.6,0.3,0.1,0.1,0.2,0.4,0.0,0.0
+ChIJ-yWdcHz_zS0RpfO3AQre5rE,Bali Marina Villas,4,bali,11,0.8182,0.2727,0.0,0.4545,0.1818,0.7273,0.6364,0.1818,0.1818,0.5455,0.0909
+ChIJ01U_SAL0aS4Rmq-F7Oyq-3Q,Grand Sahid Jaya,5,jakarta,13,0.6154,0.1538,0.4615,0.9231,0.2308,0.1538,0.4615,0.3077,0.0769,0.0769,0.1538
+ChIJ01m4XCv_zS0RNYu90ByiNoI,Fishermans Guesthouse,2,bali,8,0.5,0.25,0.0,0.25,0.125,0.0,0.625,0.0,0.25,0.375,0.0
+ChIJ05wy3Ec90i0RKqesMVPgaIk,villa Taman Bintang,4,bali,8,0.625,0.125,0.0,0.625,0.125,0.375,0.25,0.5,0.125,0.125,0.0
+ChIJ08JGd_0h0i0RAT-4TS4ZTuA,"Buahan, a Banyan Tree Escape",5,bali,20,0.75,0.05,0.0,0.2,0.0,0.55,0.75,0.1,0.1,0.5,0.0
+ChIJ0VP9gEsk0i0RS_ODrTs1e7M,Campuhan Guesthouse,3,bali,17,0.7647,0.5294,0.0,0.4706,0.1176,0.5294,0.5882,0.2941,0.2941,0.6471,0.0
+ChIJ0VwKX_Fu0S0RBphlQZpzc8c,Doubleyou Homestay Pemuteran,1,bali,17,0.4706,0.2353,0.0,0.4118,0.2941,0.5294,0.1176,0.0588,0.0588,0.2353,0.0
+ChIJ0W1Ce8_1aS4R_6NW9DWOt5E,Hotel Antara,3,jakarta,20,0.6,0.4,0.4,0.85,0.6,0.15,0.5,0.7,0.65,0.05,0.15
+ChIJ0X1Qb5nxaS4RxDS2DeM13Js,FLAT06 Bed & Breakfast Hotel,1,jakarta,5,0.2,0.4,0.0,0.6,0.2,0.0,0.4,0.4,0.2,0.0,0.0
+ChIJ0Z_80lz0aS4REM5h4S7fjXM,House Of Livina,2,jakarta,7,0.4286,0.1429,0.1429,0.2857,0.1429,0.0,0.2857,0.4286,0.2857,0.0,0.1429
+ChIJ0at0e65t0i0Re3iZ8xfR8-g,Lumbung Bali Huts,3,bali,11,0.6364,0.2727,0.0,0.3636,0.1818,0.1818,0.6364,0.1818,0.0909,0.3636,0.0909
+ChIJ0dNw1OH1aS4R7UvwUjoBgP0,Gracelil Mulia Abadi. PT ( My Hotel ),2,jakarta,6,0.1667,0.5,0.0,0.6667,0.3333,0.0,0.3333,0.8333,0.1667,0.0,0.0
+ChIJ0fOvbpn3aS4RqXHPoXR0wGU,Cove Senja,2,jakarta,10,0.3,0.6,0.0,0.7,0.4,0.3,0.3,0.6,0.4,0.0,0.0
+ChIJ0w6gq0Bz0i0RyZdIFrPfFiY,VnS Beachfront Guesthouse,4,bali,14,0.7857,0.2857,0.0,0.7143,0.1429,0.0,0.6429,0.2857,0.2857,0.6429,0.0
+ChIJ0w8SZP7zaS4RT38icbD0EOA,Ascott Sudirman Jakarta,5,jakarta,11,0.8182,0.0909,0.0,0.2727,0.0909,0.2727,0.3636,0.3636,0.0909,0.1818,0.0
+ChIJ0xemf0Y90i0RIw-Hop1db2I,Ganesha Ubud Inn,1,bali,9,0.3333,0.2222,0.0,0.2222,0.1111,0.3333,0.2222,0.1111,0.0,0.5556,0.0
+ChIJ1-RmM7v2aS4RubGQaA7R51I,LeGreen Suite Senayan,2,jakarta,13,0.3846,0.2308,0.2308,0.6923,0.2308,0.0769,0.5385,0.6923,0.4615,0.0769,0.2308
+ChIJ13VsDMTV0y0RMaXk_WfV8mQ,The Asri Villas,4,bali,20,0.65,0.15,0.0,0.3,0.15,0.55,0.3,0.1,0.1,0.5,0.1
+ChIJ15YVVdgh0i0Rg8TQj-IoJy0,Nag Shampa Private Estate,5,bali,10,0.6,0.0,0.0,0.1,0.0,0.3,0.1,0.1,0.0,0.2,0.0
+ChIJ179VOiH0aS4ROuNLFVIuRhQ,Thamrin Condotel,2,jakarta,18,0.3333,0.1667,0.1111,0.3889,0.1667,0.3333,0.0556,0.5556,0.3889,0.0,0.0
+ChIJ197R4dvx0S0RlOV8oR7C2K8,Belvilla 93573 Alam Volcano,4,bali,7,0.2857,0.2857,0.1429,0.2857,0.2857,0.1429,0.2857,0.1429,0.1429,0.1429,0.0
+ChIJ19JCpf2a0S0RrUHbxWiXyeY,Puri Mandhara,1,bali,20,0.45,0.6,0.1,0.65,0.2,0.05,0.15,0.35,0.4,0.45,0.0
+ChIJ1ReYinc90i0ROUT8xcVNGrs,Baruna Guest House,1,bali,7,0.5714,0.0,0.0,0.4286,0.0,0.0,0.1429,0.1429,0.1429,0.2857,0.0
+ChIJ1VzhrRb1aS4RW1qk-bIW0vs,ASHLEY NEWAIR Menteng,4,jakarta,16,0.9375,0.5,0.0,0.3125,0.0,0.25,0.0625,0.25,0.0,0.0625,0.0
+ChIJ1XT930ZF0i0R803Agkz6N-8,Romeo Beachfront Bungalow,3,bali,5,0.4,0.2,0.0,0.4,0.0,0.2,0.2,0.0,0.2,0.6,0.0
+ChIJ1_gfZWE_0i0RoicZgZcehxs,Hotel Candra Adigraha,2,bali,16,0.25,0.125,0.125,0.4375,0.375,0.0625,0.1875,0.4375,0.1875,0.0625,0.0
+ChIJ216HlEEi0i0RpKIT-vtbQpM,Samsara Ubud,5,bali,20,0.5,0.1,0.05,0.15,0.1,0.45,0.45,0.15,0.05,0.5,0.05
+ChIJ23KZfeL1aS4R3LtMDzQ53Zo,"Urban Casa Kota Mangga Besar Hotel, Jakarta",2,jakarta,9,0.4444,0.3333,0.2222,0.6667,0.4444,0.0,0.2222,0.2222,0.7778,0.0,0.2222
+ChIJ2RupkZD20S0RHY-epgHXLds,Batur Sunrise Guest House,3,bali,11,0.5455,0.1818,0.0909,0.7273,0.1818,0.2727,0.4545,0.0,0.1818,0.3636,0.0
+ChIJ2Xb5IwA50i0Rns-q088deYc,Casa Verde Guest House,3,bali,20,0.6,0.6,0.0,0.5,0.15,0.45,0.4,0.4,0.3,0.35,0.0
+ChIJ2Xrgc-L1aS4RAE_nP0kn85I,Orienchi House,1,jakarta,10,0.6,0.2,0.2,0.7,0.3,0.1,0.1,0.5,0.5,0.1,0.0
+ChIJ2Zt2h-T1aS4RjQFdmyu7JB8,Ow! Hotel Boutique,3,jakarta,14,0.4286,0.4286,0.0,0.7857,0.1429,0.0,0.0714,0.4286,0.1429,0.1429,0.0714
+ChIJ2dQtE_fzaS4RlSBajArpMOI,RedDoorz Plus near Kemang Raya,3,jakarta,6,0.3333,0.3333,0.0,0.6667,0.1667,0.6667,0.5,0.5,0.1667,0.3333,0.1667
+ChIJ2eBfPkBF0i0RwI8_nxZcFPM,Uluwatu Sunset Hills,4,bali,20,0.65,0.2,0.0,0.65,0.0,0.7,0.6,0.25,0.1,0.8,0.0
+ChIJ2zV-Ccz1aS4RWwlaMym3AnM,Hotel Borobudur Jakarta,5,jakarta,9,0.4444,0.1111,0.0,0.7778,0.2222,0.4444,0.4444,0.3333,0.1111,0.3333,0.0
+ChIJ3-R1AixD0i0RHYkIPOgXP0I,Ulu Segara Luxury Suites & Villas,5,bali,20,0.35,0.2,0.1,0.85,0.0,0.25,0.3,0.2,0.1,0.7,0.1
+ChIJ3-pUJr_20S0Rq4g_Z7fRFo8,Kintamani Hotel,4,bali,20,0.3,0.25,0.0,0.2,0.55,0.35,0.2,0.3,0.2,0.5,0.0
+ChIJ30iXR2T10S0RA05xeMHglBo,Pramana Zahill Kintamani,4,bali,20,0.9,0.4,0.15,0.75,0.4,0.65,0.75,0.5,0.05,0.45,0.05
+ChIJ31yp5Oofai4RMxbN0SCVy-U,Permai Hotel,1,jakarta,5,0.6,0.4,0.0,0.6,0.2,0.2,0.2,0.2,0.4,0.2,0.0
+ChIJ3StCMHuG0S0RzALDkba1ZI8,Aditya Home Stay & Restaurant,1,bali,20,0.85,0.4,0.0,0.85,0.35,0.05,0.8,0.45,0.35,0.8,0.1
+ChIJ3UZAYBM90i0RbTDk08WEwpA,Bisma Sari Resort,3,bali,8,0.75,0.25,0.125,0.5,0.25,0.375,0.5,0.0,0.375,0.125,0.0
+ChIJ3VYyQ3b30S0ROGJpjCzAzec,TOTEME GLAMPING & HOT SPRINGS,4,bali,20,0.6,0.4,0.05,0.5,0.6,0.65,0.5,0.2,0.1,0.7,0.05
+ChIJ3WMwTbtB0i0RNLBrnWdVw4E,Puri Kutat Lestari,1,bali,7,0.5714,0.1429,0.0,0.1429,0.2857,0.4286,0.2857,0.2857,0.0,0.2857,0.0
+ChIJ3_IK1Qb2aS4RYo-lVok_S6E,Hotel Pintu Besar,2,jakarta,10,0.2,0.3,0.1,0.4,0.2,0.2,0.1,0.3,0.6,0.0,0.0
+ChIJ3a3QKWIA0i0RJTVvx1D70fs,Kputra Homestay,1,bali,6,0.6667,0.6667,0.1667,0.6667,0.5,0.1667,0.5,0.3333,0.5,0.1667,0.3333
+ChIJ3dINbKD3aS4RoKC5Z4BUt9w,House of Arsonia Orchid,3,jakarta,6,0.0,0.1667,0.0,0.1667,0.0,0.0,0.1667,0.5,0.1667,0.1667,0.0
+ChIJ3eTI85M90i0RP7aYn2eVj8I,Soulshine Bali,5,bali,20,0.75,0.15,0.05,0.5,0.2,0.5,0.65,0.1,0.05,0.45,0.05
+ChIJ3xGJ9Xf1aS4RRXor9xRnEq0,Airy Pangeran Jayakarta Empat Belas 23 Jakarta,2,jakarta,6,0.5,0.8333,0.3333,1.0,0.6667,0.0,0.0,1.0,0.3333,0.0,0.1667
+ChIJ3yCByWHxaS4R62pcRN6uru0,Goodrich Suites Jakarta,5,jakarta,16,0.75,0.125,0.0,0.4375,0.1875,0.1875,0.6875,0.1875,0.0625,0.125,0.0
+ChIJ3yvfMSH0aS4RCQsPU7EAc2s,Keraton at The Plaza,5,jakarta,17,0.5294,0.0588,0.0588,0.5294,0.2353,0.2941,0.4118,0.7059,0.1176,0.1176,0.0
+ChIJ4-_WkBRD0i0RhDpiOiM2S2U,Marriott’s Bali Nusa Dua Terrace,5,bali,20,0.65,0.2,0.05,0.5,0.15,0.65,0.2,0.35,0.15,0.35,0.0
+ChIJ40YksGw90i0Rr8W9ZXt8r44,Agung trisna bungalows & restaurant,1,bali,8,0.375,0.125,0.0,0.25,0.125,0.25,0.375,0.25,0.375,0.25,0.0
+ChIJ41CWakTxaS4R1egeBLYarNs,ibis Styles Jakarta Simatupang,3,jakarta,10,0.6,0.3,0.0,0.6,0.2,0.4,0.7,0.3,0.1,0.0,0.0
+ChIJ4QmmBNVb0i0RFwc-v2pMusY,The Pande Hill Homestay,1,bali,12,0.5,0.1667,0.1667,0.6667,0.3333,0.4167,0.5833,0.4167,0.3333,0.5,0.25
+ChIJ4S3GzLZG0i0RKiBKQTPVrQY,Rhadana Hotel,4,bali,20,0.75,0.55,0.05,0.8,0.2,0.45,0.85,0.5,0.3,0.2,0.05
+ChIJ4SU_aRM90i0R8F5lfbLPVcI,Puri Cantik Bungalow,2,bali,5,0.4,0.0,0.0,0.2,0.0,0.0,0.8,0.2,0.0,0.0,0.0
+ChIJ4SxVLg050i0R9WPjIvnm8pc,D'Tegale Homestay,1,bali,9,0.6667,0.2222,0.0,0.2222,0.3333,0.1111,0.4444,0.1111,0.0,0.3333,0.0
+ChIJ4UMbY0I_0i0RsV2P-rUArJI,Ananda Ubud Resort,4,bali,10,0.5,0.2,0.1,0.4,0.2,0.2,0.4,0.3,0.0,0.3,0.0
+ChIJ4WqrUSf2aS4RofpdL7qmyBI,Hariston Hotel & Suites,4,jakarta,20,0.55,0.25,0.15,0.85,0.3,0.5,0.9,0.6,0.2,0.25,0.1
+ChIJ4Xbper_zaS4RGXwLFraiy0o,Hotel Bidakara Jakarta,4,jakarta,20,0.55,0.45,0.0,0.85,0.1,0.55,0.7,0.4,0.05,0.0,0.0
+ChIJ4ZAcJGs90i0RdFN-LAniSI4,Arjuna Homestay Ubud,1,bali,15,0.4667,0.6,0.2667,0.6667,0.4667,0.0,0.6,0.6667,0.5333,0.1333,0.1333
+ChIJ4ZqIwFhb0i0RTRFC4RfBoRs,Lala Home Stay,1,bali,5,0.2,0.2,0.0,0.6,0.0,0.0,0.2,0.2,0.4,0.4,0.2
+ChIJ4a6QqahH0i0RUTcI_hsrqrg,Wirton Seminyak Hotel,1,bali,11,0.1818,0.3636,0.0,0.8182,0.1818,0.2727,0.1818,0.1818,0.3636,0.0,0.0
+ChIJ50HLg5X1aS4RpgLeCJIBGfQ,SENIOR LIVING CARE JAKARTA,1,jakarta,8,0.625,0.375,0.125,0.625,0.25,0.0,0.25,0.375,0.25,0.25,0.0
+ChIJ50s0zhr0aS4RnrBi51X8qXw,The St. Regis Jakarta,5,jakarta,20,0.7,0.15,0.0,0.55,0.3,0.3,0.7,0.4,0.15,0.15,0.0
+ChIJ55wsjO5a0i0RZOJ61az2O1E,The edge,5,bali,20,0.4,0.1,0.05,0.15,0.05,0.6,0.6,0.15,0.35,0.6,0.0
+ChIJ57N5FHuG0S0RF4rIBGEorCQ,Aris Homestay and Warung Made,1,bali,11,0.7273,0.3636,0.0,0.5455,0.0909,0.0,0.8182,0.2727,0.0909,0.6364,0.0
+ChIJ5Q6H7gT1aS4RsioZEDwIJSk,Arcadia Mangga Dua by Horison,4,jakarta,20,0.55,0.2,0.3,0.55,0.1,0.0,0.4,0.3,0.25,0.1,0.05
+ChIJ5TgppNCH0S0RpyQVxztQLmU,Candra Cottage,3,bali,17,0.4706,0.2941,0.0,0.6471,0.0,0.0588,0.5294,0.0588,0.0,0.7059,0.0
+ChIJ5UCRxjD0aS4R-WZVqzMAwRA,Fraser Residence Menteng Jakarta,5,jakarta,17,0.6471,0.2353,0.0588,0.5882,0.2353,0.4118,0.5882,0.2941,0.2353,0.1176,0.0588
+ChIJ5WVBIcr1aS4RWF8WQ24SQOQ,DAFAM Express Jaksa Jakarta,2,jakarta,20,0.6,0.5,0.0,0.65,0.2,0.2,0.8,0.8,0.3,0.25,0.15
+ChIJ5Wcp-xj1aS4RvTdou8Z9vEM,RedDoorz Plus @ Kemayoran,3,jakarta,20,0.25,0.15,0.4,0.95,0.4,0.2,0.2,0.15,0.3,0.0,0.2
+ChIJ5Xj8fCX0aS4RJdxSA4FWO9U,Aloft Hotel Jakarta Wahid Hasyim,4,jakarta,20,0.6,0.3,0.0,0.7,0.1,0.4,0.85,0.45,0.1,0.25,0.05
+ChIJ5zkHVn7xaS4Rc5y8DqXX2w4,Kemang Icon Jakarta,5,jakarta,17,0.2941,0.0588,0.0,0.3529,0.0588,0.1765,0.3529,0.0588,0.1176,0.2353,0.0
+ChIJ62-iUpoa0i0R_OCA4-REPg8,Astana Swaha Villa,3,bali,10,1.0,0.3,0.0,0.3,0.1,0.3,0.4,0.2,0.2,0.5,0.0
+ChIJ6_IsRRBz0i0RUuUR3k5TJy4,Samuh Ocean Sunset Hotel by WizZeLa,4,bali,10,0.4,0.1,0.0,0.5,0.1,0.1,0.2,0.1,0.3,0.8,0.0
+ChIJ6_h6Ek71aS4Rg2mbHQ7UvSk,JakPod Capsule Hotel,1,jakarta,20,0.3,0.7,0.1,0.75,0.75,0.25,0.6,0.7,0.35,0.2,0.05
+ChIJ6fbghz090i0RaOhZAwJ2rqI,Dewa Bharata Bungalows Ubud,3,bali,12,0.5,0.1667,0.1667,0.5833,0.4167,0.75,0.25,0.3333,0.5,0.0833,0.0833
+ChIJ6wg0wEc90i0RjYSSL4MaWPA,The Ning Ubud Resort,5,bali,14,0.7143,0.1429,0.0714,0.7857,0.2857,0.7143,0.7857,0.1429,0.0,0.4286,0.0
+ChIJ6xifn-ch0i0RtMkTgYxo5mw,Padma Resort Ubud,5,bali,20,0.6,0.45,0.05,0.7,0.25,0.75,0.7,0.35,0.1,0.55,0.05
+ChIJ6yeAZp490i0RX6EtMuhcIN0,Astawa House,3,bali,8,0.5,0.125,0.0,0.625,0.25,0.5,0.125,0.375,0.125,0.5,0.25
+ChIJ7-tyvHXxaS4RzPqCRiU_S30,THE 1O1 Jakarta Sedayu Darmawangsa,4,jakarta,12,0.9167,0.75,0.0,0.9167,0.0,0.4167,0.9167,0.4167,0.0,0.3333,0.0
+ChIJ7RahLMLzaS4RSXynZ6WozTI,Hotel Pomelotel,3,jakarta,20,0.35,0.4,0.2,0.65,0.35,0.3,0.5,0.75,0.35,0.25,0.1
+ChIJ7WHaLYBA0i0RbxH0LwXm8OE,Puri Nusa Indah Hotel,2,bali,20,0.15,0.25,0.05,0.8,0.45,0.35,0.45,0.55,0.3,0.15,0.1
+ChIJ7_UIpx3yaS4R1RSheCKpqHg,Ampera Avenue Residence,3,jakarta,15,0.2667,0.2667,0.0667,0.4667,0.1333,0.4,0.2667,0.2,0.2,0.1333,0.0
+ChIJ7dbtrW3xaS4RG2aTvMYgQ8A,Amaris Hotel Panglima Polim 2,3,jakarta,13,0.6923,0.4615,0.2308,0.7692,0.3077,0.0769,0.5385,0.6154,0.1538,0.0769,0.2308
+ChIJ7fQZ5T6P0S0RXB4P263qUoQ,Altavista Bali Mountain Villa,5,bali,15,0.6667,0.0667,0.0,0.4,0.1333,0.7333,0.3333,0.1333,0.0667,0.8,0.0
+ChIJ7fovTWk90i0RgcXs-GYNGnk,Adiwana Resort Jembawan,5,bali,15,0.7333,0.3333,0.0,0.6,0.0,0.2667,0.4667,0.3333,0.0667,0.6667,0.0667
+ChIJ7zBCFQ_zaS4RuzkMoOfzI7E,"HARPER MT Haryono, Cawang",4,jakarta,6,1.0,0.6667,0.1667,0.8333,0.3333,0.3333,1.0,0.3333,0.0,0.0,0.0
+ChIJ8-BjRhjuaS4RoQaiQE1CGAg,Urbanview Hotel Minongga Pondok Labu,2,jakarta,10,0.1,0.4,0.2,0.7,0.3,0.2,0.0,0.3,0.1,0.0,0.0
+ChIJ80WpREkF0i0RuA0B2guZAZU,Kubu Alas Tunggal Villa,2,bali,12,0.6667,0.25,0.0,0.3333,0.25,0.5833,0.3333,0.3333,0.5833,0.5,0.0
+ChIJ89JGaSVF0i0R7WoH-xhxhh0,Le Grande Bali,5,bali,20,0.35,0.35,0.15,0.9,0.3,0.85,0.75,0.55,0.25,0.3,0.0
+ChIJ89MJRNX10S0RY--xRaIdBg8,Hotel Astra Dana,3,bali,13,0.2308,0.2308,0.0,0.4615,0.3077,0.0769,0.2308,0.4615,0.1538,0.3846,0.0
+ChIJ8QDTv07zaS4Rehce5eF0fU4,OYO 121 Rumah Ayub Syariah,2,jakarta,20,0.5,0.25,0.1,0.65,0.35,0.25,0.25,0.45,0.4,0.0,0.05
+ChIJ8TqBZvzzaS4RTVnLy82UkHM,Hotel Raffles Jakarta,5,jakarta,18,0.6111,0.1667,0.0,0.5556,0.1667,0.3333,0.6111,0.3333,0.0556,0.1111,0.0
+ChIJ8VKfTz-b0S0Rp4eMc0SmIpI,Lovina Beach Hotel,2,bali,20,0.6,0.35,0.1,0.5,0.15,0.35,0.4,0.45,0.35,0.7,0.0
+ChIJ8VSacWgO0i0R3acAvLQ1lVQ,Bagus Homestay,1,bali,5,0.6,0.4,0.0,0.4,0.4,0.2,0.4,0.2,0.4,0.2,0.0
+ChIJ8Z0W0cjxaS4Rd2yFSn-wvpI,InterContinental Jakarta Pondok Indah,5,jakarta,18,0.8889,0.4444,0.0556,0.5,0.1667,0.5,0.7222,0.1667,0.0556,0.1111,0.0
+ChIJ8a8ZUgCb0S0R0LjWZVh12bg,GRAND MELKA HOTEL,4,bali,9,0.5556,0.4444,0.0,0.6667,0.3333,0.5556,0.7778,0.5556,0.4444,0.5556,0.0
+ChIJ8cRpJ7XxaS4RAkiK8wMLkIo,Barito Mansion,4,jakarta,20,0.7,0.4,0.0,0.7,0.15,0.1,0.65,0.5,0.1,0.2,0.2
+ChIJ8wqtIOT1aS4Rm6MmN_uOARA,Super OYO Capital O 1121 Orienchi 2,2,jakarta,8,0.5,0.125,0.0,0.625,0.125,0.0,0.125,0.375,0.25,0.0,0.125
+ChIJ95T6zjdz0i0RFrnrJtRRjyY,Aryaginata Cliff Cottages,2,bali,10,0.6,0.2,0.0,0.5,0.4,0.0,0.6,0.1,0.0,0.6,0.0
+ChIJ99agREXxaS4RvooVm8HsxC8,Cove Casagio - Coliving & Hotel Cipete,3,jakarta,12,0.6667,0.5833,0.0833,0.6667,0.3333,0.25,0.0833,0.5833,0.4167,0.0,0.0
+ChIJ9Q7ZKEv30S0RVwqQhyUHm-I,Griya Tambek Villa,3,bali,20,0.45,0.2,0.0,0.35,0.35,0.6,0.0,0.2,0.3,0.55,0.0
+ChIJ9SFh4rr2aS4R9tHqFXhsWwI,OYO 90635 Tango Juliet Residence,3,jakarta,15,0.3333,0.6,0.0,0.5333,0.2,0.2,0.2,0.2667,0.4667,0.0667,0.0667
+ChIJ9UvwDWgG0i0RfZIR9apugGw,Ayuri Homestay,1,bali,6,0.1667,0.5,0.1667,0.6667,0.1667,0.1667,0.3333,0.3333,0.1667,0.6667,0.0
+ChIJ9VX_U0pF0i0RSveOXVKafJk,Rambo Homestay,1,bali,10,0.4,0.1,0.1,0.4,0.2,0.2,0.5,0.2,0.5,0.2,0.1
+ChIJ9WH_9QruaS4RZtgdiDfGWnQ,Puri Paso,1,jakarta,7,0.0,0.2857,0.0,0.5714,0.2857,0.5714,0.1429,0.2857,0.0,0.1429,0.0
+ChIJ9WgKJ30A0i0RCrmKpY-ppqc,Valomia Beach Front,1,bali,20,0.6,0.6,0.2,0.85,0.35,0.05,0.25,0.4,0.3,0.45,0.15
+ChIJ9alsDAya0S0RLpXwi49oao0,Hotel Sentral,1,bali,18,0.5556,0.2778,0.2222,0.8889,0.3889,0.3333,0.6667,0.4444,0.4444,0.1111,0.0
+ChIJ9dFs68ZD0S0RRAPg7i6tedQ,Homestay Antara,2,bali,9,0.7778,0.6667,0.1111,0.7778,0.4444,0.1111,0.1111,0.4444,0.4444,0.3333,0.0
+ChIJ9dIg7bryaS4RRbQAsh3uKwQ,The Sultan Hotel & Residence Jakarta,5,jakarta,20,0.45,0.2,0.05,0.65,0.35,0.3,0.6,0.65,0.15,0.35,0.0
+ChIJ9xdmoxDxaS4RhiO5ymN-w9o,Sheraton Grand Jakarta Gandaria City Hotel,5,jakarta,20,0.65,0.4,0.0,0.6,0.2,0.25,0.55,0.65,0.2,0.1,0.0
+ChIJA1WQBvdu0S0RMBiapNBE1YA,Angga Guest House,1,bali,5,0.6,0.2,0.0,0.6,0.6,0.4,0.4,0.0,0.2,0.0,0.2
+ChIJA5pG0aA90i0RPAY20fd-ufU,Labak River Hotel by EPS,4,bali,20,0.7,0.45,0.2,0.8,0.15,0.75,0.5,0.35,0.25,0.45,0.05
+ChIJA99lOtD1aS4REoH2Lqvt598,Urbanview Green Lake Sunter Residence,3,jakarta,11,0.5455,0.6364,0.0,0.3636,0.0909,0.0,0.3636,0.3636,0.0909,0.0,0.0
+ChIJA9jwFvkdai4RISamt6Rfebw,Mercure Jakarta Batavia,4,jakarta,19,0.4211,0.4211,0.0526,0.6842,0.2105,0.3158,0.8947,0.4737,0.1053,0.2632,0.0526
+ChIJAQBweyXxaS4R_Yr4M4mLp04,Residence 6,3,jakarta,5,0.4,0.2,0.0,0.4,0.2,0.0,0.4,0.2,0.0,0.4,0.0
+ChIJASWFKwxt0i0RHDcO3We0Qbg,Mangrove Beach Hut,3,bali,6,0.6667,0.1667,0.0,0.5,0.1667,0.1667,0.1667,0.6667,0.1667,0.6667,0.1667
+ChIJAYv5giWF0S0RienFwWz8V7U,Villa Selonding Batu,3,bali,13,0.5385,0.0769,0.0769,0.5385,0.0,0.6154,0.6923,0.2308,0.2308,0.6923,0.0769
+ChIJAc9KNm090i0R6oLNXr4PtRs,"Royal Kamuela Villas & Suites at Monkey Forest, Ubud",5,bali,17,0.8235,0.2353,0.0588,0.4706,0.0588,0.5294,0.7059,0.5294,0.2941,0.2941,0.0
+ChIJAdbcUm71aS4RW8p0qZ480d4,Brahma Hotel,2,jakarta,11,0.4545,0.4545,0.3636,0.6364,0.3636,0.0909,0.1818,0.1818,0.5455,0.0909,0.0
+ChIJAdgG5AX0aS4R_-HjuHypAGQ,Fraser Place Setiabudi,5,jakarta,14,0.5714,0.3571,0.0,0.6429,0.2143,0.3571,0.4286,0.5714,0.2143,0.2857,0.0
+ChIJAfNjC-s50i0RO5r9WLGV4tM,Villa Les Rizieres,5,bali,5,0.4,0.0,0.0,0.2,0.0,0.4,0.2,0.2,0.0,0.4,0.0
+ChIJAfsBskL1aS4R8HZWFyt037w,Oekude Residence,2,jakarta,14,0.4286,0.4286,0.5,0.8571,0.3571,0.1429,0.2857,0.4286,0.4286,0.0,0.0
+ChIJAw2NESH0aS4RfAgTLfW9Mo4,Grand Hyatt Jakarta,5,jakarta,20,0.55,0.2,0.0,0.5,0.2,0.4,0.6,0.5,0.05,0.25,0.0
+ChIJAza6AvT3aS4RAohmItybMqg,Hotel Samala Jakarta,4,jakarta,20,0.45,0.4,0.3,0.8,0.3,0.0,0.3,0.5,0.25,0.1,0.1
+ChIJB-F0qCL0aS4RxqXDZK2vuII,Ibis Budget Jakarta Menteng,2,jakarta,20,0.55,0.3,0.3,0.9,0.3,0.45,0.55,0.8,0.4,0.15,0.05
+ChIJB9Y8liH0aS4RemVuMOm5PFA,Hotel Indonesia Kempinski Jakarta,5,jakarta,19,0.7368,0.2105,0.0,0.3684,0.0,0.3158,0.6316,0.2632,0.0,0.1579,0.0
+ChIJBT2G83DxaS4RDRDlN1V-MBY,The Dharmawangsa Jakarta,5,jakarta,20,0.7,0.2,0.05,0.5,0.15,0.35,0.45,0.35,0.1,0.05,0.0
+ChIJBUcbUTH0aS4R1NA8rbvdUF4,ARYADUTA Menteng,5,jakarta,15,0.5333,0.2667,0.0,0.6,0.1333,0.2667,0.6667,0.4667,0.0,0.2,0.0
+ChIJBV0tT1kA0i0RyTOwa2w0gqQ,Bali Fab Dive center,1,bali,7,0.4286,0.0,0.0,0.0,0.0,0.1429,0.1429,0.0,0.1429,0.0,0.0
+ChIJBawIqGcO0i0RXl-1OG7ESGc,Topi Inn & Restaurant,1,bali,20,0.45,0.1,0.0,0.25,0.1,0.05,0.6,0.25,0.25,0.35,0.0
+ChIJBbZL7KNt0i0RkO3j2aSGFvw,Lembongan Sanctuary Villas,4,bali,20,0.8,0.3,0.05,0.5,0.05,0.8,0.4,0.2,0.35,0.8,0.05
+ChIJBcAAaOT1aS4RSka9XuGGwbU,Wow hotel,1,jakarta,10,0.1,0.3,0.0,0.7,0.1,0.2,0.2,0.6,0.6,0.0,0.0
+ChIJBxCUbjsX0i0Ru6A68aAt5hk,SAYANA BALI,3,bali,9,0.5556,0.3333,0.0,0.5556,0.1111,0.3333,0.1111,0.3333,0.3333,0.4444,0.0
+ChIJC4V2rSs50i0RYQsy6A6XtKE,Cove Belle Asana - Coliving & Hotel Canggu,1,bali,20,1.0,0.55,0.0,0.35,0.0,0.5,0.05,0.25,0.2,0.15,0.0
+ChIJC5R3xmVy0i0R7MRyuk4hyDs,Jasmine inn nusa penida,1,bali,10,0.2,0.3,0.1,0.4,0.3,0.2,0.2,0.6,0.8,0.0,0.0
+ChIJC66eHsz1aS4RA7O_4X0JYCM,"Orchardz Hotel Jayakarta, Jakarta",4,jakarta,13,0.6154,0.5385,0.2308,0.6154,0.3846,0.3846,0.7692,0.1538,0.3846,0.0,0.0
+ChIJC7vDfhab0S0RQtgzjGzL5xw,Bali Paradise Hotel - Boutique Resort,3,bali,14,0.6429,0.3571,0.0,0.6429,0.1429,0.2857,0.5,0.1429,0.3571,0.3571,0.0
+ChIJC9kqHj-b0S0RJmyJZs0yB20,Hotel Dupa,1,bali,15,0.7333,0.2667,0.0,0.4667,0.2,0.0,0.2,0.4667,0.2667,0.3333,0.1333
+ChIJCSVqd1D1aS4RR5s5GS54F7c,Townhouse Oak Gunung Sahari Near Ancol,2,jakarta,20,0.25,0.1,0.55,0.8,0.35,0.0,0.0,0.25,0.2,0.0,0.05
+ChIJCTpWWnk50i0RJGWCCu_8sXQ,Maisaba,2,bali,10,0.3,0.9,0.1,0.9,0.6,0.3,0.3,0.4,0.7,0.4,0.1
+ChIJCVHcsfgdai4Rj4tBCb79FW8,Hotel Dequr Jakarta Kota,2,jakarta,20,0.45,0.3,0.2,0.65,0.5,0.05,0.35,0.4,0.5,0.0,0.05
+ChIJCda1Si090i0R_71zi_b6Jvw,Ashoka Tree Resort Ubud,4,bali,20,0.55,0.4,0.1,0.95,0.45,0.45,0.65,0.35,0.25,0.4,0.05
+ChIJCeBpVm71aS4RpLrbTxe5utE,Sunlake Waterfront Resort & Convention Jakarta,5,jakarta,19,0.7895,0.5789,0.1053,0.7368,0.2105,0.4737,0.7368,0.2105,0.1579,0.1053,0.0526
+ChIJCeFfG2f1aS4RzOJ-awhKgng,ibis Styles Jakarta Sunter,4,jakarta,20,0.6,0.35,0.1,0.55,0.1,0.5,0.7,0.4,0.1,0.05,0.0
+ChIJCwVuL0Uf0i0R6HQ90Afvouo,"Cicada Resort Bali Ubud, Autograph Collection",5,bali,20,0.85,0.4,0.0,0.55,0.05,0.4,0.55,0.25,0.15,0.65,0.0
+ChIJCxGh9Ur3aS4RhP5zdh1IN3I,LeGreen Suite Tondano Pejompongan,3,jakarta,17,0.2941,0.1765,0.2941,0.9412,0.4118,0.1176,0.4118,0.6471,0.2941,0.1176,0.0
+ChIJD0ZaUOtu0S0R5WmqjEaNQZ4,Bali Gecko Homestay,1,bali,7,0.0,0.5714,0.0,0.5714,0.1429,0.2857,0.2857,0.0,0.1429,0.4286,0.0
+ChIJD3KueOta0i0Rl2LFO5YakuE,Bvlgari Resort Bali,5,bali,18,0.4444,0.0556,0.0,0.2778,0.0,0.2778,0.1667,0.1667,0.2222,0.6667,0.0556
+ChIJD3ea4m720S0Rb_4COnFtABc,Baruna Cottages,2,bali,15,0.5333,0.2,0.1333,0.4,0.0667,0.0,0.2,0.0667,0.3333,0.6,0.0
+ChIJD6CGFHJE0i0R4QC7reFmv7k,Lowcost Bed & Breakfast,3,bali,14,0.2143,0.2143,0.0,0.3571,0.1429,0.0714,0.5714,0.2857,0.4286,0.1429,0.1429
+ChIJD6dxD9RR0i0RHWe9FBm4s5g,Sanjula Uluwatu,2,bali,8,0.75,0.375,0.125,0.75,0.5,0.5,0.375,0.25,0.25,0.25,0.25
+ChIJD6hNtJE_0i0RwioXqGZeJ_I,Guntur Hotel,2,bali,17,0.2941,0.4118,0.0,0.7059,0.2941,0.2353,0.1176,0.1765,0.2353,0.0,0.0
+ChIJD7UBWDE_0i0RL6Rvsb3iAvQ,Hotel Bagasta Bali,1,bali,20,0.5,0.55,0.1,0.45,0.25,0.15,0.25,0.25,0.55,0.1,0.0
+ChIJD97pI1tz0i0RDDi3i5G2Jeo,Tropical garden inn,2,bali,10,0.4,0.5,0.0,0.5,0.1,0.2,0.1,0.2,0.4,0.3,0.1
+ChIJDRmSQI090i0RGhxuiaqKElk,Aman Villas at Nusa Dua,5,bali,15,0.0667,0.0,0.0,0.1333,0.0,0.2667,0.0667,0.0,0.0667,0.2,0.0
+ChIJDSnTAHhF0i0RPYh68gktUxY,"Four Points by Sheraton Bali, Ungasan",4,bali,20,0.4,0.2,0.1,0.7,0.1,0.55,0.5,0.6,0.0,0.6,0.05
+ChIJDVrUeesX0i0RjoFwoGadedM,Giriya Amerta Hotel and Restaurant,3,bali,9,0.5556,0.4444,0.0,0.6667,0.0,0.1111,0.3333,0.0,0.2222,0.3333,0.0
+ChIJDWtn1q7xaS4RnfacWSw4u2Y,Hotel O Pondok Indah Near Gandaria City Formerly Odori Residence,4,jakarta,6,0.3333,0.1667,0.3333,0.6667,0.0,0.0,0.1667,0.1667,0.3333,0.0,0.1667
+ChIJDXDa3mhz0i0RFtZtO4FpPps,Homestay Ray,1,bali,7,0.1429,0.2857,0.0,0.5714,0.5714,0.1429,0.2857,0.2857,0.4286,0.1429,0.0
+ChIJDZ0pDXD_zS0RJ6ngRvtuhAE,Waeni’s Sunset View Hotel - AMED,1,bali,20,0.45,0.2,0.0,0.6,0.1,0.25,0.6,0.05,0.2,0.8,0.0
+ChIJDZUg6GIA0i0R9aUIBV4efD0,Warung Enak and Bungalows,1,bali,16,0.4375,0.0625,0.0,0.0625,0.0625,0.0,1.0,0.0625,0.25,0.125,0.0
+ChIJDc0SIeQ90i0RcfFI3zzxJ_0,The Alena Resort A Pramana Experience,5,bali,18,0.6667,0.2222,0.0556,0.3889,0.1667,0.3889,0.4444,0.4444,0.4444,0.5556,0.0
+ChIJDwD-JKD1aS4Rr7g5R4hQGNo,RedDoorz near ITC Cempaka Mas,2,jakarta,14,0.2857,0.3571,0.4286,0.9286,0.5714,0.1429,0.2143,0.1429,0.2143,0.0,0.0714
+ChIJDxizp0j0aS4RmNmjT9QY6TU,Maxone Hotel Kramat Jakarta,3,jakarta,20,0.4,0.4,0.15,0.9,0.15,0.0,0.4,0.55,0.2,0.05,0.1
+ChIJDyyuimWb0S0RlVzyKZGOEeE,Lovina house,2,bali,8,0.375,0.25,0.0,0.625,0.375,0.5,0.125,0.125,0.0,0.5,0.0
+ChIJE55r_4NE0i0RByK0icACuBs,Ramantika Bali Guest House,1,bali,6,0.5,0.6667,0.0,0.6667,0.0,0.1667,0.1667,0.3333,0.0,0.3333,0.0
+ChIJERLaVenX0y0RvoVz21rUqiw,Kelapa Surf Villa,3,bali,6,0.3333,0.1667,0.0,0.5,0.1667,0.3333,0.5,0.6667,0.1667,0.1667,0.0
+ChIJEScc1cYn0i0RxI9ElMP-8fs,D`Wan Tea Mountain side Villa,4,bali,16,0.4375,0.0,0.0,0.5,0.0625,0.5,0.4375,0.0,0.125,0.5,0.0625
+ChIJESuFX3Q90i0RnSgZQ3ERPMk,Plataran Ubud Hotel & Spa,5,bali,20,0.8,0.2,0.0,0.5,0.05,0.45,0.65,0.45,0.2,0.55,0.05
+ChIJEU9UxgxF0i0ReR4ES5gNkLI,Guyana Hotel,1,bali,20,0.65,0.45,0.0,0.8,0.35,0.4,0.55,0.6,0.6,0.15,0.05
+ChIJEVzYh9si0i0RaXJFU-o3qBw,Pramana Watu Kurung,5,bali,20,0.5,0.15,0.0,0.3,0.1,0.45,0.35,0.2,0.2,0.7,0.05
+ChIJEWM95HjxaS4RPLlBSbCTNmI,Hotel Monopoli,4,jakarta,20,0.45,0.1,0.1,0.75,0.25,0.35,0.55,0.6,0.25,0.2,0.35
+ChIJEYK6unU90i0RdCxmWwJX8qA,Sapodilla Ubud,4,bali,19,0.8421,0.4211,0.0,0.6842,0.1053,0.3684,0.7368,0.5263,0.0,0.2632,0.0
+ChIJEYXZKNQO0i0RWCu4yHTdnBs,Villa Sea Spray (Catra),4,bali,17,0.5294,0.1765,0.0,0.2941,0.1765,0.7059,0.2941,0.2353,0.0588,0.1765,0.0588
+ChIJEYYDGqBt0i0RLpektBFFyds,Kubu Nusa,2,bali,5,0.2,0.4,0.0,0.6,0.2,0.2,0.6,0.2,0.2,0.0,0.0
+ChIJE_JDSnM-0i0RcByORq0nW1g,"Sthala, a Tribute Portfolio Hotel, Ubud Bali",5,bali,20,0.8,0.25,0.0,0.8,0.05,0.75,0.8,0.35,0.05,0.65,0.1
+ChIJEb6WMrn2aS4RFIgA35P89vM,Gelora House,1,jakarta,5,0.8,0.0,0.0,0.4,0.0,0.2,0.0,0.2,0.2,0.0,0.0
+ChIJEbHMRYAA0i0Rrbj4Lbamdmk,Beten Enjung Home Stay&waroeng,2,bali,10,0.3,0.3,0.1,0.4,0.0,0.0,0.8,0.5,0.4,0.3,0.0
+ChIJEd0Xbms90i0RstaQ-UOyNmY,Poshtel Ubud,1,bali,7,0.4286,0.4286,0.0,0.5714,0.2857,0.0,0.5714,0.2857,0.2857,0.0,0.1429
+ChIJEwed7vY50i0RtsPSPJC4IJQ,Villa Pilou,4,bali,5,0.6,0.6,0.0,0.6,0.0,1.0,0.2,0.2,0.0,0.4,0.0
+ChIJEzbQ2Oxu0S0RT47qF4UtCrE,Van Karning Bungalow,1,bali,16,0.6875,0.625,0.0625,0.6875,0.4375,0.6875,0.3125,0.25,0.5,0.375,0.0625
+ChIJF-8ITUk90i0RAAr-P1uXV-4,Nandini Bali Jungle Resort and Spa,5,bali,19,0.4737,0.0,0.0,0.4737,0.1053,0.4211,0.3684,0.2105,0.1053,0.5263,0.1579
+ChIJF-YXaAtt0i0R_5tNqO26LbQ,Ketut's Losmen Bungalows,1,bali,20,0.7,0.25,0.05,0.55,0.2,0.35,0.3,0.35,0.25,0.45,0.0
+ChIJF1DmwCv0aS4RiUuhSmSlBjM,Ascott Jakarta,5,jakarta,20,0.7,0.25,0.1,0.8,0.4,0.5,0.5,0.65,0.3,0.1,0.05
+ChIJF2AI58RG0i0RYAoBwTGVmxM,Green Jimbaran Bay Villa Bali,3,bali,19,0.7368,0.5789,0.0,0.4211,0.0526,0.7368,0.1053,0.3158,0.1579,0.1053,0.0
+ChIJFVMaRKr1aS4RFagIsJRWgkw,Hotel Cempaka Sari,2,jakarta,8,0.375,0.125,0.375,0.625,0.25,0.0,0.0,0.625,0.375,0.0,0.0
+ChIJFY3MGlA90i0ROGW2z-gMq00,Paraiso Cottage Ubud,2,bali,8,0.5,0.5,0.0,0.375,0.125,0.375,0.375,0.375,0.125,0.625,0.125
+ChIJF_MdMHLxaS4RIA8sMLE0gZ8,RedDoorz @ Panglima Polim 2,2,jakarta,6,0.1667,0.0,0.6667,0.8333,0.5,0.0,0.1667,0.0,0.1667,0.1667,0.3333
+ChIJFaMB6efzaS4RmWf-XSLscOg,Habitare Apart Hotel Rasuna Jakarta,4,jakarta,20,0.45,0.4,0.05,0.85,0.15,0.45,0.65,0.45,0.2,0.45,0.05
+ChIJFwR_8YL2aS4R2HZfDVsR4to,KamarKu Kampung Bali I,3,jakarta,7,0.1429,0.1429,0.1429,0.4286,0.1429,0.0,0.1429,0.1429,0.2857,0.0,0.1429
+ChIJG3PRIAIfai4RS6bui7dMa_A,Grand Dafam Ancol Jakarta,4,jakarta,20,0.75,0.3,0.25,0.7,0.15,0.45,0.8,0.25,0.25,0.6,0.0
+ChIJG8mziuKJ0S0RjHE4nHnejG4,The Blooms Villas,3,bali,17,0.6471,0.2941,0.0588,0.7059,0.1176,0.5882,0.5294,0.3529,0.0588,0.4706,0.1176
+ChIJG9skwA-L0S0RtuEctq6TQm8,Plaga Eco Village,2,bali,20,0.4,0.1,0.05,0.2,0.0,0.25,0.15,0.3,0.1,0.5,0.0
+ChIJGQNVmDn0aS4RswUtwPxBPqk,Whiz Hotel Cikini Raya Jakarta,2,jakarta,20,0.5,0.4,0.1,0.85,0.55,0.15,0.65,0.65,0.55,0.2,0.05
+ChIJGRWlDAzxaS4Rjk3Bcr0__EM,Collection O Pondok Indah Near Gandaria City Formerly Lamaison Residence,2,jakarta,12,0.4167,0.25,0.3333,0.8333,0.25,0.0833,0.0833,0.1667,0.25,0.0,0.0
+ChIJG_EnXEnxaS4R0gikKv_y6GM,Fairmont Jakarta,5,jakarta,14,0.7857,0.0714,0.0,0.2857,0.1429,0.2857,0.8571,0.1429,0.0714,0.1429,0.0
+ChIJG_OurQcn0i0RJw4Ge0ZXO9A,Anish homestay,2,bali,7,0.4286,0.2857,0.0,0.2857,0.2857,0.0,0.1429,0.1429,0.1429,0.2857,0.0
+ChIJGwkGv-P1aS4RJ3kBvrFQKJ0,Sparks Life Hotel,4,jakarta,15,0.8,0.4667,0.3333,0.8,0.1333,0.5333,0.7333,0.3333,0.2,0.2,0.0667
+ChIJGwxc4y_0aS4RAANnfL97iXI,TATOR Co Living,1,jakarta,9,0.2222,0.0,0.0,0.3333,0.0,0.0,0.5556,0.1111,0.3333,0.0,0.0
+ChIJGxfFPeXzaS4RfQzUPK1oqCc,"The Ritz-Carlton Jakarta, Mega Kuningan",5,jakarta,20,0.65,0.15,0.0,0.5,0.05,0.15,0.65,0.2,0.1,0.05,0.0
+ChIJH75gp8BB0i0RT160X1dSpjQ,Bali Kembali Hotel,2,bali,8,0.5,0.25,0.25,0.625,0.25,0.625,0.25,0.375,0.375,0.625,0.0
+ChIJH7j-FXz_zS0RHxW4Z-wA97k,Warung Ary and Homestay,1,bali,15,0.4,0.2,0.0,0.6,0.2667,0.0667,0.3333,0.1333,0.1333,0.8,0.0
+ChIJHSO61Gr0aS4RJl0c_AEAvS0,DoubleTree by Hilton Hotel Jakarta - Diponegoro,5,jakarta,10,0.9,0.4,0.1,0.5,0.2,0.4,0.7,0.4,0.2,0.2,0.0
+ChIJHdIRQOXzaS4RIyg0TR5_o7U,Hotel D' Prima,3,jakarta,18,0.9444,0.5556,0.0556,0.8889,0.2778,0.2778,0.7222,0.6111,0.2778,0.2778,0.1111
+ChIJHeDHdyX0aS4Rnndi_LAnvXs,The Akmani Hotel,4,jakarta,14,0.7857,0.2857,0.0714,0.6429,0.1429,0.2143,0.5,0.5,0.0714,0.1429,0.0714
+ChIJHyUZSwA90i0RbBUDPSa28eA,Emana Bambooscape,4,bali,20,0.85,0.2,0.0,0.65,0.1,0.65,0.7,0.15,0.25,0.45,0.05
+ChIJI6ONiPhh0S0Ro1kpfTu8DDE,Hotel Kawsar Syariah,2,bali,8,0.5,0.5,0.0,0.375,0.375,0.0,0.0,0.0,0.5,0.0,0.0
+ChIJI6VbHJXxaS4R6v0i6U_-8W0,Aston Bellevue Radio Dalam,5,jakarta,20,0.6,0.2,0.15,0.95,0.3,0.4,0.75,0.55,0.1,0.0,0.05
+ChIJI7Co5SH30S0RDYTleiac1O0,De Villas KUBU SANDAN,3,bali,10,0.4,0.3,0.0,0.3,0.0,0.4,0.4,0.1,0.0,0.4,0.0
+ChIJI9MmlGrxaS4R_q96zOpweQE,D'Paragon Senopati Jakarta,1,jakarta,18,0.4444,0.5,0.0556,0.4444,0.2222,0.1111,0.1667,0.3333,0.2778,0.2778,0.0556
+ChIJIQ90bCb0aS4Rc0LJfMu31ss,"Four Points by Sheraton Jakarta, Thamrin",4,jakarta,20,0.6,0.3,0.1,0.75,0.1,0.1,0.6,0.75,0.1,0.3,0.25
+ChIJIRyDRcxE0i0RLiPLHVsrIaY,The Hill Ungasan,1,bali,20,0.2,0.4,0.05,0.55,0.2,0.5,0.3,0.5,0.45,0.35,0.05
+ChIJIV3okn30aS4RK1xjfa6XVwA,SPOT ON 2033 Kayumanis Homestay Syariah,2,jakarta,6,0.0,0.1667,0.1667,0.5,0.0,0.1667,0.1667,0.3333,0.5,0.0,0.0
+ChIJI_3sXcMi0i0RLXYUYYo7eT4,"Mandapa, a Ritz-Carlton Reserve",5,bali,16,0.25,0.125,0.0,0.3125,0.0625,0.0625,0.3125,0.125,0.0,0.3125,0.0625
+ChIJIbOMtZYG0i0RRez-CZBYA54,Geriasemalung,1,bali,6,0.5,0.1667,0.0,0.3333,0.0,0.0,0.6667,0.0,0.0,0.6667,0.1667
+ChIJId7EXaDz0S0RUdNQZ4I9Oks,Batur kencana villa,2,bali,9,0.4444,0.3333,0.0,0.3333,0.2222,0.2222,0.3333,0.4444,0.1111,0.5556,0.0
+ChIJIdYXsfX0aS4RktjhU0V9PSM,P Hotel Jakarta,2,jakarta,18,0.2778,0.2222,0.0556,0.3889,0.2778,0.1111,0.3333,0.5556,0.3333,0.1111,0.0
+ChIJIwAhapYdai4RfgDDNjhpKEo,True Blue Sanno Hotel Pluit Jakarta by RGH,3,jakarta,15,0.4,0.2667,0.0,0.6,0.2,0.1333,0.3333,0.4667,0.2,0.0,0.0667
+ChIJIzMp5Sj0aS4RFdTOsKox2Lc,Ahira Guest House Syariah,2,jakarta,19,0.3158,0.3684,0.1053,0.3158,0.2105,0.3158,0.1053,0.4211,0.4737,0.1579,0.0526
+ChIJJ1qGkxib0S0R_ayW50Uqmws,Villa Jakaranda and Villa Marakuya,3,bali,5,0.8,0.4,0.0,0.4,0.2,0.8,0.0,0.2,0.0,0.2,0.0
+ChIJJ6-rlrrxaS4REqAHSq1qMWs,"Swiss-Belhotel Pondok Indah, Jakarta",4,jakarta,9,0.6667,0.3333,0.0,0.3333,0.1111,0.1111,0.7778,0.3333,0.2222,0.1111,0.0
+ChIJJTaVlByb0S0RS8DOgZ2fvjk,Srinadi Guest House,3,bali,9,0.6667,0.7778,0.0,0.6667,0.1111,0.0,0.7778,0.5556,0.0,0.3333,0.0
+ChIJJU2391Mj0i0RL7VC-8A1sIk,Inara Alas Harum,5,bali,18,0.8333,0.3333,0.0,0.3889,0.2222,0.2778,0.7222,0.1667,0.0556,0.5556,0.0
+ChIJJWQydkxF0i0RcL-grjaqwV4,Bombora Surf Camp,1,bali,18,0.5,0.2778,0.0556,0.7222,0.2222,0.2222,0.0556,0.2778,0.1667,0.3889,0.1111
+ChIJJYi5hq4B0i0RtOang_WCzfo,Asling Villa Amed,4,bali,5,0.8,0.4,0.0,0.8,0.2,0.6,0.4,0.2,0.0,0.8,0.0
+ChIJJdXallCb0S0R2s7HYExXfvQ,Rommeo Inn Lovina Mitra RedDoorz,2,bali,13,0.2308,0.1538,0.0769,0.5385,0.0769,0.0769,0.0769,0.3077,0.4615,0.6923,0.0
+ChIJJeQBJqFG0i0RDQ9gpyT5Exs,Pondok DenAyu Homestay,1,bali,20,0.5,0.6,0.1,0.75,0.4,0.5,0.25,0.6,0.45,0.55,0.15
+ChIJK1VKWhvvaS4RL4tg0smgsdg,Regato Suites,3,jakarta,5,0.2,0.2,0.0,0.2,0.2,0.8,0.4,0.4,0.0,0.2,0.2
+ChIJK8uqg6b1aS4RG0tmVU_LS6Y,Pan Pacific Jakarta,5,jakarta,20,0.7,0.3,0.1,0.8,0.15,0.25,0.5,0.5,0.0,0.3,0.0
+ChIJKT_04ks90i0RBI77e2TIE28,Sambahan Inn hotel,4,bali,11,0.5455,0.1818,0.0,0.4545,0.0,0.6364,0.5455,0.3636,0.1818,0.2727,0.1818
+ChIJKUkB4j_0aS4RLO3udbsTWn0,SNUZ Hotel Menteng,2,jakarta,12,0.1667,0.0833,0.25,0.3333,0.0833,0.0833,0.25,0.4167,0.0833,0.0,0.0833
+ChIJKVH-Vf2P0S0Rq26J7IFSKYw,Uma Nirmala Aling Aling,2,bali,10,0.4,0.1,0.0,0.2,0.1,0.1,0.4,0.2,0.1,0.6,0.0
+ChIJKVUMNKdG0i0RSRsgpc744FA,Sapta Petala Hotel,1,bali,10,0.3,0.3,0.0,0.6,0.4,0.2,0.4,0.4,0.4,0.2,0.0
+ChIJKb8PUWnxaS4RYSq0fU5rXUk,Hotel Urban Falatehan Blok M,3,jakarta,20,0.45,0.4,0.15,0.7,0.2,0.05,0.6,0.65,0.1,0.0,0.05
+ChIJKbBSLR9E0i0RDhlMxNXe_Lw,Easton Hotel,1,bali,8,0.5,0.0,0.125,0.5,0.25,0.0,0.125,0.5,0.625,0.125,0.125
+ChIJKdm-nkNB0i0R14zdHE65bPs,Indies Estate,5,bali,6,0.8333,0.3333,0.1667,0.3333,0.3333,0.6667,0.5,0.3333,0.3333,0.0,0.1667
+ChIJKxXlrqX2aS4RwCmRlZ9KlUs,LeGreen Suite Penjernihan,1,jakarta,20,0.45,0.25,0.0,0.5,0.15,0.2,0.35,0.55,0.25,0.1,0.05
+ChIJL-E5Bv5t0i0Rz3P2FnPQgP8,Indigo Blue Ceningan,3,bali,15,0.4,0.4,0.0,0.6,0.0667,0.2667,0.2,0.2,0.2,0.5333,0.0
+ChIJL-EFHwAB0i0RHdWuw2E8AxA,SAMA VILLA,4,bali,12,0.6667,0.4167,0.0,0.1667,0.0,0.6667,0.5,0.25,0.0833,0.5,0.25
+ChIJL-GMePBj0S0ReXCXtWeHgQI,Kampung Coklat jembrana,2,bali,8,0.25,0.0,0.0,0.125,0.125,0.25,0.125,0.125,0.125,0.0,0.0
+ChIJL0N4APBF0i0R4ICzNuY-krg,Argya Santi Resort Jimbaran,3,bali,20,0.75,0.4,0.05,0.55,0.15,0.5,0.45,0.45,0.3,0.35,0.1
+ChIJL34u6GzxaS4Rv00Pd27kLZc,Oak Tree Hotel Jakarta,3,jakarta,18,0.5,0.4444,0.3889,0.7222,0.3333,0.2778,0.4444,0.4444,0.2778,0.1111,0.1111
+ChIJLTFq3hJz0i0R5sax824DGi8,THE CEMOK COTTAGE,3,bali,10,0.4,0.3,0.0,0.3,0.1,0.3,0.3,0.5,0.3,0.2,0.0
+ChIJLVN2yilt0i0RxRnDOhw0MMs,Breeze Villas,2,bali,13,0.6923,0.1538,0.1538,0.4615,0.3846,0.3846,0.7692,0.2308,0.2308,0.3077,0.0
+ChIJLWSLtm8_0i0Rv5YlbfmkhFk,Taman Wisata Hotel,2,bali,7,0.1429,0.2857,0.0,0.1429,0.0,0.1429,0.0,0.1429,0.1429,0.0,0.1429
+ChIJLZxB1FHzaS4R1MN0jOREfEo,D RHEA SYARIAH,2,jakarta,13,0.3846,0.4615,0.0,0.3077,0.2308,0.0769,0.2308,0.4615,0.2308,0.0769,0.0
+ChIJL_5K9CH0aS4RF02SDuS482o,Mandarin Oriental Jakarta,5,jakarta,15,0.8,0.0667,0.0,0.4667,0.0667,0.0667,0.4667,0.2667,0.0667,0.2,0.0
+ChIJL_ENIEf1aS4RjvDjkNIEDco,Urbanview Syariah Hotel Senen Jakarta,3,jakarta,20,0.35,0.5,0.2,0.8,0.65,0.15,0.25,0.5,0.65,0.05,0.15
+ChIJLcwHotLx0S0RAnEnEsb-Ffs,The Iris Kintamani,3,bali,6,0.3333,0.6667,0.0,0.6667,0.5,0.0,0.5,0.5,0.6667,0.6667,0.0
+ChIJLdWnO4Jt0i0RsL2s2AiUqhY,Tawe Ocean Blue Villa,2,bali,7,0.5714,0.2857,0.0,0.4286,0.0,0.2857,0.5714,0.2857,0.2857,0.4286,0.0
+ChIJLfAU5KBz0i0R67eghUQEWJk,Nusa Sedayu Hotel,4,bali,14,0.5,0.2143,0.0714,0.2857,0.1429,0.2857,0.2143,0.3571,0.1429,0.7857,0.0714
+ChIJLy7waVo90i0RBWF4QobnAag,Kamandalu Ubud,4,bali,20,0.5,0.15,0.0,0.15,0.05,0.25,0.4,0.05,0.05,0.35,0.0
+ChIJLyCLOeT1aS4RlrdC5S2TJD0,Bold Hotel,2,jakarta,20,0.5,0.5,0.1,0.95,0.45,0.3,0.55,0.8,0.45,0.0,0.1
+ChIJMTFKsl_0aS4RWh2huJMqISw,DC Hotel Utan Kayu,3,jakarta,9,0.0,0.1111,0.1111,0.5556,0.2222,0.0,0.1111,0.2222,0.1111,0.0,0.0
+ChIJMUWJtkU_0i0Rs-KSCoy-QRc,Hotel Warta Putra,2,bali,5,0.2,0.2,0.0,0.6,0.2,0.0,0.2,0.4,0.2,0.2,0.0
+ChIJMWa7sPQJ0i0RnBVX-A-8UjM,The Ariras Resort,4,bali,5,0.4,0.2,0.0,0.4,0.0,0.0,0.6,0.0,0.0,0.2,0.0
+ChIJMY8KYA6J0S0RhpkZxhxQ4hw,Pelangi Homestay RedPartner,2,bali,20,0.25,0.3,0.15,0.8,0.5,0.15,0.25,0.55,0.45,0.2,0.0
+ChIJMds22zPx0S0RfobnaL_rlHo,Lake Batur Cottage,2,bali,20,0.7,0.55,0.0,0.75,0.55,0.5,0.4,0.4,0.25,0.4,0.0
+ChIJMfkEoYXx0S0RK5rurhC2ITE,Surga house,2,bali,9,0.4444,0.1111,0.1111,0.4444,0.2222,0.3333,0.3333,0.1111,0.1111,0.2222,0.1111
+ChIJN2E1AxBD0i0R16LJ9eY2AbE,Puri Clinton Bali,1,bali,16,0.625,0.375,0.0,0.75,0.125,0.625,0.625,0.1875,0.0625,0.25,0.0
+ChIJN3h2akf1aS4R_Z_VRQQmmj0,éL Hotel Jakarta,4,jakarta,14,0.7143,0.5,0.0,0.7857,0.1429,0.5,0.7143,0.2143,0.2143,0.0714,0.0
+ChIJN3k24GJA0i0RoyhZa5KrvUg,The Bali Rama City Hotel,2,bali,13,0.3077,0.1538,0.1538,0.4615,0.2308,0.1538,0.0769,0.2308,0.1538,0.0769,0.0
+ChIJN3w63y0J0i0RWOd-UwlmyY4,Villa Oceana,2,bali,9,0.4444,0.1111,0.0,0.4444,0.2222,0.7778,0.3333,0.1111,0.0,0.4444,0.0
+ChIJN5yDG30A0i0RMsCtDwrwULw,Alur Beach Homestay,2,bali,12,0.5833,0.5,0.0,0.75,0.25,0.0833,0.5833,0.3333,0.3333,0.5,0.0
+ChIJN9T_jiX0aS4RzS7vMdU_jrI,ORIA HOTEL,4,jakarta,12,0.8333,0.25,0.0833,0.5,0.0833,0.1667,0.75,0.75,0.25,0.25,0.0
+ChIJNRA-i4f10S0RfGec3suXy6Q,Sari Sky Villa,3,bali,20,0.6,0.35,0.35,0.45,0.15,0.6,0.3,0.25,0.15,0.8,0.0
+ChIJNSD5HsbxaS4RPVeoXP50g2I,Casavida Mansion,1,jakarta,9,0.4444,0.3333,0.2222,0.5556,0.3333,0.1111,0.1111,0.5556,0.4444,0.1111,0.0
+ChIJNW6Spz-b0S0Rp4GWywIuMXY,Nirwana Seaside Cottages,3,bali,8,0.25,0.375,0.125,0.375,0.25,0.25,0.25,0.5,0.25,0.25,0.0
+ChIJNWr4Lqk90i0R7UZocC94zPM,Adiwana Alas Harum,5,bali,18,0.9444,0.3333,0.0,0.6111,0.0,0.6667,0.7222,0.1111,0.0,0.6667,0.0
+ChIJNYMpFnuG0S0Rg5-Puyuq36o,Dangin Mangkalan Homestay,1,bali,7,0.8571,0.5714,0.0,0.4286,0.1429,0.2857,1.0,0.1429,0.1429,1.0,0.0
+ChIJNZQe38Nt0i0RvZFxeOxqMoM,Mista Ceningans Beach Bungalows,1,bali,19,0.6842,0.0526,0.0,0.4737,0.3158,0.4211,0.5789,0.1053,0.2632,0.6842,0.0
+ChIJNZ_wBQCX0S0RLPGCWCpRAVo,Ocean Paradise Bali,4,bali,13,0.6154,0.0,0.0,0.2308,0.2308,0.4615,0.6154,0.2308,0.1538,0.2308,0.0769
+ChIJNeIl-0dA0i0RSDdrrxlPrP8,Made House,1,bali,9,0.4444,0.6667,0.0,0.6667,0.1111,0.4444,0.1111,0.2222,0.1111,0.1111,0.1111
+ChIJNy7kOQA50i0RCieXSJKOVc8,Kerti Suite,3,bali,17,0.3529,0.3529,0.0,0.5882,0.2353,0.4118,0.2353,0.3529,0.0588,0.6471,0.0588
+ChIJO2NBteuT0S0Rvd48LeF_A6c,villa bantes mps,4,bali,11,0.5455,0.2727,0.0,0.3636,0.0,0.4545,0.1818,0.2727,0.0909,0.5455,0.0
+ChIJO6VCXSH3aS4REge6zGbhyP8,APARTEMEN PURI PARK VIEW,3,jakarta,10,0.1,0.1,0.3,0.1,0.0,0.2,0.3,0.3,0.0,0.2,0.0
+ChIJO8bVmejzaS4R9L2FQ5iq83Y,Tobana Pejaten House ( Hotel ),2,jakarta,13,0.0,0.0,0.3077,0.6923,0.3846,0.2308,0.0769,0.0,0.4615,0.1538,0.0769
+ChIJO8yfLzRb0i0RBvSZNAQZI0Q,Home-Bience Hostel,1,bali,15,0.4,0.4667,0.0,0.7333,0.2,0.3333,0.9333,0.1333,0.2,0.2,0.0667
+ChIJO9eRLJ-H0S0RA1mWxZ3q2m4,Mulia Garden,2,bali,5,0.0,0.4,0.0,0.0,0.0,0.4,0.0,0.0,0.2,0.4,0.0
+ChIJORq0Wu32aS4R4h-kGfSmws8,Pondok Seruni,1,jakarta,6,0.5,0.5,0.0,0.3333,0.3333,0.0,0.1667,0.1667,0.3333,0.1667,0.0
+ChIJOVbD_Z0a0i0RmOXOQEBWwEI,Bebek Biru Homestay,2,bali,6,0.8333,0.0,0.0,0.5,0.3333,0.3333,0.5,0.6667,0.0,0.5,0.0
+ChIJObQ7LOmF0S0RBlKamgzP0FI,Shankara Munduk Bali,4,bali,18,0.7222,0.3889,0.0,0.3333,0.0556,0.5556,0.5556,0.2222,0.1111,0.6111,0.0
+ChIJOeXk2sBB0i0R0opaRKx2g2M,Duyung Homestay,1,bali,9,0.5556,0.4444,0.0,0.6667,0.1111,0.3333,0.4444,0.4444,0.5556,0.1111,0.1111
+ChIJOw91Zm3raS4RgXyOmeagTTs,Amaris La Codefin,3,jakarta,20,0.6,0.4,0.2,0.65,0.4,0.2,0.8,0.45,0.25,0.1,0.1
+ChIJOwAAAGU90i0RNHM31VvYUjc,Umah Dangin Guest House,1,bali,12,0.4167,0.4167,0.1667,0.5,0.0833,0.4167,0.3333,0.0833,0.25,0.0833,0.0833
+ChIJP1SEt2w50i0RB9g3vG-cxYA,Anandathu Villas,3,bali,16,0.8125,0.3125,0.0,0.5,0.25,0.9375,0.625,0.1875,0.125,0.3125,0.0
+ChIJP1eaiZ090i0RGHFt7G9F-4c,Hidden Padma Retreat,4,bali,12,0.4167,0.5833,0.0,0.3333,0.0833,0.5833,0.0833,0.3333,0.0833,0.5833,0.0833
+ChIJP1tMM8BB0i0RVtjmNic-dIc,Kesumasari Living,2,bali,5,0.6,0.0,0.0,0.2,0.2,0.6,0.6,0.2,0.2,0.4,0.0
+ChIJP7-ZPBtb0i0RGJP9eqgiDok,The Ungasan Clifftop Resort,5,bali,20,0.3,0.05,0.0,0.05,0.0,0.2,0.35,0.1,0.0,0.4,0.0
+ChIJPULUohoeai4RMt3JCOPbF2g,Discovery Ancol,4,jakarta,20,0.65,0.5,0.05,0.75,0.2,0.6,0.8,0.5,0.25,0.15,0.0
+ChIJPWiRJKA90i0R2NN2pFkcJKI,Kadiga Villas Ubud by GenuineHost,4,bali,20,0.65,0.2,0.05,0.5,0.2,0.45,0.55,0.3,0.05,0.35,0.05
+ChIJPZyYqXcQ0i0Rp0g-a7QoSQI,Embang Homestay,1,bali,20,0.7,0.15,0.0,0.5,0.05,0.05,0.6,0.1,0.4,0.85,0.0
+ChIJPwD-VsRa0i0Rwd9Fd42wha8,"Radisson Blu Resort & Villas, Bali Uluwatu",5,bali,16,0.375,0.25,0.0,0.375,0.125,0.125,0.25,0.25,0.0625,0.3125,0.0625
+ChIJPzX_-_4j0i0RoPo44g0JJ5I,Maar Resort Ubud by iNi Vie Hospitality,5,bali,19,0.7368,0.5789,0.0,0.5263,0.0,0.2632,0.2632,0.2105,0.0526,0.7895,0.0
+ChIJQ-5gIG4R0i0R3MVirlCS--I,Taman Swarga Villa Resort & Spa,3,bali,13,0.7692,0.2308,0.0,0.5385,0.1538,0.8462,0.5385,0.2308,0.0769,0.6154,0.0
+ChIJQ-JVKj_0aS4RlXb6qD3x_ug,Ibis Budget Jakarta Cikini,2,jakarta,20,0.2,0.4,0.25,0.85,0.3,0.5,0.8,0.55,0.3,0.2,0.15
+ChIJQ31xXvz_0S0Ra6PDUxyz-vY,Hi Blue Bali - Melasti Dive Resort,3,bali,11,0.7273,0.4545,0.0,0.3636,0.0,0.2727,0.6364,0.0909,0.1818,0.6364,0.0
+ChIJQ3sJo6BE0i0RNXboYWjMDSU,Villa Hening,5,bali,16,0.5625,0.1875,0.0625,0.4375,0.125,0.625,0.0625,0.0625,0.0,0.6875,0.0
+ChIJQ4tmcWw_0i0RZy7b9IgjxK4,delemon-gatsu,1,bali,11,0.1818,0.3636,0.2727,0.5455,0.1818,0.0,0.3636,0.1818,0.0909,0.0909,0.0
+ChIJQ6CRO41E0i0RQfF-LET4bqY,"Kupu Kupu Jimbaran Hotel, Beach Club and Spa",5,bali,10,0.7,0.3,0.0,0.4,0.2,0.4,0.4,0.1,0.1,0.3,0.0
+ChIJQ7cvPLjzaS4Rz7uGnZkGbKE,Cipta Hotel Pancoran,3,jakarta,20,0.65,0.35,0.1,0.6,0.05,0.45,0.7,0.3,0.05,0.35,0.05
+ChIJQSBHVdos0i0Rn-ioXOvOozg,VILLA PALEM,5,bali,5,0.6,0.0,0.0,0.2,0.0,0.4,0.2,0.0,0.0,0.2,0.0
+ChIJQSUUWByb0S0RFsI8FPs1Q7g,Penginapan sedap malam,1,bali,14,0.3571,0.3571,0.0714,0.5,0.2143,0.1429,0.5,0.2143,0.5,0.2857,0.0
+ChIJQUDWpKFt0i0RQov7dUNnZA8,Bungalow No 7,2,bali,20,0.75,0.3,0.05,0.7,0.2,0.2,0.65,0.4,0.45,0.45,0.0
+ChIJQVVgsodF0i0R4FHjzI1_kaA,Kubu GWK Resort,4,bali,19,0.7368,0.4737,0.0526,0.3684,0.1053,0.5789,0.3684,0.4211,0.0526,0.3684,0.0526
+ChIJQbgR1WIA0i0Ro4U7RyiE1Pc,Tambun Sari Beach Homestay Amed,2,bali,9,0.5556,0.3333,0.0,0.8889,0.4444,0.1111,0.7778,0.2222,0.3333,0.7778,0.0
+ChIJQcjRPFHxaS4RloaWZh7jJoM,The Ritz-Carlton Jakarta Pacific Place,5,jakarta,20,0.65,0.4,0.05,0.35,0.15,0.35,0.55,0.55,0.0,0.25,0.15
+ChIJQeq6rRQJ0i0RVR_3-wtlTo8,Karang awak house candidasa,3,bali,7,0.5714,0.2857,0.0,0.7143,0.4286,0.4286,0.2857,0.0,0.0,0.1429,0.0
+ChIJQf2tMQD10S0Rk3syO9ppvCY,Mountain Peak Kintamani,3,bali,19,0.7895,0.3684,0.0526,0.7368,0.3158,0.1579,0.2632,0.2105,0.0526,0.7895,0.0526
+ChIJQfGN0O31aS4R7fgJOi7XLp0,Orchardz Hotel Industri,4,jakarta,20,0.45,0.25,0.05,0.6,0.15,0.3,0.5,0.5,0.2,0.15,0.15
+ChIJQfLM7zj1aS4RFpehwTa509U,All Sedayu Hotel Kelapa Gading,4,jakarta,19,0.3684,0.3684,0.0,0.7895,0.2105,0.3158,0.6842,0.6842,0.0526,0.1053,0.0
+ChIJQxsidhjzaS4RaLcsxDtHj9Q,Roemah Tebet RedPartner,2,jakarta,6,0.0,0.3333,0.0,0.5,0.1667,0.0,0.1667,0.1667,0.1667,0.3333,0.1667
+ChIJR-RGD9kj0i0RdFsUcBplrt0,The Kayon Resort Ubud Bali,5,bali,20,0.45,0.15,0.1,0.4,0.1,0.35,0.8,0.15,0.25,0.7,0.05
+ChIJR2iTk2oZ0i0RCfBaqUMzBr4,Pita Maha Resort & Spa,5,bali,16,0.5625,0.0,0.0625,0.375,0.125,0.5625,0.4375,0.0625,0.125,0.625,0.0625
+ChIJRSwuz1rxaS4ROnsW1fT0zzE,25hours Hotel Jakarta The Oddbird,5,jakarta,20,0.5,0.05,0.05,0.7,0.15,0.45,0.5,0.35,0.1,0.15,0.0
+ChIJRTYiqnfxaS4R6RKXnjgmO88,UROOMS Panglima Polim,2,jakarta,7,0.4286,0.5714,0.1429,0.8571,0.5714,0.2857,0.4286,0.8571,0.2857,0.1429,0.1429
+ChIJRcVE5gH2aS4RRpr-AR0zm1I,MEL'S DORM,1,jakarta,13,0.3846,0.5385,0.0,0.6154,0.2308,0.0769,0.3077,0.3077,0.1538,0.6154,0.0
+ChIJS55hVe7zaS4RYKQK6V6UnCs,JW MARRIOTT HOTEL JAKARTA,5,jakarta,18,0.4444,0.0,0.0,0.2778,0.0,0.1667,0.7222,0.4444,0.2222,0.2222,0.0556
+ChIJS7cqMyf0aS4RzOhotwE59Uo,City Villa,2,jakarta,8,0.25,0.25,0.0,0.625,0.375,0.25,0.0,0.375,0.375,0.0,0.0
+ChIJS8ZmHl3_0S0RjErLgTeKYRA,Batu Belah Bungalows and Restaurant,5,bali,13,0.5385,0.0769,0.0,0.0769,0.0769,0.2308,0.3846,0.0769,0.0,0.5385,0.0
+ChIJSUcokrYz0i0R45wHbf840tY,Villa Ronggo Mayang,5,bali,7,0.5714,0.2857,0.0,0.1429,0.0,0.5714,0.0,0.0,0.0,0.2857,0.0
+ChIJSXM2XwBF0i0RqHRynbSlPEs,New Kuta Hotel,4,bali,20,0.4,0.35,0.15,0.6,0.25,0.35,0.3,0.45,0.05,0.6,0.05
+ChIJSdyLZF_2aS4RZokg06PF_j0,Hotel Pullman Jakarta Central Park,5,jakarta,17,0.7059,0.1765,0.0588,0.3529,0.1176,0.2353,0.5882,0.4118,0.1765,0.0588,0.0
+ChIJSfVfR1PzaS4RHwlBvCwVGDQ,Aryani Suites Syariah,1,jakarta,6,0.0,0.0,0.3333,0.5,0.1667,0.5,0.1667,0.3333,0.6667,0.0,0.1667
+ChIJSwILTiT2aS4Rbqsd3ZBf3hk,Grand Tropic Suites Hotel Jakarta,4,jakarta,20,0.45,0.35,0.05,0.6,0.25,0.6,0.3,0.35,0.15,0.15,0.0
+ChIJSyjsUyX0aS4RKb4EWhkR_Hs,Morrissey Hotel,5,jakarta,19,0.7895,0.3158,0.0526,0.3684,0.0,0.2632,0.7895,0.2632,0.1053,0.0526,0.0
+ChIJSzFomHfzaS4RGhw-hDxpNRY,Fazza Syariah RedPartner,2,jakarta,7,0.5714,0.2857,0.1429,0.2857,0.1429,0.0,0.4286,0.4286,0.1429,0.1429,0.4286
+ChIJTWTPEn33aS4RWvfOXvXmbJg,OYO 90304 Cosmo Tanjung Duren,2,jakarta,8,0.5,0.25,0.75,1.0,0.25,0.0,0.0,0.0,0.25,0.0,0.0
+ChIJTb4stfT30S0RhhmreTAzeh0,Pondok Manoka,3,bali,10,0.7,0.4,0.0,0.4,0.2,0.3,0.2,0.4,0.1,0.7,0.2
+ChIJTcSEQnSJ0S0RbbITXooapzQ,Strawberry Hill Hotel And Restaurant,2,bali,20,0.5,0.25,0.05,0.45,0.2,0.05,0.65,0.2,0.25,0.3,0.1
+ChIJTd5JLmRb0i0R7KwbEQ2B-oQ,PURI PANDAWA RESORT,4,bali,20,0.55,0.25,0.0,0.25,0.05,0.2,0.25,0.25,0.1,0.65,0.0
+ChIJTdI6qlP1aS4RZH2lHjWy9eE,Wisma Gading Indah (WGI),1,jakarta,6,0.1667,0.0,0.3333,0.5,0.3333,0.1667,0.1667,0.1667,0.1667,0.1667,0.0
+ChIJTf43hq1z0i0Rg6Z0ryJrgVo,Denbencingah Triangle Cottage,2,bali,5,0.4,0.0,0.0,0.0,0.0,0.2,0.2,0.0,0.2,0.4,0.0
+ChIJU18TW6X2aS4Rf8LTGolkDN4,Tondano Residence Jakarta,1,jakarta,9,0.3333,0.1111,0.0,0.3333,0.1111,0.2222,0.3333,0.2222,0.3333,0.1111,0.0
+ChIJU2Nm_3px0i0R6envvEZTT0U,Arta Loka Hotel & Villa and Restaurant,2,bali,10,0.6,0.3,0.0,0.3,0.0,0.3,0.1,0.3,0.1,0.0,0.0
+ChIJU5utE-1u0S0R4dmT8sb2WOU,Pondok Rahayu Guest House,1,bali,7,0.4286,0.4286,0.0,0.4286,0.1429,0.5714,0.1429,0.0,0.0,0.2857,0.1429
+ChIJU9sKFOL1aS4R07GmQenb60A,Nite & Day Hotel Mangga Besar,2,jakarta,20,0.4,0.35,0.1,0.75,0.45,0.25,0.4,0.4,0.55,0.25,0.1
+ChIJU9sdx5M40i0RONuebTYdehI,Cove Arganta - Coliving & Hotel Canggu,1,bali,13,0.6154,0.3846,0.1538,0.5385,0.2308,0.2308,0.0769,0.2308,0.3077,0.3077,0.1538
+ChIJUQ5rX536aS4Rk_46dytn0Hg,Tamarin Hotel Wahid Hasyim Jakarta,4,jakarta,20,0.6,0.3,0.05,0.7,0.25,0.45,0.6,0.8,0.45,0.25,0.1
+ChIJUWeGjyJF0i0R0ryolo_dmq0,Puri Sadewa Balangan,2,bali,5,0.4,0.4,0.0,0.4,0.4,0.4,0.6,0.0,0.2,0.6,0.2
+ChIJUdL9uvf1aS4Rm8PhcUzEiXM,Amaris Hotel Mangga Dua Square,2,jakarta,12,0.3333,0.25,0.0,0.5,0.1667,0.0833,0.6667,0.4167,0.25,0.25,0.0
+ChIJV-l6aBVF0i0R31MB84vn28s,Villa Maja Boutique Hotel,4,bali,9,0.6667,0.6667,0.0,0.5556,0.0,0.8889,0.2222,0.3333,0.1111,0.6667,0.0
+ChIJV1u-25r10S0RcyEDpUC3wtE,Oculus bali,5,bali,20,0.6,0.15,0.1,0.5,0.2,0.2,0.85,0.2,0.2,0.75,0.05
+ChIJV6zrKSRF0i0RUTb9ha-8MEw,Willy Homestay,1,bali,8,0.5,0.625,0.0,0.5,0.375,0.25,0.75,0.125,0.125,0.25,0.125
+ChIJV8BLuslB0i0RLFttdUE-rsc,Louto Dmell Villa & Deluxe,2,bali,10,0.6,0.4,0.1,0.7,0.4,0.2,0.7,0.3,0.0,0.3,0.1
+ChIJVR7bgIH2aS4Rc1l7SgwRpYU,Hotel Tugu Asri,1,jakarta,12,0.1667,0.0,0.25,0.25,0.1667,0.3333,0.25,0.1667,0.3333,0.0833,0.0833
+ChIJVSCkrkEU0i0RPk5vn3xOj-U,RUMAH LUWIH BEACH RESORT,5,bali,20,0.5,0.2,0.0,0.5,0.0,0.45,0.45,0.3,0.05,0.8,0.1
+ChIJVTLUqfn1aS4RkIO5TSsHwB4,Hotel Sanrina,2,jakarta,13,0.3846,0.0769,0.1538,0.3846,0.1538,0.1538,0.2308,0.3077,0.3846,0.1538,0.0769
+ChIJVVROjQ_xaS4RDz8hn9-TWxM,RedDoorz Premium near Stasiun Lenteng Agung,3,jakarta,18,0.4444,0.2222,0.2222,0.8333,0.2778,0.3333,0.2222,0.3889,0.5,0.1111,0.0556
+ChIJVVVOVHg40i0RWk-hxkpnsn8,Kosone Hostel,1,bali,20,0.6,0.4,0.0,0.5,0.15,0.6,0.7,0.05,0.2,0.3,0.1
+ChIJW02bOblG0i0RkYRRKZDO7hU,Hotel Palm Garden,1,bali,20,0.4,0.55,0.05,0.7,0.5,0.55,0.15,0.55,0.45,0.5,0.05
+ChIJW2f5ru_1aS4Rzx-Y5BjBJPI,MAXWELL Hotel Jakarta,3,jakarta,20,0.6,0.25,0.15,0.9,0.4,0.45,0.3,0.3,0.55,0.15,0.05
+ChIJW5nGlLIi0i0RtLWCIzF2eks,Suraya Ubud Villa,2,bali,6,0.6667,0.1667,0.0,0.3333,0.3333,0.6667,0.1667,0.3333,0.1667,0.5,0.0
+ChIJW8jStksv0i0R2X8OiyO9kTw,Antagana Retreat,3,bali,8,0.625,0.25,0.0,0.25,0.0,0.25,0.5,0.0,0.125,0.625,0.0
+ChIJWQhhTgjyaS4RdHZvL8Qg3II,Urbanest Inn House TB Simatupang,1,jakarta,20,0.5,0.4,0.05,0.65,0.2,0.65,0.65,0.3,0.3,0.15,0.2
+ChIJWRiTkg100i0RPsPCEPdS718,Bamboo Bungalow,2,bali,10,0.4,0.3,0.0,0.4,0.2,0.0,0.4,0.2,0.1,0.5,0.0
+ChIJWS_cFAIj0i0R_mKN1uo1uyI,Ayung Resort Ubud,5,bali,7,0.5714,0.2857,0.0,0.1429,0.0,0.0,0.2857,0.4286,0.1429,0.5714,0.0
+ChIJWUCujh_U0y0RV_RMJ8SVePI,Medewi Secret SurfCamp,4,bali,10,0.6,0.1,0.0,0.2,0.0,0.0,0.1,0.1,0.2,0.2,0.0
+ChIJWUWxDnj3aS4RoOt7rEc98j4,Marrakesh Inn,4,jakarta,19,0.3158,0.3158,0.1579,0.6316,0.2105,0.4211,0.3158,0.2632,0.3158,0.1579,0.0526
+ChIJWX3wZpw50i0R_oe8R1IBOzA,EHOA NYANYI BEACH Boutique Hotel,4,bali,12,0.5833,0.25,0.0,0.5,0.0,0.4167,0.5,0.0833,0.25,0.25,0.0833
+ChIJWZ5GzS_saS4R0LvA6z8vIuE,Wisma Makara UI,3,jakarta,20,0.6,0.35,0.15,0.75,0.45,0.5,0.75,0.5,0.35,0.3,0.0
+ChIJWbYxuLZt0i0RsU0ZF6VzDtE,The Soggol Lembongan,3,bali,13,0.6923,0.6923,0.0769,0.6154,0.3077,0.1538,0.3846,0.3846,0.2308,0.3077,0.0769
+ChIJX-_fmL32aS4R1s7lGt-UI64,Hotel Santika Premiere Slipi Jakarta,4,jakarta,14,0.8571,0.4286,0.0,0.7857,0.2143,0.2857,1.0,0.2857,0.0714,0.2143,0.0714
+ChIJX0D47R8X0i0RmOB3C6no9dU,thewakanda A Pramana Experience,5,bali,20,0.75,0.35,0.1,0.95,0.35,0.6,0.55,0.2,0.2,0.7,0.05
+ChIJX7mzA_zwaS4Ry5QyI6s09LM,Losari Blok M Hotel Jakarta,3,jakarta,17,0.2941,0.2941,0.0588,0.2941,0.2353,0.1176,0.2353,0.5882,0.2353,0.0588,0.1176
+ChIJX8Rg1cPxaS4RoD6_gIu5EHU,Sultan Residence Syariah,3,jakarta,7,0.1429,0.0,0.2857,0.5714,0.1429,0.1429,0.0,0.4286,0.4286,0.1429,0.0
+ChIJXRTgPguG0S0RBZOlnq6g0uw,Puri Sunset Homestay,2,bali,18,0.4444,0.2778,0.0,0.3333,0.1667,0.0556,0.2778,0.2222,0.2222,0.6667,0.0
+ChIJXRkjuUs90i0RRsQurrz61Q8,Visesa Ubud Resort,5,bali,20,0.25,0.2,0.05,0.5,0.05,0.4,0.35,0.25,0.15,0.65,0.0
+ChIJXS2uQDD0aS4ROFlsU3psnIY,Park Hyatt Jakarta,5,jakarta,20,0.5,0.1,0.05,0.45,0.25,0.35,0.7,0.4,0.15,0.4,0.0
+ChIJXSKa0y8J0i0RMVqSWT4xdBY,At The Beach Candidasa,3,bali,12,0.5833,0.25,0.0,0.5,0.1667,0.0833,0.25,0.3333,0.0833,0.5,0.0833
+ChIJXaBzqOVt0i0RH3cyTYo9I9M,Ayu Hill Bungalows,1,bali,20,0.65,0.3,0.0,0.45,0.05,0.1,0.35,0.25,0.2,0.55,0.0
+ChIJXbWJAmH2aS4Relot5w0HEJI,Bed and Breakfast Tomang,1,jakarta,13,0.3846,0.3077,0.0,0.6154,0.3846,0.2308,0.6154,0.3077,0.1538,0.3077,0.0
+ChIJY0hnMyoj0i0RfAGZL_k-CSU,"Capella Ubud, Bali",5,bali,6,0.5,0.1667,0.0,0.3333,0.3333,0.1667,0.5,0.0,0.3333,0.3333,0.1667
+ChIJYSbfYUvX0y0REUAzlCE7RA4,Jungle House - Surf & Stay,2,bali,12,0.4167,0.1667,0.0,0.25,0.0833,0.25,0.1667,0.1667,0.0833,0.1667,0.0
+ChIJYSw98ZvzaS4RtessqCIrQSM,Citadines Gatot Subroto Jakarta,5,jakarta,20,0.9,0.3,0.05,0.65,0.15,0.45,0.3,0.35,0.1,0.3,0.0
+ChIJYWEiuVTxaS4RuDjS3An3WA4,Arion Suites Hotel Kemang,4,jakarta,20,0.75,0.35,0.05,0.65,0.25,0.45,0.7,0.4,0.15,0.15,0.05
+ChIJYemjeVDxaS4RqODLwYfHbtM,"The Langham, Jakarta",5,jakarta,20,0.75,0.15,0.0,0.55,0.05,0.45,0.6,0.2,0.05,0.3,0.0
+ChIJYfZfW5OJ0S0RdVjdPsZ7IdA,Bali Tree House Pelangi,3,bali,14,0.4286,0.1429,0.0,0.3571,0.2857,0.0714,0.4286,0.1429,0.0,0.5714,0.2143
+ChIJYzugtvn1aS4RJrPFDhrvbUI,Plaza Hotel Harco Mangga Dua,3,jakarta,14,0.1429,0.3571,0.0,0.5,0.2857,0.0714,0.5714,0.5,0.4286,0.0,0.0
+ChIJZ-o2gJ32aS4RgELLECjOEvE,I Home Residence,1,jakarta,15,0.3333,0.4,0.0,0.5333,0.3333,0.1333,0.4,0.4,0.2,0.0667,0.0
+ChIJZ1nBhqPzaS4Rz7bsXmwJS98,Four Seasons Hotel Jakarta,5,jakarta,16,0.75,0.25,0.0625,0.6875,0.125,0.25,0.625,0.375,0.1875,0.25,0.0625
+ChIJZ2C4HQD0aS4RSUy4VWj8Rus,MAVEN Buncit,3,jakarta,15,0.0667,0.0667,0.3333,0.6667,0.2,0.1333,0.0667,0.1333,0.4,0.0667,0.0
+ChIJZ3aoRySNaS4RjqGBKLFrwjg,RedDoorz Syariah @ Sakura Hotel Duren Sawit,1,jakarta,9,0.4444,0.5556,0.0,1.0,0.5556,0.1111,0.5556,0.3333,0.1111,0.0,0.1111
+ChIJZ7ZuDNv3aS4RCpuuQFMYtc4,Jakarta City Hotel,2,jakarta,5,0.6,0.2,0.2,0.6,0.0,0.2,0.0,0.4,0.2,0.0,0.0
+ChIJZ7qq5L5a0i0RqacqbjZV520,Flamingo Aquila,3,bali,5,0.8,0.2,0.0,0.8,0.0,0.4,0.4,0.4,0.2,0.2,0.2
+ChIJZ8YGhPjtaS4Rpe_mcUtIb2A,Graha Kebagusan 21,1,jakarta,7,0.5714,0.5714,0.0,0.5714,0.1429,0.0,0.1429,0.0,0.1429,0.1429,0.0
+ChIJZRBmukvxaS4Rtbqwbj04x0A,Hotel Mulia,5,jakarta,20,0.75,0.2,0.0,0.25,0.0,0.2,0.65,0.35,0.0,0.15,0.0
+ChIJZTtywAj0aS4R1wbbciuT7Xc,Hotel Gran Melia Jakarta,5,jakarta,20,0.7,0.4,0.05,0.45,0.05,0.25,0.45,0.4,0.05,0.25,0.05
+ChIJZUUR40s90i0RDZ4NrILQ_no,Ben's Homestay,1,bali,8,0.375,0.125,0.0,0.25,0.125,0.25,0.125,0.125,0.0,0.125,0.0
+ChIJZYTdwDlt0i0R6DtiWHcXgdE,Castaway Island Hostel,1,bali,10,0.8,0.5,0.0,0.5,0.2,0.3,0.3,0.1,0.0,0.2,0.0
+ChIJZa-BQgDxaS4RYiaOkeaZ8-I,Discovery SCBD,5,jakarta,15,0.5333,0.1333,0.0,0.2667,0.0,0.4667,0.3333,0.4,0.1333,0.1333,0.0
+ChIJZfY8R1490i0RkWgz-IoDWbc,Karang Lila Bhuana Resort Ubud,3,bali,10,0.7,0.3,0.1,0.6,0.1,0.3,0.5,0.1,0.0,0.5,0.0
+ChIJZxasMij10S0RI7SxUvXUqbA,Ayodya Batur Villa,4,bali,20,0.65,0.2,0.0,0.6,0.15,0.3,0.55,0.25,0.15,0.75,0.05
+ChIJ_95DpL32aS4RZS6aIekms3k,Blue Sky Hotel Petamburan,3,jakarta,20,0.8,0.55,0.25,0.75,0.3,0.25,0.85,0.55,0.25,0.1,0.05
+ChIJ_9sJ7DT1aS4RPxP5uTp5z0U,HARRIS Hotel & Conventions Kelapa Gading,4,jakarta,10,0.6,0.4,0.1,0.5,0.1,0.5,0.6,0.6,0.0,0.0,0.0
+ChIJ_QOEE2EA0i0Rdnz6E_1lelU,Lumbung Sari Home Stay Amed,2,bali,6,0.5,0.5,0.0,0.5,0.0,0.0,0.5,0.0,0.1667,0.8333,0.0
+ChIJ_Q_w3wT1aS4RFLhQflz1enQ,C'One Hotel Cempaka Putih,3,jakarta,13,0.3846,0.3077,0.0,0.3846,0.3077,0.0,0.2308,0.3846,0.2308,0.1538,0.0769
+ChIJ_S5o9sNt0i0RHD2EqxPBA2U,W guest.house,1,bali,5,0.6,0.2,0.0,0.2,0.2,0.0,0.2,0.4,0.2,0.6,0.0
+ChIJ_VelIVXyaS4R9_e-oLj_xDI,"Swiss-Belresidences Kalibata, Jakarta",4,jakarta,9,0.8889,0.5556,0.0,0.8889,0.3333,0.3333,0.7778,0.3333,0.1111,0.3333,0.0
+ChIJ_YxoFD8j0i0Rl5beYptq3gI,Aventus Resort Ubud,3,bali,12,0.5,0.3333,0.0,0.4167,0.0833,0.1667,0.3333,0.1667,0.0,0.5833,0.0
+ChIJ_ZC9An0A0i0RsAulTegxf8E,Bali Diversity Dive Resort,3,bali,6,0.8333,0.5,0.0,0.6667,0.0,0.5,0.1667,0.0,0.1667,0.0,0.0
+ChIJ__P-LQBB0i0Rwp6wlqZI7Qs,Alba Inn by SooBali,2,bali,10,0.9,0.6,0.0,0.6,0.1,0.0,0.5,0.5,0.3,0.5,0.0
+ChIJ__PDBX6b0S0RXxcAg2GLbdI,Cubi Haus,5,bali,7,0.5714,0.2857,0.0,0.4286,0.1429,0.0,0.1429,0.1429,0.0,0.8571,0.0
+ChIJ______8j0i0Ry-zBb3KRvNo,The Mansion Resort Hotel & Spa,5,bali,14,0.5,0.1429,0.0714,0.2857,0.0,0.3571,0.2857,0.0714,0.0714,0.1429,0.0
+ChIJ_adMRWs90i0RlnrMnk7f6X0,Gdas Bali Health and Wellness Resort,5,bali,20,0.7,0.2,0.0,0.4,0.1,0.7,0.7,0.05,0.15,0.4,0.0
+ChIJ_ckRHN_zaS4RDhj-cV9ww9E,FRONTONE SYARIAH RESIDENCE MAMPANG,1,jakarta,20,0.65,0.5,0.1,0.8,0.5,0.05,0.65,0.75,0.45,0.4,0.15
+ChIJ_ekq7AL0aS4RCbdju1I995U,AYANA Midplaza Jakarta,5,jakarta,20,0.65,0.2,0.0,0.5,0.25,0.4,0.6,0.5,0.1,0.2,0.0
+ChIJ_fZWgR9E0i0RO4aL1fA8dyQ,Hotel Aston Priority Simatupang & Conference Center,4,jakarta,9,1.0,0.2222,0.1111,0.7778,0.2222,0.5556,1.0,0.1111,0.1111,0.0,0.0
+ChIJ_foHy1XxaS4RVJ7L7nQJtA8,Mangkuluhur ARTOTEL Suites,5,jakarta,20,0.55,0.25,0.1,0.55,0.15,0.25,0.7,0.4,0.05,0.1,0.05
+ChIJ_zANQD3uaS4RR8ux1XAcl78,Pondok Labu Residence,2,jakarta,19,0.5789,0.7368,0.0526,0.6842,0.2105,0.7368,0.3684,0.4737,0.2105,0.2632,0.1053
+ChIJa11FuQD2aS4R0gywtsyr21k,Pinangsia Hotel,1,jakarta,5,0.2,0.2,0.2,0.2,0.2,0.0,0.4,0.2,0.2,0.0,0.0
+ChIJa7KhDFVF0i0RCFXs7Onr_CQ,Cantika Guest House Uluwatu,2,bali,6,0.3333,0.1667,0.1667,0.5,0.1667,0.3333,0.1667,0.1667,0.0,0.1667,0.0
+ChIJa7qeNKVG0i0RXX5EqTTY1bk,Kuta Sari House,2,bali,11,0.6364,0.3636,0.0,0.5455,0.2727,0.1818,0.1818,0.5455,0.6364,0.4545,0.0
+ChIJa9v6KCM90i0RHxY7FogiSvc,Cahyatika Guest House,1,bali,12,0.5833,0.4167,0.0,0.75,0.0,0.4167,0.1667,0.1667,0.0,0.3333,0.0
+ChIJaRw9ydPxaS4RyuIZOssfgw0,Fairview Hotel by ARTOTEL,4,jakarta,12,0.6667,0.25,0.0,0.6667,0.0833,0.1667,0.5833,0.75,0.25,0.0,0.0833
+ChIJaTwvHwHxaS4R1PI36D1Up8w,Capital O 3300 Nadjara Residence Syariah,2,jakarta,20,0.45,0.35,0.6,1.0,0.5,0.35,0.15,0.15,0.7,0.1,0.1
+ChIJaWoxjT5B0i0Rix-S0vaT28o,Marine Bay Sanur,4,bali,13,0.6923,0.1538,0.0,0.5385,0.0,0.7692,0.7692,0.2308,0.1538,0.1538,0.0
+ChIJaXpchHJt0i0RiGc616C0I1A,Coconut Village Guest House,2,bali,9,0.6667,0.4444,0.0,0.6667,0.1111,0.6667,0.5556,0.2222,0.4444,0.2222,0.0
+ChIJa_RUrgpt0i0Rxqo0AxCNwZs,Nusa Bagus Homestay,1,bali,7,0.7143,0.7143,0.0,0.8571,0.2857,0.0,1.0,0.4286,0.4286,0.0,0.0
+ChIJacD2tUY_0i0RW-Z3m7Usyi4,Hotel Warta Sari,1,bali,16,0.125,0.25,0.1875,0.4375,0.3125,0.0625,0.125,0.3125,0.3125,0.0625,0.0
+ChIJacQQb5EG0i0RUElVmU0Oo2I,Pondok Lembah Dukuh Homestay,1,bali,13,0.4615,0.2308,0.0,0.2308,0.1538,0.5385,0.4615,0.1538,0.3077,0.7692,0.0
+ChIJafikawCH0S0RUGnUIeQlJ3s,Camaradvipa Retreat Munduk,3,bali,10,0.7,0.2,0.0,0.6,0.1,0.2,0.3,0.1,0.2,0.6,0.0
+ChIJaxqK__-_aC4RbYQbgTDakSE,The Ubud Village Resort & Spa,5,bali,20,0.55,0.1,0.0,0.4,0.1,0.55,0.35,0.25,0.1,0.4,0.05
+ChIJb-GYZtpE0i0RpHxt_Tag970,Buana Bali Villas & Spa,4,bali,20,0.5,0.15,0.1,0.8,0.25,0.9,0.4,0.15,0.3,0.3,0.0
+ChIJb2rgJ4Vz0i0RjBG_j-wcFCc,Kuwera Homestay,2,bali,6,0.8333,0.5,0.0,0.5,0.1667,0.3333,0.5,0.5,0.5,0.0,0.1667
+ChIJb4qAagYY0i0REWXLy7cNPy4,Villa Kubu Agung,2,bali,8,0.5,0.375,0.0,0.625,0.0,0.5,0.75,0.0,0.0,0.375,0.0
+ChIJb4sn_4nzaS4Rqdo0mfWvxWM,Hotel Global Syariah,2,jakarta,6,0.5,0.0,0.0,0.1667,0.0,0.0,0.0,0.1667,0.0,0.0,0.0
+ChIJb8ihKEMA0i0RmomoDaRomqA,Lucky Paradise Bungalows on The Beach,2,bali,18,0.6111,0.1667,0.1667,0.5556,0.4444,0.3333,0.2778,0.2778,0.3333,0.6667,0.1111
+ChIJbQNeDx7yaS4RcIRn47PD4J0,V Residence,1,jakarta,12,0.1667,0.3333,0.0833,0.25,0.0833,0.25,0.1667,0.3333,0.1667,0.1667,0.0833
+ChIJbU2hCCoP0i0RCT2AQe4-ros,"Ayu Tamansari, Manggis, Karangasem",2,bali,6,0.5,0.1667,0.0,0.5,0.1667,0.6667,0.6667,0.1667,0.1667,0.3333,0.1667
+ChIJbW7bUZFa0i0RKEgIpf2s3r8,Bubble Hotel Bali,1,bali,20,0.85,0.15,0.0,0.25,0.05,0.2,0.65,0.15,0.15,0.45,0.0
+ChIJbXziop6G0S0RaqqSiQx7wss,Yoga Homestay,2,bali,8,0.625,0.375,0.0,0.375,0.125,0.125,0.5,0.125,0.25,0.75,0.0
+ChIJbZtbHj-b0S0R3CnXLeKfnp8,The Central Lovina Hotel & Restaurant,1,bali,20,0.7,0.25,0.05,0.3,0.05,0.45,0.55,0.5,0.3,0.65,0.05
+ChIJbf38vD6b0S0RfV8OmBy_oJ4,Summer Guesthouse Lovina,4,bali,11,0.5455,0.4545,0.0,0.3636,0.0909,0.3636,0.2727,0.2727,0.0909,0.3636,0.0
+ChIJc0-uZZ9t0i0R-cNkY1R9X64,LembonganBagusVilla,1,bali,5,0.4,0.6,0.2,0.6,0.8,0.6,0.6,0.2,0.2,0.2,0.0
+ChIJc0ZV-uv1aS4Rxk-usfktV5s,Hotel Alia Cikini,2,jakarta,20,0.45,0.5,0.05,0.75,0.1,0.4,0.8,0.6,0.4,0.2,0.05
+ChIJc3HhEm_xaS4R2QvcEkJFQ54,Hotel GranDhika Iskandarsyah,4,jakarta,18,0.6667,0.3889,0.0,0.7222,0.1111,0.3889,0.7222,0.7778,0.1667,0.2778,0.0
+ChIJcXR3eVtA0i0Rwnwsx_XxRyU,RedDoorz near Pantai Sanur Bali,2,bali,15,0.6667,0.0,0.2,0.3333,0.1333,0.1333,0.1333,0.3333,0.2667,0.4,0.0667
+ChIJcagCIgD30S0R9Syq2hHfZR8,Kintamani Breeze,4,bali,20,0.5,0.15,0.15,0.45,0.2,0.15,0.2,0.15,0.2,0.5,0.0
+ChIJcbOByhXxaS4Roo4wTpVnXGs,Veranda Hotel Pakubuwono,4,jakarta,8,1.0,0.375,0.0,0.25,0.0,0.125,0.625,0.0,0.0,0.25,0.0
+ChIJccNX206b0S0RUBmWyaTjCLY,The Manja Villa & Retreat Lovina Bali,3,bali,6,0.8333,0.0,0.0,0.5,0.1667,0.5,0.1667,0.0,0.1667,0.6667,0.0
+ChIJcefdInz_zS0R_Q7Tk6sK_d0,Sinar Bali 2,1,bali,20,0.45,0.5,0.05,0.6,0.15,0.05,0.4,0.05,0.4,0.6,0.05
+ChIJczOCRrv2aS4Rpc0Zswj2UPY,Onyx Residence,1,jakarta,7,0.4286,0.1429,0.0,0.4286,0.0,0.0,0.2857,0.4286,0.4286,0.1429,0.0
+ChIJd-hgTUz0aS4RvMueNDzvxQY,Wisma Bintang,2,jakarta,20,0.5,0.1,0.45,0.85,0.5,0.35,0.25,0.3,0.4,0.0,0.0
+ChIJd0jjAhD0aS4RLE3lyytjvFU,Royal Kuningan Hotel,4,jakarta,20,0.3,0.3,0.0,0.5,0.1,0.5,0.15,0.35,0.05,0.35,0.0
+ChIJd0svyVlB0i0RuKyFgRMOU9M,Vin stay renon,2,bali,11,0.4545,0.5455,0.3636,0.7273,0.3636,0.1818,0.0909,0.1818,0.2727,0.1818,0.0909
+ChIJd2czjYk_0i0R0wVgNMTmm8g,Fouralivin,5,bali,9,0.4444,0.2222,0.1111,0.4444,0.2222,0.5556,0.2222,0.4444,0.2222,0.3333,0.0
+ChIJd37s2fQdai4RaSWlHQu9Dyk,Gold Coast Sea View Apartment - Bahama Tower,4,jakarta,20,0.35,0.3,0.1,0.35,0.3,0.25,0.25,0.45,0.2,0.4,0.0
+ChIJd3zc1CDyaS4RDyebqkSBQq8,Hotel 678 Kemang,3,jakarta,7,0.1429,0.0,0.0,0.4286,0.0,0.0,0.0,0.1429,0.2857,0.1429,0.0
+ChIJd4SDXFFF0i0RZEWeFGWsqJk,Kutuh Manak Guest House,2,bali,8,0.625,0.625,0.125,0.75,0.25,0.75,0.375,0.5,0.125,0.375,0.25
+ChIJd6v0Vi3yaS4Rl5HOOED1lV4,Sisca Guest House,2,jakarta,6,0.0,0.0,0.1667,0.1667,0.1667,0.1667,0.0,0.1667,0.3333,0.0,0.0
+ChIJd9F4mwPyaS4Rdv6dbqRPBgI,Sahati Hotel,3,jakarta,20,0.6,0.5,0.05,0.75,0.1,0.45,0.9,0.55,0.15,0.05,0.0
+ChIJdR90BJ-G0S0RLR7NhuKCSHM,Atres Villa,1,bali,10,0.8,0.4,0.0,0.5,0.2,0.8,0.5,0.1,0.4,0.8,0.1
+ChIJdRFIx1T10S0ROlK3i8y542s,Batur view Homestay - Loft,4,bali,20,0.5,0.45,0.15,0.9,0.35,0.25,0.7,0.5,0.65,0.8,0.0
+ChIJdUk6pTI90i0RYG5mFmHOjAc,MATHIS Retreat Ubud,4,bali,11,0.8182,0.1818,0.1818,0.6364,0.2727,0.6364,0.8182,0.1818,0.1818,0.7273,0.0
+ChIJdV5N7Ds90i0RUTLyADl0lRA,Adil Villa & Resort - Ubud,4,bali,20,0.5,0.3,0.05,0.6,0.15,0.5,0.75,0.35,0.15,0.75,0.0
+ChIJd_pTEuQ90i0RG_NuifCxuqs,Ashva Swiss-Belresort Ubud,5,bali,14,0.8571,0.3571,0.0,0.3571,0.0,0.1429,0.5714,0.0,0.0,0.2143,0.0
+ChIJdakWCZn3aS4Rmjv2b4ns5Ds,House Of Arsonia Bougainvillea,3,jakarta,14,0.0714,0.2143,0.1429,0.4286,0.0714,0.0714,0.3571,0.5,0.2143,0.0714,0.1429
+ChIJde4gQS33aS4R7gswrUsCMDI,Somerset Sudirman Jakarta,5,jakarta,20,0.6,0.3,0.2,0.8,0.15,0.55,0.8,0.6,0.2,0.55,0.05
+ChIJdetmder1aS4RI6PkyGJOb4Q,Alpine Hotel,1,jakarta,15,0.3333,0.2,0.1333,0.6667,0.0667,0.2667,0.2,0.2667,0.1333,0.0667,0.0
+ChIJdxAU26DxaS4R3SDDVOmpjEI,Senayan Stay,2,jakarta,20,0.4,0.5,0.05,1.0,0.9,0.2,0.4,0.55,0.45,0.1,0.05
+ChIJe0Vy0mk90i0R33I4dL2AoPQ,Hartaning House by GenuineHost,2,bali,10,0.9,0.3,0.1,0.6,0.1,0.2,0.3,0.2,0.3,0.1,0.0
+ChIJe0vdwD3x0S0Rg44qBQhdfsc,Villa Dangka Kintamani Mitra RedDoorz,2,bali,19,0.4211,0.3684,0.0526,0.2632,0.2632,0.6316,0.2632,0.1579,0.0526,0.3158,0.0
+ChIJe9NkeZRd0S0RZRyb4twl5mQ,melaya beach resort & resto,4,bali,16,0.375,0.375,0.0625,0.4375,0.1875,0.25,0.4375,0.0625,0.0625,0.625,0.0
+ChIJeZONpPj1aS4R33CW4mfnLn4,Twins Manggadua,2,jakarta,17,0.2941,0.4706,0.0588,0.5882,0.2941,0.0,0.5882,0.8235,0.3529,0.0588,0.2353
+ChIJe_TFuKVt0i0R69v_3iLfMo0,Villa Sayang,5,bali,13,0.8462,0.1538,0.0,0.1538,0.0,0.7692,0.5385,0.2308,0.1538,0.6923,0.0
+ChIJe_xYH0bxaS4RJaber5AT3_g,Best Western Senayan,3,jakarta,20,0.55,0.35,0.1,0.75,0.25,0.15,0.8,0.7,0.2,0.25,0.1
+ChIJeaKyvuiW0S0RtMh20HkU7P4,The Beach Front Villas (North Bali),4,bali,6,0.0,0.0,0.0,0.0,0.1667,0.5,0.0,0.0,0.0,0.1667,0.0
+ChIJecGaDbP1aS4RQfwUdg4zvUA,Hotel Maxim Senen Jakarta,2,jakarta,13,0.3077,0.2308,0.3077,0.8462,0.3077,0.0769,0.0769,0.4615,0.4615,0.0769,0.0769
+ChIJedvMCQY50i0REn_O_Pc7Lmo,Beyond Bungalows,3,bali,15,0.6667,0.4,0.0667,0.6,0.1333,0.5333,0.2667,0.6,0.2,0.2667,0.0667
+ChIJeyZTNok90i0R1rbow22SXeY,Weda Cita,5,bali,10,0.7,0.2,0.1,0.8,0.3,0.4,0.5,0.0,0.5,0.3,0.1
+ChIJf1qrpDT1aS4RybvDo2bLxyE,RedDoorz near ITC Mangga Dua,2,jakarta,9,0.2222,0.2222,0.3333,0.5556,0.3333,0.0,0.3333,0.4444,0.1111,0.0,0.0
+ChIJf3EZE0LtaS4RLm5SGvRfxws,Hotel Kartika One,3,jakarta,20,0.35,0.75,0.15,0.8,0.5,0.25,0.65,0.75,0.3,0.35,0.2
+ChIJf4H5nOX1aS4R3JEtSbUIOYU,Hotel California jakarta,2,jakarta,11,0.0909,0.0909,0.2727,0.2727,0.1818,0.0,0.1818,0.1818,0.0909,0.0909,0.0
+ChIJfQldqF7V0y0RWP2HdOzCe3U,Ayumar Homestay Medewi,3,bali,10,0.4,0.2,0.1,0.3,0.1,0.5,0.4,0.2,0.0,0.2,0.2
+ChIJfSoKRE7xaS4RGKHHjd-1uDY,HARRIS Suites fX Sudirman - Jakarta,4,jakarta,8,0.125,0.25,0.0,0.875,0.0,0.25,0.625,1.0,0.0,0.75,0.0
+ChIJfYU--f450i0R9uZU8YKky5U,Lilis Cempaka Mas Guesthouse,2,bali,5,0.2,0.6,0.2,0.4,0.0,0.8,0.2,0.2,0.4,0.4,0.0
+ChIJfcxvqXRt0i0Ro0M8DRWxHuM,Bobo bungalow,1,bali,6,0.3333,0.8333,0.0,0.6667,0.5,0.1667,0.5,0.0,0.5,0.3333,0.0
+ChIJfwPTvCf1aS4R_ajixc9rJAc,Shakti Capsule Hotel,1,jakarta,20,0.6,0.6,0.1,0.7,0.8,0.25,0.25,0.65,0.7,0.1,0.3
+ChIJfxthWiP1aS4R-K6wsMUX0XA,Leaf Hotel Mangga Besar,1,jakarta,9,0.7778,0.2222,0.1111,0.4444,0.2222,0.1111,0.4444,0.2222,0.5556,0.0,0.0
+ChIJg-XPaD6b0S0RqM1Mo2IMko8,Taman Lily's,1,bali,6,0.3333,0.1667,0.0,0.5,0.1667,0.6667,0.3333,0.1667,0.3333,0.1667,0.0
+ChIJg-m0qVzxaS4RPVgs1VQ3U9E,Tuju Abuserin Syariah,1,jakarta,20,0.4,0.45,0.15,0.65,0.4,0.1,0.45,0.4,0.75,0.05,0.1
+ChIJg6YN_N71aS4RcnnwIvrha3U,Alltrue Lite Hotel Senen Jakarta,3,jakarta,7,0.7143,0.7143,0.1429,0.8571,0.4286,0.0,0.1429,0.7143,0.1429,0.0,0.0
+ChIJg91eFLtG0i0R93kNr7a8y1U,Puri Asih Hotel,1,bali,20,0.7,0.15,0.0,0.5,0.15,0.15,0.15,0.7,0.35,0.6,0.05
+ChIJg9OCX48t0i0R9RiUofTm7vw,Surya Homestay,1,bali,6,0.1667,0.1667,0.0,0.1667,0.1667,0.0,0.5,0.0,0.3333,0.0,0.0
+ChIJgT2VMfvxaS4RPmUVn1usgVQ,SOTIS HOTEL KEMANG JAKARTA,4,jakarta,15,0.6667,0.1333,0.1333,0.1333,0.0,0.0667,0.8,0.0667,0.2667,0.0667,0.0
+ChIJgXP33u3xaS4R5nHrtob9pgw,"Bobopod Kebayoran Baru, Jakarta",2,jakarta,20,0.45,0.75,0.05,0.8,0.65,0.15,0.35,0.55,0.4,0.1,0.2
+ChIJgYr4OOTxaS4RvpJNMoohY-o,Super OYO Townhouse Oak Grand Orienchi,2,jakarta,5,0.2,0.2,0.0,0.4,0.0,0.0,0.2,0.8,0.6,0.2,0.2
+ChIJgZ9HTTUdai4R9sDC_Krqseg,Swissôtel Jakarta PIK Avenue,5,jakarta,20,0.65,0.25,0.0,0.8,0.15,0.4,0.7,0.35,0.15,0.1,0.05
+ChIJgbNyCb9B0i0R2ZUrUWrYLME,Ngetis home stay,2,bali,11,0.3636,0.3636,0.0,0.4545,0.0,0.5455,0.2727,0.2727,0.0909,0.2727,0.0
+ChIJgbYcU8pG0i0RR1pILHoq7xY,Amaris Hotel Sunset Road,2,bali,20,0.55,0.3,0.2,0.65,0.2,0.2,0.65,0.3,0.45,0.2,0.15
+ChIJgw8A3tpt0i0RwYRXBPhULwk,Blue lagoon secret villas,3,bali,10,0.9,0.2,0.0,0.3,0.1,0.5,0.3,0.1,0.2,0.2,0.0
+ChIJgxzvtUU_0i0RPc2hheUhLVk,Hotel AdiGuna,2,bali,14,0.0714,0.2857,0.0,0.5,0.2857,0.3571,0.0714,0.2143,0.2857,0.0714,0.0
+ChIJh2RTaW7_zS0RJ1FOcHUyilM,Onlyou Villas,4,bali,9,0.3333,0.0,0.0,0.1111,0.1111,0.4444,0.3333,0.2222,0.1111,0.4444,0.0
+ChIJh3I6fwwz0i0RY49acBLhXYI,The Cove Bali,4,bali,5,0.4,0.0,0.0,0.4,0.2,0.4,0.4,0.2,0.2,0.0,0.0
+ChIJh3Otubc40i0RQF9fGX8iQ14,Bali Hotel | Zizz Convention Hotel,2,bali,15,0.4,0.3333,0.0667,0.6,0.3333,0.2,0.5333,0.2667,0.4,0.2,0.0
+ChIJhRyThpk90i0RL3QT82pkpxY,Purana Boutique Resort,5,bali,20,0.8,0.2,0.0,0.5,0.0,0.45,0.4,0.25,0.2,0.5,0.05
+ChIJhTA00G090i0REG68EhO0mGc,Santana Bali Home Stay,1,bali,7,0.2857,0.7143,0.0,0.7143,0.1429,0.0,0.8571,0.2857,0.1429,0.4286,0.0
+ChIJhxVwG2zxaS4RlNk48Crvjnw,M Hotel Jakarta,3,jakarta,20,0.6,0.25,0.05,0.5,0.15,0.25,0.35,0.6,0.15,0.05,0.1
+ChIJi1lTk28_0i0Rd-k3T67BqIU,Hotel Nuansa Indah,2,bali,15,0.2,0.2667,0.0667,0.6,0.3333,0.2,0.0,0.2667,0.6667,0.0,0.0
+ChIJi2_uCVz0aS4Rg33CTo_yzh8,Puri Jaya Hotel,1,jakarta,20,0.3,0.3,0.15,0.55,0.3,0.2,0.35,0.45,0.35,0.2,0.0
+ChIJi5-JeGzxaS4RNaTZBlo2Xy4,Somerset Kencana Jakarta,5,jakarta,20,0.25,0.35,0.0,0.4,0.1,0.4,0.3,0.25,0.05,0.2,0.0
+ChIJi5QsKMtB0i0R78dSL9On6QU,Putri Homestay,1,bali,8,0.625,0.375,0.0,0.875,0.375,0.25,0.625,0.5,0.125,0.0,0.25
+ChIJi9ndDjZD0i0RGfn1b86RWDo,Renaissance Bali Nusa Dua Resort,5,bali,20,0.8,0.35,0.05,0.7,0.05,0.6,0.65,0.4,0.15,0.5,0.0
+ChIJiQKuI2IA0i0REhjE4RnFJyQ,Kirana Homestay,2,bali,5,1.0,0.2,0.0,0.4,0.2,0.6,0.2,0.0,0.0,0.6,0.2
+ChIJiS80oReb0S0ROqazymTNwnw,Lata Lama Boutique Villas by the Sea North Bali,4,bali,10,0.9,0.2,0.0,0.2,0.1,0.6,0.4,0.3,0.4,0.4,0.0
+ChIJiSRuLM7xaS4ReCqZeghMXwY,Swiss-Belinn Simatupang,3,jakarta,20,0.55,0.25,0.05,0.45,0.0,0.3,0.45,0.4,0.1,0.1,0.05
+ChIJiUFz78xj0S0RktPAbr9G8K4,West Bali Villas - Umasari Resort,3,bali,10,0.4,0.0,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.7,0.0
+ChIJiXzStkbIaS4RsMHHqL4GPlU,Hotel Andalus,1,jakarta,8,0.0,0.0,0.0,0.125,0.125,0.0,0.375,0.25,0.25,0.0,0.0
+ChIJicCkkIAA0i0RnQ8IgJ3xrfU,Galang Kangin Bungalow & Restaurant,2,bali,15,0.6667,0.2,0.0,0.2,0.1333,0.2,0.5333,0.1333,0.1333,0.4667,0.0
+ChIJiwQ5AAlD0i0R6wxOByLFpeM,Palm Bamboo Hotel,3,bali,7,0.4286,0.1429,0.0,0.5714,0.1429,0.1429,0.1429,0.1429,0.2857,0.1429,0.0
+ChIJiy8PyMg90i0Rdd_sHj_F4nU,Juwuk Manis Hotel,2,bali,11,0.4545,0.0909,0.0909,0.4545,0.1818,0.2727,0.2727,0.0909,0.2727,0.7273,0.0
+ChIJj-Zlw0X30S0RQNblPMxjE2M,D’TAMAN CABIN,3,bali,20,0.7,0.35,0.0,0.4,0.2,0.15,0.2,0.4,0.2,0.4,0.0
+ChIJj1MVj4tE0i0RkR-en72TjLo,Karma Royal Jimbaran - Bali,4,bali,13,0.3077,0.3077,0.3077,0.5385,0.1538,0.1538,0.3077,0.3846,0.0,0.1538,0.1538
+ChIJj5kT8RWb0S0R4zVK46AfXQs,Sawah Lovina Bungalows,4,bali,5,0.8,0.2,0.0,0.8,0.0,0.6,0.4,0.2,0.2,0.2,0.2
+ChIJj7Uc3Wf1aS4RICR6NcFDXys,RedDoorz Plus near Green Pramuka Square Mall,3,jakarta,12,0.4167,0.4167,0.0833,0.4167,0.1667,0.0,0.25,0.5,0.4167,0.0833,0.0833
+ChIJj7kX4L31aS4R1YqFCQpSKfg,GRAND THAMRIN HOTEL,3,jakarta,20,0.45,0.5,0.1,0.9,0.4,0.2,0.25,0.85,0.35,0.05,0.2
+ChIJj889BXI90i0RDG-eEFgx2oo,Teba House Ubud Guest House,1,bali,20,0.45,0.35,0.1,0.6,0.45,0.35,0.2,0.35,0.45,0.5,0.05
+ChIJj8QRfIpt0i0RYoKTyBwQwgc,D'Lesung Villas Lembongan,4,bali,14,0.4286,0.0714,0.0,0.2143,0.0,0.2857,0.1429,0.0,0.0714,0.5714,0.0
+ChIJjQkT2wwi0i0RlGV0GoFg6fs,The Kayon Jungle Resort,5,bali,20,0.65,0.0,0.0,0.35,0.15,0.65,0.8,0.1,0.3,0.65,0.0
+ChIJjS6JP3480i0RpHaLwZnv0Ac,Balam Bali Villa,3,bali,6,0.5,0.3333,0.0,0.3333,0.1667,0.6667,0.1667,0.0,0.1667,0.1667,0.0
+ChIJjbBkYG9y0i0RKPKm-tq_MHo,Lina's Villas,2,bali,20,0.5,0.5,0.0,0.35,0.0,0.1,0.45,0.25,0.25,0.4,0.0
+ChIJjcBDZa1z0i0RFzoKHkBT7qw,Klotok Homestay,2,bali,9,0.6667,0.4444,0.0,0.5556,0.4444,0.0,0.5556,0.1111,0.3333,0.2222,0.0
+ChIJk108KyIdai4Rrr9Hok9o_bw,Sans Hotel Cengkareng,3,jakarta,8,0.5,0.75,0.0,0.625,0.375,0.125,0.25,0.75,0.125,0.0,0.0
+ChIJk2RKwGJD0i0RLrSSc9zTo7A,VIDI HOTEL,3,bali,12,0.5,0.3333,0.0833,0.6667,0.1667,0.5833,0.4167,0.0833,0.25,0.25,0.0
+ChIJk5vKa2Mb0i0R1UQEUmI5Chc,Gladak di Ume Sidemen,5,bali,5,0.8,0.2,0.0,0.2,0.4,0.4,0.6,0.0,0.2,0.2,0.0
+ChIJk7mBq5Rz0i0RGOj-d923TgU,Japa Bungalow,3,bali,10,0.5,0.6,0.0,0.3,0.0,0.6,0.3,0.2,0.2,0.1,0.0
+ChIJk8gpjp71aS4Rl9lZ1_KasUI,Front One Budget Sunter,1,jakarta,20,0.4,0.3,0.15,0.7,0.45,0.1,0.2,0.3,0.2,0.0,0.1
+ChIJkXaVwIzxaS4RShpnahmMOCU,Aloft South Jakarta,4,jakarta,20,0.45,0.35,0.0,0.8,0.25,0.4,0.8,0.35,0.15,0.2,0.05
+ChIJkZ8jMZEo0i0REToiZuhNxxI,Bali Mountain Retreat,3,bali,10,0.4,0.1,0.0,0.2,0.1,0.0,0.7,0.2,0.2,0.5,0.0
+ChIJkzNzxCDU0y0RPfsrwNAh5lA,Medewi Surf Villa,3,bali,10,0.6,0.3,0.1,0.7,0.1,0.4,0.4,0.2,0.1,0.1,0.0
+ChIJkzR7cRDzaS4RH5U53eK2C58,678 Hotel Cawang,1,jakarta,20,0.1,0.15,0.0,0.75,0.2,0.05,0.25,0.7,0.0,0.05,0.0
+ChIJl56YXof3aS4RWf_igvTLj_U,W Home Benhil,4,jakarta,20,0.65,0.5,0.15,0.9,0.7,0.2,0.45,0.5,0.25,0.1,0.0
+ChIJl7_NGGzxaS4RutdKXRAPy08,Golden Boutique Hotel Melawai,4,jakarta,20,0.5,0.25,0.15,0.7,0.15,0.25,0.7,0.7,0.35,0.2,0.05
+ChIJlQDYmwpt0i0Ru_1yM67G028,Nyuh Gading Home Stay Lembongan,1,bali,15,0.7333,0.5333,0.0667,0.7333,0.2667,0.4,0.6,0.4667,0.3333,0.1333,0.0667
+ChIJlTgB9wvyaS4Rnd1UfnVT5yQ,Urbanview Hotel Yampi TB Simatupang,2,jakarta,6,0.0,0.0,0.1667,0.5,0.3333,0.0,0.1667,0.0,0.0,0.0,0.0
+ChIJlUQpK7DzaS4RcuDy3rVkLWU,Niswantari Residende,2,jakarta,14,0.2143,0.4286,0.3571,0.4286,0.3571,0.2143,0.2143,0.2857,0.4286,0.0714,0.0
+ChIJl_KtuGQw0i0RHJQbTvXlPFg,The Sanyas Retreat,3,bali,6,0.6667,0.3333,0.0,0.1667,0.0,0.5,0.1667,0.0,0.0,0.6667,0.0
+ChIJldCYN25E0i0RcLRz2I12f9g,Watermark Hotel & Spa Bali Jimbaran,4,bali,20,0.65,0.4,0.1,0.8,0.15,0.65,0.6,0.45,0.15,0.35,0.0
+ChIJlf0UXCw90i0R9y5_4pZSml0,Elemento Bali,2,bali,20,0.45,0.4,0.05,0.45,0.15,0.45,0.3,0.4,0.4,0.3,0.0
+ChIJm42VomzxaS4RDmPJjhypmZk,Hotel Gran Mahakam,5,jakarta,20,0.6,0.45,0.0,0.6,0.1,0.4,0.7,0.5,0.1,0.25,0.0
+ChIJm6Ps7gcl0i0RFUN2CfuW1uY,Bali Sesandan Garden,3,bali,9,0.8889,0.3333,0.0,0.4444,0.2222,0.4444,0.6667,0.1111,0.3333,0.3333,0.0
+ChIJm71HV-dt0i0RNAY1SkTTtB0,The Lavana Jhonny Kibung Villas Lembongan,4,bali,15,0.5333,0.4,0.0667,0.5333,0.1333,0.2667,0.0,0.0667,0.3333,0.0,0.0
+ChIJm7oCHQRy0i0RSn29pUcvNtw,NYUH KADAH GUEST HOUSE,1,bali,5,0.2,0.0,0.0,0.2,0.2,0.0,0.4,0.0,0.4,0.4,0.0
+ChIJm8LhCgQk0i0RGFSM69XB2VE,Alam Desa Homestay,3,bali,19,0.7895,0.4737,0.0,0.3158,0.2105,0.0526,0.3684,0.0526,0.1579,0.5263,0.0
+ChIJmQ211o_0aS4RYUbV5nvxyLc,Luxury Inn Arion Hotel,4,jakarta,20,0.45,0.15,0.1,0.7,0.25,0.1,0.6,0.45,0.2,0.0,0.05
+ChIJmR5C9NZb0i0RE6MArkTleuU,Belong Bunter Homestay | Homestay Pecatu,1,bali,12,0.4167,0.1667,0.25,0.8333,0.5,0.3333,0.0,0.25,0.5,0.1667,0.0
+ChIJmSMk0s5B0i0RwegzQ4tyMCc,Avillion Villa Cinta,3,bali,7,0.4286,0.0,0.0,0.4286,0.1429,0.2857,0.2857,0.2857,0.0,0.5714,0.1429
+ChIJmXL4kNH1aS4RC3XCXCFfzo4,Pulogadung Residence by Nam Redpartner,3,jakarta,5,0.2,0.6,0.8,1.0,0.4,0.0,0.0,0.2,0.0,0.0,0.2
+ChIJmdW6KD6b0S0R1mAN6Br5SaA,Villa Teman Lovina,4,bali,7,0.7143,0.1429,0.0,0.4286,0.2857,0.8571,0.7143,0.2857,0.0,0.1429,0.0
+ChIJmx0nulAj0i0RkYSg6daFPx8,Kuwarasan A Pramana Experience,5,bali,20,0.85,0.2,0.0,0.55,0.05,0.65,0.5,0.3,0.4,0.75,0.05
+ChIJmyigsf2a0S0RnaGk48R26Bk,Gede Homestay,1,bali,14,0.6429,0.5,0.0,0.6429,0.0714,0.1429,0.5,0.2143,0.3571,0.7857,0.0
+ChIJmzPnbP31aS4RL-yfmIglQo0,Madu Inn,1,jakarta,8,0.375,0.125,0.25,0.625,0.125,0.125,0.5,0.375,0.375,0.125,0.0
+ChIJmzZlJeohai4RS1JLgZxy9X4,New Priok Indah Syariah Hotel,1,jakarta,18,0.1667,0.1667,0.1667,0.5,0.2222,0.1667,0.0556,0.3333,0.4444,0.0,0.0
+ChIJmzwNzHzxaS4RetRQLDQXLQk,Unuma Hotel,3,jakarta,14,0.5,0.4286,0.0,0.7143,0.1429,0.0714,0.4286,0.6429,0.0714,0.0,0.1429
+ChIJn0N806NA0i0RPuiSkiawIOg,Pulau Bali Hotel,1,bali,8,0.375,0.25,0.25,0.75,0.0,0.0,0.25,0.25,0.375,0.0,0.0
+ChIJn410fMpB0i0R6nzdD7iL6Cs,Ayu Guest House sanur,1,bali,6,0.6667,0.5,0.1667,0.6667,0.3333,0.0,0.1667,0.5,0.3333,0.3333,0.0
+ChIJn68pZ7JG0i0RIrKzcmq6qzI,Kuta Cube Hostel,1,bali,17,0.5882,0.4118,0.0,0.2941,0.0588,0.2941,0.2353,0.2353,0.2353,0.1765,0.0
+ChIJn9PSFHnzaS4RER_yoOf-h98,Ra Inn Kemang,3,jakarta,20,0.5,0.6,0.15,0.85,0.4,0.55,0.7,0.6,0.45,0.35,0.2
+ChIJnbEit_Fu0S0RvfrvP0BsBhQ,Giri Sari Guest House,1,bali,5,1.0,0.6,0.0,0.6,0.0,0.0,0.4,0.0,0.2,0.0,0.0
+ChIJncTG2MxA0i0Rithmw0boxf4,Hotel Diana 2,2,bali,13,0.2308,0.3077,0.0769,0.3077,0.2308,0.0769,0.2308,0.0,0.4615,0.0,0.0
+ChIJo7f50_r0aS4R7VS4f18kiJw,C'One Hotel Pulomas,2,jakarta,11,0.3636,0.0,0.0,0.5455,0.0909,0.2727,0.2727,0.4545,0.0,0.0,0.0
+ChIJo9KAGc7xaS4RM2BiNMV7deY,Grand Whiz Poins Simatupang Jakarta,4,jakarta,20,0.5,0.25,0.05,0.65,0.15,0.45,0.7,0.6,0.15,0.25,0.05
+ChIJoQatZ5TzaS4RqZL1VzvdWNA,POP! Hotel Tebet Jakarta,2,jakarta,20,0.55,0.5,0.05,0.9,0.5,0.25,0.65,0.55,0.55,0.1,0.0
+ChIJoQtM105F0i0RDpCaR9oknDs,Medori Putih Homestay,1,bali,11,0.4545,0.3636,0.0,0.5455,0.0909,0.6364,0.4545,0.3636,0.2727,0.2727,0.0
+ChIJoRGRZaBc0i0Rj-3UGJWJUOk,Villa Anjing 2,4,bali,5,0.4,0.0,0.0,0.0,0.0,0.2,0.4,0.0,0.6,0.2,0.0
+ChIJoRYU2-r1aS4RAxk6dyvowVM,Oyo mangga besar,3,jakarta,12,0.1667,0.3333,0.4167,0.75,0.5,0.0,0.25,0.1667,0.5,0.25,0.0
+ChIJoRbfaaNB0i0RJoS442RLvv4,Akila Stay,1,bali,15,0.2667,0.4,0.2,0.6667,0.3333,0.1333,0.3333,0.2667,0.5333,0.0667,0.1333
+ChIJoT4Z2BYeai4RbcU0UsWMgxc,Mercure Convention Center Ancol,4,jakarta,17,0.8235,0.2353,0.0,0.7059,0.1176,0.6471,0.4118,0.4118,0.1765,0.4706,0.0588
+ChIJoWDK7gH0aS4RrDG-LVhF61U,Le Méridien Jakarta,5,jakarta,20,0.55,0.25,0.0,0.5,0.05,0.3,0.55,0.5,0.05,0.2,0.05
+ChIJoWE6pcv20S0RNRSwIi1KnUE,Onion Garden And Natural Hotspring,3,bali,20,0.55,0.3,0.05,0.45,0.55,0.5,0.1,0.25,0.2,0.75,0.05
+ChIJoY2V2mo90i0RvRntQD50XFc,AURORA HOUSE UBUD,1,bali,10,0.4,0.2,0.1,0.6,0.4,0.1,0.3,0.3,0.4,0.0,0.0
+ChIJoa174l_xaS4RTDvZanTvEhM,Hotel Kebayoran,2,jakarta,6,0.3333,0.1667,0.0,0.8333,0.5,0.1667,0.6667,0.3333,0.6667,0.0,0.0
+ChIJoaIrYQBt0i0RXF1ZSfDVmVI,C view Villas,3,bali,7,0.7143,0.2857,0.0,0.4286,0.2857,0.5714,0.2857,0.0,0.0,0.4286,0.0
+ChIJoalkJp_xaS4RajkdhAQvPA8,Hotel 88 Fatmawati,3,jakarta,20,0.45,0.5,0.05,0.8,0.25,0.15,0.8,0.45,0.15,0.3,0.2
+ChIJocBcjyLyaS4RrqjjrQup-wU,Airy Pejaten Barat 36 Jakarta,3,jakarta,6,0.5,0.1667,0.1667,0.5,0.0,0.3333,0.3333,0.3333,0.1667,0.1667,0.0
+ChIJockC8G1t0i0RTeaE9BMORjo,The Edge Nusa Lembongan,3,bali,10,0.3,0.1,0.0,0.3,0.1,0.5,0.1,0.2,0.1,0.9,0.0
+ChIJodIfiPUdai4RIlE_6_pEDb4,Hotel Aurora,1,jakarta,11,0.2727,0.2727,0.0,0.5455,0.0,0.0,0.3636,0.1818,0.2727,0.0909,0.0
+ChIJofMrMAX0aS4R1qbyTa-0hlI,The Grove Suites by GRAND ASTON,5,jakarta,14,0.7143,0.2857,0.0,0.5714,0.1429,0.5714,0.7143,0.2143,0.1429,0.0714,0.0
+ChIJp5TfN8lc0i0RnWa3AxLUuT4,VOUK Hotel & Suites Bali,5,bali,20,0.5,0.3,0.15,0.8,0.3,0.55,0.75,0.4,0.0,0.25,0.0
+ChIJp9WFYiH0aS4R3B372KAlQb4,Pullman Jakarta Indonesia Thamrin CBD,5,jakarta,17,0.4706,0.2941,0.0,0.4706,0.1765,0.2353,0.4118,0.3529,0.0588,0.2353,0.0588
+ChIJpTEuVhM90i0RcgliX85pg8c,In Da Lodge,1,bali,9,0.6667,0.3333,0.1111,0.4444,0.3333,0.5556,0.7778,0.4444,0.5556,0.3333,0.0
+ChIJpXja2eT1aS4Ry-f7m-mchos,Teti Kost,1,jakarta,5,0.2,0.4,0.2,0.4,0.0,0.0,0.0,0.0,0.4,0.0,0.0
+ChIJpZP23OUZ0i0RKBm3tRDv0Lk,K Club Ubud,5,bali,18,0.6667,0.0556,0.0,0.1667,0.0,0.3889,0.2778,0.1667,0.1667,0.3889,0.0
+ChIJpcQnQX840i0Rim_-PWt6Nho,The Nest Canggu - Surf Hostel and Homestay,1,bali,7,0.1429,0.2857,0.0,0.4286,0.4286,0.1429,0.1429,0.0,0.1429,0.0,0.0
+ChIJq-wXm_n1aS4RJmhutwh3fQg,Best Western Mangga Dua Hotel & Residence,4,jakarta,20,0.65,0.25,0.2,0.75,0.3,0.2,0.5,0.45,0.05,0.15,0.0
+ChIJq0TR_n3xaS4RBqLhdTQDgqk,Bulungan Home,5,jakarta,7,0.5714,0.7143,0.0,0.5714,0.5714,0.7143,0.7143,0.7143,0.1429,0.1429,0.0
+ChIJq6qqqho90i0RtSaezZEFC4o,"Tanah Gajah, a Resort by Hadiprana",5,bali,19,0.3158,0.1053,0.0,0.3158,0.0,0.1579,0.2105,0.3158,0.0,0.5789,0.0526
+ChIJq6rRQq_2aS4Rqidh7LjT-iE,Benhill Syariah Residence,1,jakarta,11,0.6364,0.2727,0.0909,0.7273,0.3636,0.0,0.1818,0.4545,0.3636,0.0909,0.0
+ChIJq9m5rTD1aS4R67Lq0af4z9A,Star Hotel Jaksa RedPartner,2,jakarta,8,0.0,0.125,0.0,0.5,0.375,0.0,0.5,0.25,0.375,0.375,0.0
+ChIJqQJDCCaNaS4ROkwK1Ye7TIM,grandkemang Jakarta,4,jakarta,20,0.4,0.3,0.15,0.95,0.3,0.35,0.65,0.3,0.2,0.1,0.05
+ChIJqQXW2pPzaS4RgLalJZ_Aeaw,Sofyan Hotel Soepomo,3,jakarta,20,0.65,0.55,0.3,0.8,0.4,0.15,0.55,0.7,0.3,0.1,0.0
+ChIJqU4H4aNt0i0RZAl6Moj4y8w,Playgrounds Wave Lodge Lembongan,3,bali,16,0.3125,0.1875,0.0,0.375,0.0,0.0,0.5625,0.3125,0.4375,0.6875,0.0
+ChIJqXIIOkwZ0i0RCHeJrBxQ0aQ,Aksari Resort Ubud by iNi Vie Hospitality,5,bali,20,0.7,0.3,0.0,0.65,0.05,0.65,0.45,0.3,0.3,0.6,0.05
+ChIJqY-7zO1z0i0RoYlrv61d89w,Nushe Hostel nusa penida,2,bali,8,0.375,0.125,0.25,0.625,0.125,0.25,0.375,0.5,0.25,0.0,0.125
+ChIJq_b80GZF0i0Rm274pf21vGI,Bunga Desa Homestay Jimbaran,3,bali,16,0.3125,0.125,0.0625,0.625,0.25,0.4375,0.125,0.1875,0.1875,0.0625,0.0625
+ChIJqxknVLJp0S0R4Gr8FeFBwpo,Eliska Sari Bungalows,1,bali,10,0.5,0.2,0.0,0.3,0.2,0.4,0.4,0.2,0.2,0.6,0.0
+ChIJqy8I_qBE0i0RgAF96C2kMgs,Twenty4Seven Bed & Breakfast,1,bali,7,0.5714,0.1429,0.0,0.2857,0.2857,0.1429,0.2857,0.1429,0.1429,0.0,0.0
+ChIJqyG5o2z_0S0Rgq285UJBn-g,Crystal Ocean View,2,bali,5,0.4,0.4,0.0,0.4,0.2,0.4,0.4,0.0,0.2,0.2,0.2
+ChIJr0KupnA90i0Rnuf0HAu9Si8,Pangkung Sari,1,bali,15,0.7333,0.6,0.0,0.4667,0.0,0.0,0.2667,0.2667,0.2,0.4,0.0667
+ChIJr1xYbpnxaS4ReRXbqdAthFM,Maven Fatmawati Hotel jakarta,3,jakarta,20,0.35,0.3,0.25,0.65,0.3,0.0,0.25,0.65,0.3,0.1,0.1
+ChIJr7_m9PV30i0R3LLb6ScdABM,Juan Beach Bungalow,3,bali,19,0.6842,0.2105,0.0,0.4737,0.1579,0.4211,0.2632,0.0526,0.2105,0.5263,0.0
+ChIJr8wutn890i0Rsn7kZ532064,Narendra Suites,1,bali,14,0.4286,0.5714,0.0714,0.5714,0.1429,0.2143,0.6429,0.2143,0.3571,0.3571,0.1429
+ChIJrRqb-zzxaS4R4ZdGUe2kpnE,Ra Suites Simatupang,5,jakarta,20,0.75,0.2,0.05,0.6,0.2,0.25,0.5,0.7,0.05,0.15,0.0
+ChIJrfIW8PfyaS4R_ZqYNICb4Hw,Yellow Bee Resort Cililitan,4,jakarta,20,0.65,0.25,0.05,0.7,0.15,0.2,0.3,0.2,0.2,0.05,0.2
+ChIJrwHxRU6J0S0RsmqDwcqEd7g,Kayu Manise Villa Bedugul,4,bali,20,0.55,0.45,0.05,0.6,0.35,0.35,0.2,0.15,0.25,0.55,0.1
+ChIJrydepJ32aS4R-XtKXQ2CaIM,Hotel Karsa Utama,1,jakarta,11,0.5455,0.3636,0.0,0.5455,0.0909,0.0,0.2727,0.6364,0.2727,0.0909,0.0
+ChIJrzmXQIbxaS4RArVPheabm-A,Airy Eco Syariah Kemang Selatan Delapan C3 Bangka Jakarta,2,jakarta,9,0.2222,0.1111,0.2222,0.6667,0.4444,0.3333,0.0,0.1111,0.3333,0.0,0.0
+ChIJs5U1yeLzaS4RytKL8ru-Yik,Hotel Kartika Chandra,4,jakarta,20,0.35,0.35,0.2,0.65,0.5,0.55,0.45,0.45,0.25,0.15,0.0
+ChIJs5dlHX0A0i0RgFOpLPhaOTs,Tudes Homestay,1,bali,20,0.6,0.65,0.05,0.85,0.3,0.05,0.75,0.2,0.2,0.7,0.0
+ChIJs9lcnaeH0S0R7Wl6WuebbVU,Puri Sunny Camp,1,bali,10,0.3,0.2,0.0,0.2,0.1,0.4,0.1,0.0,0.1,0.3,0.0
+ChIJsQjLdbs90i0RG7PLQNKy32w,"SereS Springs Resort & Spa Singakerta, Ubud",5,bali,20,0.4,0.2,0.0,0.45,0.05,0.65,0.5,0.1,0.1,0.65,0.0
+ChIJsSkTjub1aS4RCY1UOEmUQpI,Surya Kencana Hotel,1,jakarta,5,0.0,0.6,0.0,0.4,0.0,0.0,0.2,0.2,0.8,0.0,0.0
+ChIJsVUwFspz0i0R0RFiCyhU4Rg,Hostel Bukit Sangcure,1,bali,19,0.6842,0.4737,0.0,0.4737,0.2105,0.1053,0.4737,0.1579,0.4211,0.6842,0.0526
+ChIJsXvFavn1aS4RouBws_W9hFI,Ayda Mangga Dua Jakarta,3,jakarta,19,0.8947,0.5263,0.0,0.6842,0.1053,0.2632,0.5789,0.3158,0.2632,0.0526,0.0526
+ChIJsag-QW090i0RUHbBfF4p_68,Gerhana Sari 2 Bungalows,1,bali,18,0.5556,0.5556,0.0,0.6667,0.2778,0.3333,0.6111,0.4444,0.2778,0.6111,0.0
+ChIJsasZrC3yaS4RQZUL341qwfs,Maven Cilandak Hotel,2,jakarta,7,0.2857,0.0,0.5714,0.2857,0.0,0.1429,0.1429,0.1429,0.1429,0.0,0.0
+ChIJsfKgMQjzaS4Rwdpc9Q-u5XA,Wyndham Casablanca Jakarta,5,jakarta,20,0.6,0.35,0.05,0.65,0.4,0.55,0.8,0.5,0.05,0.25,0.0
+ChIJsyO792490i0R6Hq_S_cPhp8,Desak Putu Putra Homestay,1,bali,10,0.6,0.4,0.0,0.5,0.1,0.2,0.5,0.4,0.2,0.2,0.2
+ChIJt-X-oZnW0y0RP8qqxrVqm7s,The Anara Surf Camp,2,bali,9,0.5556,0.0,0.0,0.2222,0.1111,0.1111,0.3333,0.0,0.4444,0.5556,0.1111
+ChIJt1lcZWnxaS4RLdqs6GFM448,Sotis Hotel,3,jakarta,12,0.5833,0.25,0.0833,0.3333,0.0,0.0,0.5,0.4167,0.1667,0.1667,0.1667
+ChIJt1nN3Yv10S0RdgiSa4KZHCg,Tira Vilagna Suites & Spa,4,bali,20,0.55,0.25,0.0,0.65,0.15,0.55,0.45,0.25,0.1,0.5,0.05
+ChIJt3aH8PHxaS4Rrhh8RFAR1BI,Azana Suite Hotel Antasari,4,jakarta,20,0.65,0.45,0.0,0.65,0.1,0.4,0.6,0.2,0.05,0.25,0.0
+ChIJt46-KCXzaS4RJB2dT7Eip78,Swissôtel Living Jakarta Mega Kuningan,5,jakarta,14,0.8571,0.2857,0.0,0.5,0.1429,0.3571,0.7143,0.2143,0.0714,0.2143,0.0
+ChIJt4Jkw_Rt0i0RsAmMiObcSE8,Rama Garden Lembongan,3,bali,11,0.5455,0.4545,0.0909,0.3636,0.0909,0.3636,0.4545,0.2727,0.1818,0.0909,0.0
+ChIJt4YLmVCP0S0Ry4gi2-PD_kk,Bukit Kembar Ecotourism,1,bali,14,0.2857,0.2143,0.0714,0.5,0.1429,0.1429,0.1429,0.0714,0.3571,0.5714,0.0
+ChIJt5cfsppE0i0Rk_VFR4RplQI,Bali Paragon Resort Hotel,4,bali,19,0.5789,0.2105,0.1053,0.5789,0.2632,0.5789,0.4737,0.4211,0.2105,0.3158,0.1053
+ChIJt5o3C6Mdai4RsXFYcrwEJj0,Heritel Urban Hostel,1,jakarta,8,0.375,0.625,0.375,0.625,0.625,0.0,0.5,0.375,0.25,0.0,0.0
+ChIJt5rXQ1k90i0RMnoOUcw_egg,Semanggi Cottage Ubud,2,bali,10,0.2,0.0,0.0,0.4,0.3,0.2,0.4,0.0,0.2,0.4,0.1
+ChIJtUjpIZzxaS4RI_979AEfzsA,555 Nangka Guest House,1,jakarta,17,0.4706,0.2353,0.1176,0.3529,0.1176,0.0588,0.1176,0.2353,0.3529,0.0588,0.1176
+ChIJtX-Vdwcdai4R0nf-7PZNT7s,Oakwood PIK Jakarta,5,jakarta,8,0.5,0.375,0.125,0.875,0.125,0.875,0.5,0.25,0.125,0.5,0.0
+ChIJt_RGw2o90i0RUAWndJzE75Y,Jungut Guest House Ubud,1,bali,7,0.5714,0.2857,0.2857,0.2857,0.1429,0.1429,0.4286,0.5714,0.0,0.1429,0.0
+ChIJtdUOjyQdai4RZzgJXYCEDpg,Mercure Jakarta Pantai Indah Kapuk,4,jakarta,15,0.7333,0.2,0.0,0.5333,0.0,0.0667,0.6,0.4,0.0667,0.2667,0.0667
+ChIJtdwbagDx0S0RhkCpNr7F9hs,Asasta Kintamani Villa,3,bali,18,0.3889,0.3889,0.0,0.5556,0.3333,0.5556,0.3333,0.2778,0.1667,0.1667,0.0556
+ChIJtwl1LhNH0i0RaidQ8BU0XAc,M Boutique Hostel Seminyak,1,bali,20,0.65,0.45,0.05,0.7,0.55,0.6,0.5,0.3,0.25,0.15,0.1
+ChIJtzEEYLBt0i0RpMCfFjK_WJM,Nerima HomeStay,1,bali,9,0.4444,0.3333,0.0,0.5556,0.2222,0.2222,0.5556,0.3333,0.2222,0.2222,0.0
+ChIJu-X1nwdt0i0RjbC2spBun-w,Paluh Beach Huts,3,bali,16,0.625,0.25,0.0,0.5,0.0625,0.3125,0.5,0.1875,0.1875,0.25,0.0625
+ChIJu-y7q3LzaS4RVHoqGQZZG8M,Best Western Premier The Hive,4,jakarta,17,0.5294,0.4706,0.2353,0.9412,0.2941,0.4706,0.6471,0.4118,0.1176,0.1765,0.0588
+ChIJu3DU1qbxaS4REthlc9leamM,RedDoorz @ Radio Dalam,2,jakarta,5,0.2,0.0,0.0,0.2,0.2,0.2,0.0,0.4,0.2,0.0,0.0
+ChIJu8QqEorxaS4R-s8J0VG55Lo,RUMANAMI hotel & restaurant,3,jakarta,20,0.35,0.45,0.1,0.75,0.55,0.2,0.6,0.3,0.3,0.25,0.25
+ChIJu8T3AvY80i0RmdPpizXOOPg,Fivelements Ubud,4,bali,20,0.45,0.1,0.0,0.15,0.1,0.4,0.45,0.15,0.05,0.35,0.05
+ChIJu9VFZSDU0y0RZ62hFiZ174U,Bali Bungalow MedewiSurf-Homestay,3,bali,5,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0
+ChIJu9fOc2XtaS4R7bNsLXcVZjs,Urbanview Hotel Jagakarsa,3,jakarta,10,0.2,0.1,0.6,0.7,0.3,0.0,0.2,0.1,0.3,0.0,0.0
+ChIJuRqQtdHxaS4RSfpDrLsBnWg,Mercure Jakarta Simatupang,4,jakarta,17,0.8235,0.2353,0.0,0.5294,0.1176,0.1765,0.8824,0.3529,0.0588,0.0588,0.0
+ChIJuSrR7b33aS4REonI7SqhIVY,"The Orient Jakarta, a Royal Hideaway Hotel",5,jakarta,20,0.45,0.3,0.05,0.6,0.15,0.65,0.75,0.4,0.15,0.25,0.05
+ChIJuYIWEhM90i0RIHzdEZLzUDg,Goya Boutique Resort,5,bali,14,0.7143,0.0714,0.0,0.5,0.1429,0.4286,0.2857,0.0714,0.0714,0.5714,0.0
+ChIJuZO7hEtF0i0RBHyA9kK8Tt0,Kubu Container,2,bali,12,0.25,0.25,0.0833,0.5,0.5833,0.0833,0.1667,0.3333,0.25,0.1667,0.0
+ChIJua6vQvfzaS4Ru6gGGSgD7ZY,Hotel Rasuna Icon,3,jakarta,20,0.3,0.2,0.3,0.9,0.25,0.15,0.5,0.65,0.45,0.3,0.3
+ChIJucV4xKDxaS4R8IEppIW8lmE,RedDoorz Plus near Radio Dalam 3,3,jakarta,5,0.4,0.4,0.2,0.8,0.4,0.0,0.2,0.2,0.0,0.0,0.0
+ChIJueDT9N7zaS4R_7_ijXLOq44,Terraz Tree Hotel,3,jakarta,20,0.7,0.4,0.05,0.7,0.25,0.15,0.8,0.45,0.2,0.05,0.05
+ChIJueHgPynxaS4R-iGLgTaGCdc,OYO 2547 Assirot Residence,1,jakarta,11,0.2727,0.0,0.3636,0.5455,0.4545,0.2727,0.0,0.0909,0.3636,0.0,0.0909
+ChIJv3PN-XPxaS4R3mKz6wyjc6M,Hotel Sutasoma,4,jakarta,20,0.85,0.55,0.0,0.75,0.25,0.6,0.8,0.6,0.05,0.3,0.05
+ChIJv8309GE40i0Re4Aw3V4fuKY,Desa Seni Baturiti,2,bali,20,0.5,0.05,0.0,0.25,0.0,0.4,0.7,0.15,0.0,0.4,0.05
+ChIJv88012btaS4RjGdR4emFemA,Oakwood Hotel & Apartments Taman Mini Jakarta,4,jakarta,19,0.6842,0.4211,0.0526,0.4211,0.0526,0.5789,0.5263,0.3158,0.0,0.1579,0.0
+ChIJvWPaRbv2aS4Rq2U5-2IjPZM,Series Hotel Sudirman,3,jakarta,15,0.3333,0.2667,0.0667,0.7333,0.2667,0.6,0.1333,0.6,0.0667,0.0667,0.0
+ChIJvXODGpPxaS4RcXRL1XrYY2Q,W Home Cipete,3,jakarta,20,0.6,0.7,0.05,0.9,0.4,0.5,0.65,0.5,0.2,0.3,0.0
+ChIJvZWLl5tz0i0RQxTCWdVZPpI,Pondok Kana & Hostel,2,bali,5,0.4,0.2,0.0,0.2,0.0,0.0,0.4,0.4,0.2,0.2,0.0
+ChIJvbSkZ2ZE0i0Rh0cDbyZMpLc,Jimbaran Bay Beach Resort & Spa,4,bali,20,0.5,0.5,0.0,0.8,0.2,0.4,0.7,0.5,0.15,0.75,0.1
+ChIJvd7IPEE90i0Rq3cKoRtFYXw,Luxe Villas Bali,5,bali,15,0.8667,0.2667,0.0,0.5333,0.2,0.6,0.8667,0.2667,0.1333,0.3333,0.1333
+ChIJvdHi_8Jz0i0RGA6SEPs0EL0,citiz's house,2,bali,16,0.75,0.625,0.0625,0.5625,0.25,0.0625,0.5625,0.1875,0.4375,0.25,0.0
+ChIJvwofW1Jz0i0REOgoW_yrrH0,MERTA BEACH Bungalows,3,bali,20,0.45,0.4,0.0,0.5,0.05,0.2,0.4,0.2,0.3,0.75,0.0
+ChIJvxDNxFWD0S0RobgkpqMPASk,Bali Natur,3,bali,7,0.5714,0.1429,0.0,0.4286,0.1429,0.5714,0.8571,0.2857,0.0,0.7143,0.1429
+ChIJvzXshDuD0S0RVnTSGxPx_yw,Pondok Wisata Grya Sari,1,bali,13,0.3077,0.0769,0.0,0.1538,0.1538,0.0769,0.6154,0.1538,0.2308,0.4615,0.0769
+ChIJw1hknbVa0i0RxWCHsHCvFnQ,Gravity Bali Hotel,4,bali,19,0.8947,0.1053,0.0,0.4737,0.1579,0.6316,0.3684,0.2105,0.0526,0.5263,0.1579
+ChIJw1zWqDNH0i0RKusOpBgQCJU,Bintang House Kintamani,3,bali,18,0.3889,0.2778,0.0,0.3889,0.2778,0.3889,0.3889,0.2222,0.0556,0.2222,0.1111
+ChIJw49itW8_0i0REzDCZD_KO4M,Hotel Dewata Indah Denpasar Mitra RedDoorz,2,bali,12,0.75,0.4167,0.0833,0.8333,0.25,0.25,0.1667,0.5,0.5,0.0833,0.0
+ChIJw6ctXpcc0i0Rru73jDwk5Kg,Puri Karang Besakih,3,bali,8,0.0,0.125,0.0,0.125,0.0,0.25,0.25,0.25,0.0,0.25,0.0
+ChIJwSZqK28O0i0RjSrUBVb2zFg,Bamboo Paradise Guesthouse and Hostel,1,bali,14,0.7143,0.5714,0.0714,0.7143,0.2143,0.0,0.7143,0.2143,0.2857,0.0,0.0
+ChIJwTmMLg500i0RvS6JaZfbKdA,Gayatri Bungalows Nusa Penida,3,bali,10,0.5,0.3,0.1,0.2,0.1,0.3,0.3,0.3,0.4,0.2,0.0
+ChIJwTw7Z0vz0S0Rtb3hBp5tU30,Volcano Cabin Batur RedPartner,2,bali,20,0.45,0.3,0.0,0.45,0.3,0.0,0.25,0.3,0.15,0.7,0.0
+ChIJwVKXIuGD0S0R39HPdx4BOyM,Liberta Home Lovina Bali,1,bali,17,0.8235,0.6471,0.0588,0.5882,0.2941,0.1765,0.2353,0.4706,0.1176,0.1765,0.0588
+ChIJwXGNDHFp0S0R3BXOZoHxVbI,Yuda Menjangan Homestay,1,bali,18,0.6111,0.5556,0.0,0.5,0.3333,0.2222,0.5556,0.0,0.3889,0.1667,0.0
+ChIJwYAo3-_1aS4RF7Dd1NaR7TU,d'primahotel ITC Mangga Dua,2,jakarta,20,0.65,0.7,0.1,0.85,0.45,0.3,0.75,0.75,0.25,0.25,0.1
+ChIJx1TcWaA90i0RDU_WbZAJ-Fs,Lagas Hostel Ubud,1,bali,9,0.8889,0.6667,0.0,0.8889,0.0,0.5556,0.3333,0.0,0.3333,0.3333,0.0
+ChIJx34FoWw90i0RDmy51htqblg,Komaneka at Tanggayuda,5,bali,20,0.7,0.25,0.0,0.45,0.05,0.45,0.45,0.15,0.0,0.7,0.0
+ChIJx3mWe5_2aS4Rk30ZZHva7Bg,Hotel Caravan,2,jakarta,12,0.4167,0.5,0.4167,0.6667,0.3333,0.0,0.3333,0.4167,0.25,0.0,0.0833
+ChIJx6k6kHMV0i0Rwls6f6jtEOM,The Royal Purnama Beach Boutique Villas - Adults Only,5,bali,19,0.4737,0.2632,0.0,0.2105,0.0526,0.2632,0.3684,0.3158,0.1053,0.6842,0.1053
+ChIJx9PxHqHW0y0ROIzwmEroDKg,The point Surfcamp Bali,3,bali,6,0.8333,0.1667,0.0,0.3333,0.0,0.0,0.3333,0.5,0.1667,0.6667,0.0
+ChIJxRguu8rxaS4RcDr5Qlv4mp4,RedDoorz near Kemang Square,2,jakarta,5,0.2,0.0,0.6,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ChIJxRuFAZP2aS4RTmHtHZeJoqQ,Oakwood Slipi Jakarta,4,jakarta,6,1.0,0.3333,0.0,0.3333,0.0,0.0,0.6667,0.1667,0.0,0.0,0.0
+ChIJxWn4XPDzaS4Ry0ZpgPIx_VQ,Manhattan Hotel Jakarta,5,jakarta,18,0.7778,0.1667,0.0,0.5556,0.2222,0.3333,0.8333,0.2222,0.0556,0.3333,0.0556
+ChIJxYFXEM8w0i0RYAgST35chpw,Dana's House,3,bali,11,0.8182,0.5455,0.0909,0.6364,0.0,0.1818,0.4545,0.1818,0.2727,0.7273,0.2727
+ChIJx_9gccHxaS4R0zKm9k-9xgc,Hotel Kristal,4,jakarta,20,0.75,0.5,0.25,0.75,0.1,0.65,0.55,0.3,0.15,0.15,0.0
+ChIJxyO1qGHxaS4RPB16G3YacqQ,Hotel 88 blok m,2,jakarta,13,0.6154,0.6923,0.0,0.6923,0.2308,0.0,0.7692,0.5385,0.0,0.0769,0.1538
+ChIJy-6TYiDtaS4RoX1o7ExKtbU,RedDoorz @ Cilandak Timur,2,jakarta,18,0.3889,0.1667,0.1111,0.7222,0.2778,0.1667,0.5556,0.2222,0.3889,0.1667,0.2222
+ChIJy-bbuZGF0S0RYrWZafPsnwU,Munduk Tentrem Resort,5,bali,19,0.6842,0.2105,0.0,0.4737,0.2105,0.3158,0.5263,0.0526,0.0,0.7368,0.0526
+ChIJy1qOTQjvaS4RZ-JOiXQTjjM,RedDoorz @ Jagakarsa 2,2,jakarta,7,0.2857,0.4286,0.0,0.5714,0.2857,0.1429,0.1429,0.1429,0.4286,0.1429,0.1429
+ChIJy3fNGk5y0i0RxGmYo8kIALI,OYO 1198 Kulkul Bungalow,2,bali,10,0.7,0.1,0.0,0.2,0.3,0.2,0.5,0.4,0.3,0.3,0.0
+ChIJy6W95FY60i0Rl8Af097DAyI,Guest House Puri Kusuma,3,bali,8,0.375,0.5,0.0,0.5,0.375,0.0,0.625,0.25,0.125,0.25,0.0
+ChIJyRVUVZrzaS4RAgXyA2biPFE,LeGreen Suite Tebet,1,jakarta,19,0.2105,0.3158,0.1053,0.4737,0.2105,0.0526,0.2105,0.2105,0.3158,0.0,0.0
+ChIJySL3D4L30S0RPPrVY-vJXyA,AGUA Hotel,3,bali,18,0.4444,0.2222,0.2222,0.7222,0.2778,0.1667,0.3889,0.2222,0.1111,0.4444,0.0556
+ChIJySXvVVc90i0RAgfraVT_sws,Viceroy Bali,5,bali,13,0.5385,0.0769,0.0,0.3846,0.2308,0.4615,0.3846,0.0769,0.1538,0.5385,0.0
+ChIJySwTceT1aS4RoWoPYtO4yeE,SUMI Hotel,2,jakarta,12,0.4167,0.3333,0.0833,0.3333,0.1667,0.0,0.25,0.5,0.1667,0.0,0.0
+ChIJyVEw82jxaS4RHF7Cq4kEZno,Jambuluwuk Mansion Adityawarman,2,jakarta,6,0.3333,0.6667,0.1667,1.0,0.3333,0.1667,0.6667,0.8333,0.1667,0.0,0.3333
+ChIJyWdohHbvaS4RsMF4qMKnFyM,PONDOK ALAM SYARIAH,2,jakarta,13,0.3846,0.3846,0.1538,0.6154,0.3846,0.2308,0.3846,0.3846,0.4615,0.1538,0.0769
+ChIJyeVqx6_2aS4Rp5KmEsxKSHc,LeGreen Suite Poso,1,jakarta,7,0.4286,0.0,0.4286,0.5714,0.2857,0.0,0.2857,0.4286,0.1429,0.2857,0.0
+ChIJz9M7gcZE0i0R_bnF4h9g-bY,Best Western Kamala Jimbaran,3,bali,20,0.65,0.55,0.15,0.85,0.4,0.4,0.5,0.55,0.3,0.5,0.05
+ChIJzQxEdQj1aS4RUuta4oy9ZOA,ARTOTEL Hub Simpang Temu,4,jakarta,13,0.8462,0.5385,0.0,0.8462,0.2308,0.4615,0.7692,0.7692,0.1538,0.1538,0.0769
+ChIJzUKr5xSb0S0RT8t7eo2OJTE,Bayumantra bungalows,3,bali,7,0.5714,0.5714,0.0,0.7143,0.4286,0.1429,0.2857,0.7143,0.5714,0.7143,0.1429
+ChIJzUvYZwZu0i0Rxh5N38hGj3w,Puri Garden Penida,2,bali,5,0.4,0.2,0.0,0.4,0.0,0.6,0.6,0.0,0.0,0.4,0.0
+ChIJzf888hGa0S0R1Ukf59_sPzs,Edutel Undiksha,1,bali,6,0.1667,0.1667,0.0,0.1667,0.1667,0.1667,0.1667,0.1667,0.3333,0.0,0.0
+ChIJzwCjTwfuaS4RebJ6CPeBCAQ,Rumah Kamang Residence,1,jakarta,10,0.5,0.6,0.0,0.4,0.2,0.4,0.1,0.6,0.2,0.0,0.0

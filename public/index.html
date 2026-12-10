@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Profil Hotel — Hotelmu Terasa Bintang Berapa</title>
+  <meta name="description" content="Tulis review hotelmu, lihat apa yang paling sering mereka bahas dan hotel bintang berapa yang paling mirip dengan hotelmu.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Cpath d='M16 6l2.9 6 6.6.8-4.9 4.5 1.3 6.5L16 20.6 10.1 23.8l1.3-6.5L6.5 12.8l6.6-.8z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="nav-in">
+      <a class="wordmark" href="#top" aria-label="Profil Hotel">PROFIL<span>/</span>HOTEL</a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#cara">Cara kerja</a>
+        <a href="#coba">Coba</a>
+        <a href="#benchmark">Per bintang</a>
+        <a href="#temuan">Hasil</a>
+        <a href="#metode">Metode</a>
+      </nav>
+      <div class="nav-right">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Ganti tema terang/gelap" title="Ganti tema">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="pill pill-solid pill-sm" href="#coba">Coba sekarang</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-in">
+        <p class="eyebrow">Review Google Maps · Jakarta &amp; Bali</p>
+        <h1 class="hero-title">Hotelmu terasa<br>bintang berapa<span class="dot-accent">?</span></h1>
+        <p class="hero-sub">Tulis review hotelmu dalam satu paragraf. Kami cari apa yang paling sering mereka bahas, lalu tunjukkan hotel bintang berapa yang paling mirip.</p>
+        <div class="hero-cta">
+          <a class="pill pill-light" href="#coba">Mulai
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+          <a class="pill pill-line" href="#cara">Lihat cara kerja</a>
+        </div>
+      </div>
+      <dl class="stats" aria-label="Ringkasan data">
+        <div><dt>Review dipelajari</dt><dd><span id="statReviews" data-count="10270">10.270</span></dd></div>
+        <div><dt>Hotel</dt><dd><span id="statHotels" data-count="931">931</span></dd></div>
+        <div><dt>Topik ditemukan</dt><dd><span id="statTopics" data-count="11">11</span></dd></div>
+        <div><dt>Kelas bintang</dt><dd><span data-count="5">5</span></dd></div>
+      </dl>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="ticker"></div>
+    </div>
+
+    <!-- ================= CARA KERJA ================= -->
+    <section class="sec" id="cara" aria-labelledby="h-cara">
+      <div class="wrap">
+        <p class="eyebrow dark reveal">Cara kerja</p>
+        <h2 class="sec-title reveal" id="h-cara">Tiga langkah.<br>Satu gambaran jelas.</h2>
+        <div class="steps3">
+          <article class="tile reveal"><span class="num">01</span><h3>Tulis review</h3><p>Tulis review hotelmu dalam satu paragraf. Pilih bintang yang tampil di Google.</p></article>
+          <article class="tile reveal"><span class="num">02</span><h3>Cari topiknya</h3><p>Tiap kalimat dibaca untuk melihat apakah membahas sarapan, kebersihan, staf, kolam, harga, dan topik lain.</p></article>
+          <article class="tile reveal"><span class="num">03</span><h3>Lihat bintangnya</h3><p>Pola topik hotelmu dibandingkan dengan 700 lebih hotel lain, lalu kamu tahu hotelmu paling mirip bintang berapa.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ALAT ================= -->
+    <section class="sec sec-gray" id="coba" aria-labelledby="h-coba">
+      <div class="wrap">
+        <p class="eyebrow dark reveal">Coba sekarang</p>
+        <h2 class="sec-title reveal" id="h-coba">Profilkan hotelmu.</h2>
+        <p class="sec-lead reveal">Tiga langkah, tanpa daftar. Teks yang kamu tulis dihitung di browser dan tidak dikirim ke mana pun.</p>
+
+        <ol class="stepper" id="stepper" aria-label="Langkah">
+          <li class="on" data-s="1"><i>1</i>Tulis review</li>
+          <li data-s="2"><i>2</i>Cek data</li>
+          <li data-s="3"><i>3</i>Lihat hasil</li>
+        </ol>
+
+        <div class="grid">
+          <!-- ============ KIRI: INPUT ============ -->
+          <div class="col-left">
+            <section class="card" aria-labelledby="h-in">
+              <div class="card-head"><span class="step">1</span><h3 id="h-in">Masukkan review</h3></div>
+
+              <div class="field">
+                <label for="paste">Review hotel (satu paragraf)</label>
+                <textarea id="paste" class="textarea" rows="7" maxlength="20000" placeholder="Kamarnya bersih dan luas, stafnya ramah. Sarapannya kurang enak, tapi lokasinya strategis dekat mal. Kolam renangnya bagus walaupun harganya agak mahal."></textarea>
+                <p class="note">Tulis atau tempel satu paragraf tentang hotelmu. Makin rinci, makin baik hasilnya.</p>
+              </div>
+
+              <div class="row-gap">
+                <div class="field grow2">
+                  <span class="label" id="tierLabel">Bintang di Google</span>
+                  <div class="seg seg-tier" id="tierSeg" role="radiogroup" aria-labelledby="tierLabel"></div>
+                </div>
+              </div>
+
+              <div class="actions">
+                <button class="pill pill-solid pill-lg" id="runBtn" type="button">
+                  <span>Profilkan hotel</span>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                </button>
+              </div>
+              <p class="error" id="runError" role="alert" hidden></p>
+            </section>
+
+            <section class="card" aria-labelledby="h-chk">
+              <div class="card-head"><span class="step">2</span><h3 id="h-chk">Cek data</h3></div>
+              <div id="checks" class="checks"></div>
+            </section>
+          </div>
+
+          <!-- ============ KANAN: HASIL ============ -->
+          <div class="col-right" aria-live="polite">
+            <section class="card empty" id="empty">
+              <div class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.6 6.1 20.8l1.3-6.5L2.5 9.8l6.6-.8z"/></svg></div>
+              <h3>Hasil muncul di sini</h3>
+              <ol class="steps">
+                <li>Tulis review hotelmu dalam satu paragraf.</li>
+                <li>Pilih bintang yang tampil di Google.</li>
+                <li>Klik <strong>Profilkan hotel</strong>.</li>
+              </ol>
+            </section>
+            <div id="results" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BENCHMARK ================= -->
+    <section class="sec" id="benchmark" aria-labelledby="h-bench">
+      <div class="wrap">
+        <p class="eyebrow dark reveal">Per bintang</p>
+        <h2 class="sec-title reveal" id="h-bench">Hotel bintang berapa,<br>dibahas apa?</h2>
+        <p class="sec-lead reveal">Persentase review yang membahas tiap topik, rata-rata dari <span id="bnHotels">ratusan</span> hotel. Klik sebuah kotak untuk detailnya.</p>
+        <div class="heat-wrap reveal">
+          <div class="heat" id="heat" role="grid" aria-label="Persentase review per topik per bintang hotel"></div>
+          <div class="heat-legend"><span><i class="lo"></i>Lebih jarang dari bintang lain</span><span><i class="hi"></i>Lebih sering dari bintang lain</span></div>
+          <div class="heat-detail" id="heatDetail" aria-live="polite">Klik salah satu kotak di atas.</div>
+        </div>
+        <div class="insights" id="insights"></div>
+      </div>
+    </section>
+
+    <!-- ================= HASIL PENELITIAN ================= -->
+    <section class="sec sec-gray" id="temuan" aria-labelledby="h-temuan">
+      <div class="wrap">
+        <p class="eyebrow dark reveal">Hasil penelitian</p>
+        <h2 class="sec-title reveal" id="h-temuan">Seberapa bisa<br>dipercaya?</h2>
+        <p class="sec-lead reveal">Perkiraan bintang diuji pada hotel yang belum pernah dilihat model saat belajar.</p>
+        <div class="bigstats" id="bigstats"></div>
+        <div class="figs">
+          <figure class="fig reveal"><img src="img/fig_p1_topik_per_bintang.png" alt="Persentase review per topik per bintang hotel" loading="lazy"><figcaption><b>Hotel bintang tinggi lebih sering dibahas soal fasilitas luar dan makanan,</b> hotel bintang rendah soal harga dan kebersihan.</figcaption></figure>
+          <figure class="fig reveal"><img src="img/fig_p2_tier_confusion.png" alt="Matriks kebingungan perkiraan bintang" loading="lazy"><figcaption><b>Bintang 5, 1, dan 2 paling mudah dikenali</b> (sekitar separuh tepat). Bintang 3 paling sulit: hanya 7 dari 30 hotel tepat.</figcaption></figure>
+          <figure class="fig reveal"><img src="img/fig_p3_topik_vs_rating.png" alt="Hubungan topik dengan rating review" loading="lazy"><figcaption><b>Keluhan kebersihan paling kuat menurunkan rating review,</b> di semua kelas bintang. Ini hubungan, bukan sebab-akibat.</figcaption></figure>
+          <figure class="fig reveal"><img src="img/fig_02_distribusi_rating.png" alt="Distribusi rating review per bintang hotel" loading="lazy"><figcaption><b>Mayoritas review memberi bintang 5</b> di semua kelas hotel, jadi review negatif paling langka dan paling berharga.</figcaption></figure>
+        </div>
+        <p class="honest reveal"><b>Yang belum ada:</b> tema foto belum dianalisis, jadi hasil saat ini hanya dari teks review. Perkiraan bintang masih sedang akurasinya, jadi pakai sebagai gambaran, bukan penilaian resmi.</p>
+      </div>
+    </section>
+
+    <!-- ================= METODE ================= -->
+    <section class="sec" id="metode" aria-labelledby="h-met">
+      <div class="wrap">
+        <p class="eyebrow dark reveal">Tentang metode</p>
+        <h2 class="sec-title reveal" id="h-met">Apa yang ada<br>di balik angkanya.</h2>
+        <div class="steps3 method-grid">
+          <article class="tile reveal"><h3>Topik teks</h3><p id="metaTopics">Memuat…</p></article>
+          <article class="tile reveal"><h3>Perkiraan bintang</h3><p id="metaModel">Memuat…</p></article>
+          <article class="tile reveal"><h3>Hubungan dengan rating</h3><p id="metaAssoc">Memuat…</p></article>
+        </div>
+        <details class="evidence reveal" id="topicDet"><summary>Lihat kata kunci tiap topik</summary><div id="topicList" class="topic-list"></div></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="tentang">
+    <div class="foot-in">
+      <div class="foot-brand"><span class="wordmark">PROFIL<span>/</span>HOTEL</span><p>Demo penelitian skripsi tentang perbedaan topik review Google Maps antar kelas bintang hotel.</p></div>
+      <div class="foot-col"><h4>Data</h4><p><span id="footReviews">10.270</span> review di <span id="footHotels">931</span> hotel, Jakarta dan Bali, bintang 1 sampai 5.</p></div>
+      <div class="foot-col"><h4>Privasi</h4><p>Teks yang kamu tulis diproses di browser dan tidak dikirim, tidak disimpan. Tidak ada model bahasa besar (AI generatif) dalam alur ini.</p></div>
+      <div class="foot-col"><h4>Perlu diingat</h4><p>Ini perkiraan dari pola topik di review, bukan klasifikasi resmi bintang hotel. Hasil lebih stabil kalau paragrafnya panjang dan rinci.</p></div>
+    </div>
+  </footer>
+
+  <script src="profile.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
