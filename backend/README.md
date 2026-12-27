@@ -42,7 +42,7 @@ Website hanya menampilkan; semua perhitungan ada di server. Klien siap pakai: `w
 2. Pengguna boleh mengganti tema tiap foto lewat dropdown (koreksi setelah prediksi).
 3. Tekan "Profilkan" -> `HotelAPI.profile({text, tier, files, corrections})` (`POST /profile`). `corrections` = `{nama_file: theme_id}` hanya untuk foto yang diganti. Backend menghitung perkiraan bintang dan tema foto akhir (tebakan + koreksi) lalu mengembalikan `estimate`, `features`, `drivers`, `photo_analysis`.
 
-Model bintang bawaan (`MODEL_ADAPTER=app.adapters.mal_text_model`) adalah port Python dari `profile.js` (regresi logistik + jalur satu paragraf dengan nada kalimat). Kecocokan dengan `profile.js` asli diuji di `tests/test_parity_js.py` (probabilitas, kontribusi, dan tanda topik sama sampai 1e-9). Model ini hanya memakai teks, jadi foto belum memengaruhi bintang (ada warning `photos_not_in_estimate`).
+Model bintang bawaan (`MODEL_ADAPTER=app.adapters.mal_text_model`) adalah port Python dari `profile.js` (regresi logistik + jalur satu paragraf dengan nada kalimat). Kecocokan dengan `profile.js` asli diuji di `tests/test_parity_js.py` (probabilitas, kontribusi, dan tanda topik sama sampai 1e-9). Di jalur satu paragraf, tema foto ikut menghitung bintang (tabel `data/photo_themes/photo_rate_model.json`, sama dengan `profile.js` ver-2). Di jalur 5 review atau lebih, regresinya tidak punya fitur foto, jadi foto tidak ikut dan ada warning `photos_not_in_estimate`.
 
 Coba alur tanpa torch: `PHOTOS_ENABLED=1 MODEL_ADAPTER=app.adapters.mal_text_model python scripts/dev_server_fake_photos.py`, lalu buka `web/demo.html`. Tema foto di server uji ini ACAK (encoder palsu), hanya untuk mencoba tampilan.
 
