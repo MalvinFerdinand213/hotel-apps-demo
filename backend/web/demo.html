@@ -1,0 +1,41 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uji backend Profil Hotel</title>
+<style>body{font:15px/1.5 system-ui;max-width:720px;margin:24px auto;padding:0 16px;background:#111;color:#eee}textarea,select,button,input{font:inherit;padding:8px;border-radius:8px;border:1px solid #444;background:#1c1c1e;color:#eee}
+textarea{width:100%;box-sizing:border-box}.row{display:flex;gap:10px;align-items:center;margin:10px 0;flex-wrap:wrap}.ph{display:flex;gap:10px;align-items:center;border:1px solid #333;border-radius:10px;padding:6px}
+.ph img{width:56px;height:56px;object-fit:cover;border-radius:6px}.bar{height:8px;background:#333;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:#e8590c}small{color:#999}pre{white-space:pre-wrap;color:#9c9}</style>
+<h2>Uji backend (prediksi di server)</h2>
+<div class="row"><label>Alamat API <input id="api" value="http://127.0.0.1:7860" size="34"></label></div>
+<textarea id="txt" rows="4" placeholder="Tulis satu paragraf tentang hotelmu">Kamarnya bersih dan luas, stafnya ramah. Sarapan enak tapi kolamnya kecil.</textarea>
+<div class="row"><input id="files" type="file" accept="image/*" multiple> <small>maks 20 foto</small></div>
+<div id="photos"></div>
+<div class="row">Bintang di Google <select id="tier"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select>
+<button id="go">Profilkan hotel</button></div><div id="out"></div>
+<script src="api.js"></script>
+<script>
+const $ = (id) => document.getElementById(id); let files = [], choices = [], picked = {}, predicted = {};
+$("api").onchange = () => HotelAPI.configure($("api").value); HotelAPI.configure($("api").value);
+$("files").onchange = async (e) => {
+  files = [...e.target.files].slice(0, 20); picked = {}; $("photos").innerHTML = "<small>Mengenali foto di server…</small>";
+  try {
+    const r = await HotelAPI.predictPhotos(files); choices = r.choices; predicted = {}; r.photos.forEach((p) => (predicted[p.name] = p.theme_id));
+    $("photos").innerHTML = r.manual ? "<small>Model foto sedang tidak tersedia. Pilih kategori tiap foto sendiri.</small>" : "";
+    files.forEach((f) => {
+      const p = r.photos.find((x) => x.name === f.name), d = document.createElement("div"); d.className = "ph";
+      d.innerHTML = `<img src="${URL.createObjectURL(f)}"><select>${r.manual ? "<option value=\"\">Pilih kategori…</option>" : ""}${choices.map((c) => `<option value="${c.id}" ${c.id === p.theme_id ? "selected" : ""}>${c.name}</option>`).join("")}</select>${p.uncertain && !r.manual ? "<small>model kurang yakin</small>" : ""}`;
+      d.querySelector("select").onchange = (ev) => { const v = ev.target.value === "" ? null : +ev.target.value; if (v === null || v === predicted[f.name]) delete picked[f.name]; else picked[f.name] = v; };
+      $("photos").appendChild(d);
+    });
+  } catch (err) { $("photos").innerHTML = `<small>Gagal: ${err.message}</small>`; }
+};
+$("go").onclick = async () => {
+  $("out").textContent = "Menghitung di server…";
+  try {
+    const r = await HotelAPI.profile({ text: $("txt").value, tier: +$("tier").value, files, corrections: picked });
+    const e = r.estimate, pa = r.photo_analysis;
+    $("out").innerHTML = `<h3>Paling mirip bintang ${e.tier_hat} <small>(keyakinan ${e.confidence})</small></h3>` +
+      Object.entries(e.probs).map(([k, v]) => `<div>${k}★ ${(v * 100).toFixed(0)}%<div class="bar"><i style="width:${v * 100}%"></i></div></div>`).join("") +
+      (pa ? `<h4>Tema foto</h4>` + pa.themes.map((t) => `<div>${t.theme}: ${t.n_photos} foto (${(t.share * 100).toFixed(0)}%)</div>`).join("") + `<small>${pa.n_corrected} foto dikoreksi pengguna</small>` : "") +
+      (r.warnings.length ? `<h4>Catatan</h4>` + r.warnings.map((w) => `<div><small>${w.message}</small></div>`).join("") : "");
+  } catch (err) { $("out").textContent = "Gagal: " + err.message; }
+};
+</script></html>

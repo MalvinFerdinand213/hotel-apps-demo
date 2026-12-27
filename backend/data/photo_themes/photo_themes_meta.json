@@ -1,0 +1,41 @@
+{
+ "encoder": {
+  "model": "ViT-B-32",
+  "pretrained": "laion2b_s34b_b79k",
+  "dim": 512,
+  "n_photos": 41490,
+  "l2_normalised": true,
+  "text_prompts": false,
+  "open_clip": "4.2.2",
+  "torch": "2.15.0+cu132",
+  "device": "cuda",
+  "seed": 42,
+  "phash_max_dist": 4,
+  "created": "2026-11-19T00:46:41.580974"
+ },
+ "k": 20,
+ "assign_rule": "nearest centroid, Euclidean distance on L2-normalised embeddings",
+ "dist_p95": {
+  "0": 0.6939,
+  "1": 0.6881,
+  "2": 0.8073,
+  "3": 0.8496,
+  "4": 0.6838,
+  "5": 0.7,
+  "6": 0.7518,
+  "7": 0.7765,
+  "8": 0.7828,
+  "9": 0.7121,
+  "10": 0.7798,
+  "11": 0.6874,
+  "12": 0.7587,
+  "13": 0.7234,
+  "14": 0.8307,
+  "15": 0.7569,
+  "16": 0.8185,
+  "17": 0.853,
+  "18": 0.759,
+  "19": 0.9151
+ },
+ "n_photos_fit": 41038
+}

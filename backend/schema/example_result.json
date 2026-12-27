@@ -1,0 +1,245 @@
+{
+  "model": {
+    "version": "dummy-0.1",
+    "is_dummy": true,
+    "generated_at": "2026-01-01T00:00:00+00:00"
+  },
+  "input": {
+    "n_reviews_received": 8,
+    "n_duplicates": 0,
+    "n_reviews_used": 8,
+    "n_photos_received": 0,
+    "n_photos_used": 0,
+    "language_mix": {
+      "id": 0.75,
+      "en": 0.25
+    },
+    "avg_rating": 4.0
+  },
+  "peers": {
+    "scope": "bali",
+    "n_hotels": 100,
+    "tier": 4,
+    "next_tier": 5
+  },
+  "estimate": {
+    "probs": {
+      "1": 0.114871,
+      "2": 0.44991,
+      "3": 0.369364,
+      "4": 0.063562,
+      "5": 0.002293
+    },
+    "tier_hat": 2,
+    "confidence": "medium"
+  },
+  "features": [
+    {
+      "id": "staff",
+      "name": "Keramahan staf",
+      "kind": "text_topic",
+      "share": 0.5,
+      "own_tier": {
+        "q25": 0.5000000000000001,
+        "median": 0.6000000000000001,
+        "q75": 0.7000000000000001
+      },
+      "next_tier": {
+        "tier": 5,
+        "median": 0.65
+      },
+      "position": "below"
+    },
+    {
+      "id": "clean",
+      "name": "Kebersihan",
+      "kind": "text_topic",
+      "share": 0.25,
+      "own_tier": {
+        "q25": 0.15,
+        "median": 0.25,
+        "q75": 0.35
+      },
+      "next_tier": {
+        "tier": 5,
+        "median": 0.22
+      },
+      "position": "typical"
+    },
+    {
+      "id": "room",
+      "name": "Kamar dan tempat tidur",
+      "kind": "text_topic",
+      "share": 0.625,
+      "own_tier": {
+        "q25": 0.4125,
+        "median": 0.5125,
+        "q75": 0.6124999999999999
+      },
+      "next_tier": {
+        "tier": 5,
+        "median": 0.5
+      },
+      "position": "above"
+    },
+    {
+      "id": "pool",
+      "name": "Kolam dan fasilitas luar",
+      "kind": "text_topic",
+      "share": 0.125,
+      "own_tier": {
+        "q25": 0.24250000000000002,
+        "median": 0.3425,
+        "q75": 0.4425
+      },
+      "next_tier": {
+        "tier": 5,
+        "median": 0.4
+      },
+      "position": "below"
+    },
+    {
+      "id": "food",
+      "name": "Sarapan dan makanan",
+      "kind": "text_topic",
+      "share": 0.25,
+      "own_tier": {
+        "q25": 0.35750000000000004,
+        "median": 0.4575,
+        "q75": 0.5575
+      },
+      "next_tier": {
+        "tier": 5,
+        "median": 0.5
+      },
+      "position": "below"
+    },
+    {
+      "id": "loc",
+      "name": "Lokasi dan akses",
+      "kind": "text_topic",
+      "share": 0.25,
+      "own_tier": {
+        "q25": 0.1575,
+        "median": 0.2575,
+        "q75": 0.35750000000000004
+      },
+      "next_tier": {
+        "tier": 5,
+        "median": 0.26
+      },
+      "position": "typical"
+    },
+    {
+      "id": "price",
+      "name": "Harga dan nilai",
+      "kind": "text_topic",
+      "share": 0.25,
+      "own_tier": {
+        "q25": 0.04500000000000001,
+        "median": 0.14500000000000002,
+        "q75": 0.24500000000000002
+      },
+      "next_tier": {
+        "tier": 5,
+        "median": 0.1
+      },
+      "position": "above"
+    },
+    {
+      "id": "noise",
+      "name": "Kebisingan",
+      "kind": "text_topic",
+      "share": 0.125,
+      "own_tier": {
+        "q25": 0,
+        "median": 0.02,
+        "q75": 0.12000000000000001
+      },
+      "next_tier": {
+        "tier": 5,
+        "median": 0.02
+      },
+      "position": "above"
+    }
+  ],
+  "drivers": [
+    {
+      "feature_id": "staff",
+      "contribution": -0.0525
+    },
+    {
+      "feature_id": "clean",
+      "contribution": -0.0225
+    },
+    {
+      "feature_id": "room",
+      "contribution": 0.03
+    },
+    {
+      "feature_id": "pool",
+      "contribution": -0.216
+    },
+    {
+      "feature_id": "food",
+      "contribution": -0.198
+    },
+    {
+      "feature_id": "loc",
+      "contribution": -0.0008
+    },
+    {
+      "feature_id": "price",
+      "contribution": -0.072
+    },
+    {
+      "feature_id": "noise",
+      "contribution": -0.0945
+    }
+  ],
+  "rating_links": [
+    {
+      "feature_id": "staff",
+      "coef": 0.29,
+      "p": 0.001,
+      "ci_low": 0.18999999999999997,
+      "ci_high": 0.39
+    },
+    {
+      "feature_id": "clean",
+      "coef": 0.46,
+      "p": 0.0,
+      "ci_low": 0.36,
+      "ci_high": 0.56
+    },
+    {
+      "feature_id": "pool",
+      "coef": 0.13,
+      "p": 0.2,
+      "ci_low": 0.03,
+      "ci_high": 0.23
+    },
+    {
+      "feature_id": "food",
+      "coef": 0.34,
+      "p": 0.0,
+      "ci_low": 0.24000000000000002,
+      "ci_high": 0.44000000000000006
+    },
+    {
+      "feature_id": "noise",
+      "coef": -0.41,
+      "p": 0.01,
+      "ci_low": -0.51,
+      "ci_high": -0.30999999999999994
+    },
+    {
+      "feature_id": "price",
+      "coef": 0.08,
+      "p": 0.4,
+      "ci_low": -0.020000000000000004,
+      "ci_high": 0.18
+    }
+  ],
+  "photo_only": null
+}

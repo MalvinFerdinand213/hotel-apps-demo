@@ -1,0 +1,5 @@
+# Model foto (OpenCLIP). Versi samakan dengan theme_config.json: open_clip 4.2.2 sesuai catatan pipeline.
+# Di CPU pakai wheel CPU: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+open_clip_torch
+numpy

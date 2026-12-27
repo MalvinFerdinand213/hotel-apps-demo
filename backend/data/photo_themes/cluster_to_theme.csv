@@ -1,0 +1,21 @@
+cluster_id,merged_theme_id,merged_theme,is_misc
+0,0,Pools,False
+1,1,Bathroom,False
+2,2,Beach,False
+3,3,Selfie,True
+4,4,Entrance,False
+5,5,Bedroom,False
+6,6,Landscape View,False
+7,7,Food and Beverages,False
+8,8,Damaged/Unclean Facility,False
+9,0,Pools,False
+10,9,Hotel Lobby,False
+11,5,Bedroom,False
+12,10,TV,False
+13,11,Hallway,False
+14,3,Selfie,True
+15,12,City View,False
+16,13,Nature,False
+17,14,Parking / Front View,False
+18,15,Balcony,False
+19,16,Drinks and Beverage Facility,True

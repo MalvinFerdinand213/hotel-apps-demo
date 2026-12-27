@@ -1,0 +1,767 @@
+{
+  "$defs": {
+    "Driver": {
+      "additionalProperties": false,
+      "properties": {
+        "feature_id": {
+          "title": "Feature Id",
+          "type": "string"
+        },
+        "contribution": {
+          "description": "kontribusi ke perkiraan, satuan bintang; positif = ke bintang lebih tinggi (mis. nilai SHAP)",
+          "title": "Contribution",
+          "type": "number"
+        }
+      },
+      "required": [
+        "feature_id",
+        "contribution"
+      ],
+      "title": "Driver",
+      "type": "object"
+    },
+    "Estimate": {
+      "additionalProperties": false,
+      "properties": {
+        "probs": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "description": "peluang tiap bintang, kunci \"1\"..\"5\", jumlah = 1",
+          "title": "Probs",
+          "type": "object"
+        },
+        "tier_hat": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Tier Hat",
+          "type": "integer"
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "title": "Confidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "probs",
+        "tier_hat",
+        "confidence"
+      ],
+      "title": "Estimate",
+      "type": "object"
+    },
+    "Feature": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "description": "nama tampil (Bahasa Indonesia)",
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "text_topic",
+            "photo_theme"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "share": {
+          "description": "porsi review (teks) atau foto (foto) hotel ini yang memuat fitur ini",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Share",
+          "type": "number"
+        },
+        "own_tier": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Quartiles"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "sebaran hotel di bintang yang tampil; null bila tidak ada pembanding"
+        },
+        "next_tier": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NextTier"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "median hotel di bintang tetangga (bintang+1; bila bintang 5 maka 4)"
+        },
+        "position": {
+          "enum": [
+            "below",
+            "typical",
+            "above",
+            "unknown"
+          ],
+          "title": "Position",
+          "type": "string"
+        },
+        "said": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "paragraf menyebut topik ini",
+          "title": "Said"
+        },
+        "counted": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "dihitung ke perkiraan (topik kualitas bernada negatif dibuat netral)",
+          "title": "Counted"
+        },
+        "neutral": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Neutral"
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": -1,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "nada kalimat yang menyebut topik: -1 negatif .. 1 positif",
+          "title": "Tone"
+        },
+        "tier_rate": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "peluang sebuah review di bintang yang tampil membahas topik ini",
+          "title": "Tier Rate"
+        },
+        "next_tier_rate": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "idem untuk bintang tetangga",
+          "title": "Next Tier Rate"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "share",
+        "own_tier",
+        "next_tier",
+        "position"
+      ],
+      "title": "Feature",
+      "type": "object"
+    },
+    "InputSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "n_reviews_received": {
+          "minimum": 0,
+          "title": "N Reviews Received",
+          "type": "integer"
+        },
+        "n_duplicates": {
+          "minimum": 0,
+          "title": "N Duplicates",
+          "type": "integer"
+        },
+        "n_reviews_used": {
+          "minimum": 0,
+          "title": "N Reviews Used",
+          "type": "integer"
+        },
+        "n_photos_received": {
+          "minimum": 0,
+          "title": "N Photos Received",
+          "type": "integer"
+        },
+        "n_photos_used": {
+          "minimum": 0,
+          "title": "N Photos Used",
+          "type": "integer"
+        },
+        "language_mix": {
+          "$ref": "#/$defs/LangMix"
+        },
+        "avg_rating": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 1,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Avg Rating"
+        }
+      },
+      "required": [
+        "n_reviews_received",
+        "n_duplicates",
+        "n_reviews_used",
+        "n_photos_received",
+        "n_photos_used",
+        "language_mix"
+      ],
+      "title": "InputSummary",
+      "type": "object"
+    },
+    "LangMix": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Id",
+          "type": "number"
+        },
+        "en": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "En",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "en"
+      ],
+      "title": "LangMix",
+      "type": "object"
+    },
+    "ModelInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "title": "Version",
+          "type": "string"
+        },
+        "is_dummy": {
+          "default": false,
+          "title": "Is Dummy",
+          "type": "boolean"
+        },
+        "generated_at": {
+          "title": "Generated At",
+          "type": "string"
+        },
+        "fallback": {
+          "default": false,
+          "description": "True bila model utama gagal dan hasil ini dari model cadangan",
+          "title": "Fallback",
+          "type": "boolean"
+        },
+        "primary_error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "kode galat model utama (hanya bila fallback)",
+          "title": "Primary Error"
+        }
+      },
+      "required": [
+        "version",
+        "generated_at"
+      ],
+      "title": "ModelInfo",
+      "type": "object"
+    },
+    "NextTier": {
+      "additionalProperties": false,
+      "properties": {
+        "tier": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Tier",
+          "type": "integer"
+        },
+        "median": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Median",
+          "type": "number"
+        }
+      },
+      "required": [
+        "tier",
+        "median"
+      ],
+      "title": "NextTier",
+      "type": "object"
+    },
+    "Peers": {
+      "additionalProperties": false,
+      "properties": {
+        "scope": {
+          "description": "\"jakarta\" | \"bali\" | \"all\": pembanding yang dipakai",
+          "title": "Scope",
+          "type": "string"
+        },
+        "n_hotels": {
+          "minimum": 0,
+          "title": "N Hotels",
+          "type": "integer"
+        },
+        "tier": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Tier",
+          "type": "integer"
+        },
+        "next_tier": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Next Tier",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "scope",
+        "n_hotels",
+        "tier",
+        "next_tier"
+      ],
+      "title": "Peers",
+      "type": "object"
+    },
+    "PhotoAnalysis": {
+      "additionalProperties": false,
+      "properties": {
+        "encoder": {
+          "title": "Encoder",
+          "type": "string"
+        },
+        "n_photos": {
+          "minimum": 1,
+          "title": "N Photos",
+          "type": "integer"
+        },
+        "n_uncertain": {
+          "minimum": 0,
+          "title": "N Uncertain",
+          "type": "integer"
+        },
+        "n_corrected": {
+          "minimum": 0,
+          "title": "N Corrected",
+          "type": "integer"
+        },
+        "themes": {
+          "items": {
+            "$ref": "#/$defs/PhotoThemeShare"
+          },
+          "title": "Themes",
+          "type": "array"
+        },
+        "photos": {
+          "items": {
+            "$ref": "#/$defs/PhotoItem"
+          },
+          "title": "Photos",
+          "type": "array"
+        }
+      },
+      "required": [
+        "encoder",
+        "n_photos",
+        "n_uncertain",
+        "n_corrected",
+        "themes",
+        "photos"
+      ],
+      "title": "PhotoAnalysis",
+      "type": "object"
+    },
+    "PhotoItem": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "predicted_theme_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "tebakan model; null bila model foto tidak tersedia dan tema dipilih manual",
+          "title": "Predicted Theme Id"
+        },
+        "theme_id": {
+          "title": "Theme Id",
+          "type": "integer"
+        },
+        "theme": {
+          "title": "Theme",
+          "type": "string"
+        },
+        "user_corrected": {
+          "title": "User Corrected",
+          "type": "boolean"
+        },
+        "uncertain": {
+          "title": "Uncertain",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "name",
+        "predicted_theme_id",
+        "theme_id",
+        "theme",
+        "user_corrected",
+        "uncertain"
+      ],
+      "title": "PhotoItem",
+      "type": "object"
+    },
+    "PhotoOnly": {
+      "additionalProperties": false,
+      "properties": {
+        "rate": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Rate",
+          "type": "number"
+        },
+        "peer_median": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Peer Median"
+        },
+        "themes": {
+          "items": {
+            "$ref": "#/$defs/PhotoTheme"
+          },
+          "title": "Themes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "rate",
+        "themes"
+      ],
+      "title": "PhotoOnly",
+      "type": "object"
+    },
+    "PhotoTheme": {
+      "additionalProperties": false,
+      "properties": {
+        "theme_id": {
+          "title": "Theme Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "share_without_text": {
+          "description": "porsi foto tema ini yang topiknya tidak ditulis di teks",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Share Without Text",
+          "type": "number"
+        },
+        "example_photo_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Example Photo Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "theme_id",
+        "name",
+        "share_without_text"
+      ],
+      "title": "PhotoTheme",
+      "type": "object"
+    },
+    "PhotoThemeShare": {
+      "additionalProperties": false,
+      "properties": {
+        "theme_id": {
+          "title": "Theme Id",
+          "type": "integer"
+        },
+        "theme": {
+          "title": "Theme",
+          "type": "string"
+        },
+        "is_misc": {
+          "title": "Is Misc",
+          "type": "boolean"
+        },
+        "n_photos": {
+          "minimum": 1,
+          "title": "N Photos",
+          "type": "integer"
+        },
+        "share": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Share",
+          "type": "number"
+        }
+      },
+      "required": [
+        "theme_id",
+        "theme",
+        "is_misc",
+        "n_photos",
+        "share"
+      ],
+      "title": "PhotoThemeShare",
+      "type": "object"
+    },
+    "Quartiles": {
+      "additionalProperties": false,
+      "properties": {
+        "q25": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Q25",
+          "type": "number"
+        },
+        "median": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Median",
+          "type": "number"
+        },
+        "q75": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Q75",
+          "type": "number"
+        }
+      },
+      "required": [
+        "q25",
+        "median",
+        "q75"
+      ],
+      "title": "Quartiles",
+      "type": "object"
+    },
+    "RatingLink": {
+      "additionalProperties": false,
+      "properties": {
+        "feature_id": {
+          "title": "Feature Id",
+          "type": "string"
+        },
+        "coef": {
+          "description": "selisih rating review (bintang) bila fitur dibahas; + = rating lebih tinggi",
+          "title": "Coef",
+          "type": "number"
+        },
+        "p": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "P",
+          "type": "number"
+        },
+        "ci_low": {
+          "title": "Ci Low",
+          "type": "number"
+        },
+        "ci_high": {
+          "title": "Ci High",
+          "type": "number"
+        }
+      },
+      "required": [
+        "feature_id",
+        "coef",
+        "p",
+        "ci_low",
+        "ci_high"
+      ],
+      "title": "RatingLink",
+      "type": "object"
+    },
+    "Warning_": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "message": {
+          "description": "kalimat untuk pengguna (Bahasa Indonesia)",
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "title": "Warning_",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "model": {
+      "$ref": "#/$defs/ModelInfo"
+    },
+    "input": {
+      "$ref": "#/$defs/InputSummary"
+    },
+    "peers": {
+      "$ref": "#/$defs/Peers"
+    },
+    "estimate": {
+      "$ref": "#/$defs/Estimate"
+    },
+    "features": {
+      "items": {
+        "$ref": "#/$defs/Feature"
+      },
+      "minItems": 1,
+      "title": "Features",
+      "type": "array"
+    },
+    "drivers": {
+      "items": {
+        "$ref": "#/$defs/Driver"
+      },
+      "title": "Drivers",
+      "type": "array"
+    },
+    "rating_links": {
+      "items": {
+        "$ref": "#/$defs/RatingLink"
+      },
+      "title": "Rating Links",
+      "type": "array"
+    },
+    "photo_only": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PhotoOnly"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "photo_analysis": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PhotoAnalysis"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "tema tiap foto (tebakan model + koreksi pengguna); diisi backend bila ada foto"
+    },
+    "warnings": {
+      "description": "catatan untuk pengguna; backend menambah 'few_texts' bila teks sedikit",
+      "items": {
+        "$ref": "#/$defs/Warning_"
+      },
+      "title": "Warnings",
+      "type": "array"
+    }
+  },
+  "required": [
+    "model",
+    "input",
+    "peers",
+    "estimate",
+    "features",
+    "drivers",
+    "rating_links"
+  ],
+  "title": "ProfileResult",
+  "type": "object"
+}
