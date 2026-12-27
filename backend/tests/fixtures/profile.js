@@ -206,27 +206,45 @@
      Model regresi di atas butuh banyak review per hotel (% review per topik). Untuk SATU paragraf,
      paragraf diperlakukan sebagai satu review dan dibandingkan dengan peluang sebuah review di tiap
      kelas bintang membahas tiap topik (model.heat), lalu digabung ala naive Bayes (prior seragam). */
-  function tierLikelihood(flags, model, overall) {
+  /* ---------------- Foto (versi 2) ----------------
+     photos = daftar id tema foto (0-16), satu per foto. Peluang tiap tema per kelas bintang dari
+     skripsi (photo_model.json: rata-rata per hotel bagian foto tiap tema). Tiap foto diberi bobot
+     1/akar(jumlah foto) supaya banyak foto tidak membuat hasil terlalu yakin. */
+  function themeList(photos) {
+    const cnt = new Map();
+    (photos || []).forEach((t) => cnt.set(t, (cnt.get(t) || 0) + 1));
+    return [...cnt.entries()].map(([id, n]) => ({ id, n }));
+  }
+  function themeTerms(photos, pm, c) {
+    if (!pm || !photos || !photos.length) return [];
+    const w = 1 / Math.sqrt(photos.length);
+    return themeList(photos).map((th) => th.n * w * Math.log(pm.rate[c][th.id]));
+  }
+
+  function tierLikelihood(flags, model, overall, photos, pm) {
     const names = model.topics.map((t) => t.id), classes = [1, 2, 3, 4, 5];
     // nada keseluruhan -> bobot rating 1-2 / 3 / 4-5 (null = tidak dipakai)
     const w = overall == null ? null : overall <= -0.2 ? [0.75, 0.25, 0] : overall < 0.2 ? [0.2, 0.6, 0.2] : [0, 0.1, 0.9];
     const terms = classes.map((c) => names.map((n, j) => {
       const p = Math.min(0.97, Math.max(0.03, model.heat[n][c - 1]));
       return flags[j] == null ? 0 : flags[j] ? Math.log(p) : Math.log(1 - p);
-    }).concat(w ? [Math.log(RATING_BY_TIER[c].reduce((a, v, b) => a + w[b] * v, 0) / RATING_BY_TIER[c].reduce((a, v) => a + v, 0))] : []));
+    }).concat(themeTerms(photos, pm, c))
+      .concat(w ? [Math.log(RATING_BY_TIER[c].reduce((a, v, b) => a + w[b] * v, 0) / RATING_BY_TIER[c].reduce((a, v) => a + v, 0))] : []));
     const ll = terms.map((row) => row.reduce((a, b) => a + b, 0));
     const probs = softmax(ll);
     const expected = probs.reduce((a, pk, k) => a + pk * classes[k], 0);
     // kontribusi topik: seberapa bukti topik itu menggeser perkiraan bintang (kovarian bintang x log-likelihood)
-    const drivers = names.map((_, j) => {
+    const contribOf = (j) => {
       const mean = terms.reduce((a, row, k) => a + probs[k] * row[j], 0);
-      const contrib = terms.reduce((a, row, k) => a + probs[k] * (classes[k] - expected) * (row[j] - mean), 0);
-      return { topic: j, contrib };
-    });
+      return terms.reduce((a, row, k) => a + probs[k] * (classes[k] - expected) * (row[j] - mean), 0);
+    };
+    const drivers = names.map((_, j) => ({ kind: "topic", topic: j, contrib: contribOf(j) }));
+    if (pm) themeList(photos).forEach((th, i) => drivers.push({ kind: "photo", theme: th.id, count: th.n, contrib: contribOf(names.length + i) }));
     return { probs, classes, expected, drivers };
   }
 
-  function profileText(text, opts, model) {
+  function profileText(text, opts, model, pm) {
+    const photos = (opts.photos || []).filter((t) => pm && pm.themes[t]);
     const prep = prepare(model);
     text = String(text || "").slice(0, 20000);
     const nSent = sentenceTokens(text, prep.stop).length;
@@ -245,10 +263,11 @@
     });
     const res = {
       nSent, nTopics, flags: f, overallTone: tones.overall, lang: langMix([text]),
-      status: !ok[0] ? "too_few" : nSent < 3 || nTopics < 2 ? "few" : "ok",
+      nPhotos: photos.length,
+      status: !ok[0] && !photos.length ? "too_few" : (nSent < 3 || nTopics < 2) && photos.length < 3 ? "few" : "ok",
     };
-    if (!ok[0]) return res;
-    const pr = tierLikelihood(f, model, tones.overall);
+    if (!ok[0] && !photos.length) return res;
+    const pr = tierLikelihood(ok[0] ? f : f.map(() => null), model, ok[0] ? tones.overall : null, photos, pm);
     const best = pr.probs.indexOf(Math.max(...pr.probs));
     res.pred = pr;
     res.tierHat = pr.classes[best];
@@ -262,6 +281,16 @@
     const a = model.assoc[String(opts.tier)];
     res.assoc = a ? model.topics.map((t, j) => ({ topic: j, ...a.topics[t.id] })) : [];
     res.assocN = a ? a.n : 0;
+    // foto per tema + "difoto tapi tidak ditulis": tema foto yang topik teksnya tidak dibahas
+    if (photos.length) {
+      const idx = new Map(model.topics.map((t, j) => [t.id, j]));
+      res.photoThemes = themeList(photos).map((th) => {
+        const T = pm.themes[th.id], j = T.topic ? idx.get(T.topic) : undefined;
+        return { ...th, name: T.name, misc: T.misc, topic: j, written: j === undefined ? null : raw[j] === 1,
+          rate: pm.rate[opts.tier][th.id], peerRate: pm.rate[peerTier][th.id] };
+      }).sort((a, b) => b.n - a.n);
+      res.photoNotText = res.photoThemes.filter((p) => p.written === false && !p.misc);
+    }
     return res;
   }
 
@@ -312,6 +341,6 @@
     return String(text).split(/\n+/).map((s) => ({ text: s.trim().slice(0, 3000), rating: NaN })).filter((r) => r.text);
   }
 
-  const api = { sentenceTokens, reviewTerms, topicFlags, predict, profile, profileText, tierLikelihood, topicTones, toneOf, parseCSV, reviewsFromCSV, reviewsFromLines, softmax, position };
+  const api = { sentenceTokens, reviewTerms, topicFlags, predict, profile, profileText, tierLikelihood, themeTerms, themeList, topicTones, toneOf, parseCSV, reviewsFromCSV, reviewsFromLines, softmax, position };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.Profile = api;
 })(typeof window !== "undefined" ? window : globalThis);

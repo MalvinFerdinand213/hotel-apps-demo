@@ -3,7 +3,8 @@
 Dua jalur, sama seperti di website:
   * 1 paragraf (atau < 5 review): `profile_text`  -> kemungkinan tiap bintang ala naive Bayes dari tabel `heat`, dengan nada kalimat.
   * >= 5 review satu hotel       : `profile_reviews` -> regresi logistik multinomial atas porsi review per topik + wilayah.
-Foto TIDAK ikut dalam perkiraan bintang (model ini tidak punya fitur foto); itu dicatat sebagai warning.
+Jalur 1 paragraf: tema foto ikut menghitung bintang (suku `themeTerms` seperti profile.js versi 2, tabel `photo_rate_model.json`).
+Jalur >= 5 review: regresi tidak punya fitur foto, jadi foto tidak ikut dan itu dicatat sebagai warning.
 Kebenaran port diuji terhadap profile.js asli lewat node: tests/test_parity_js.py.
 """
 import json
@@ -28,6 +29,17 @@ def _model():
         m["_lex"] = [set(t["lexicon"]) for t in m["topics"]]
         _M = m
     return _M
+
+
+_PM = None
+
+
+def _photo_model():
+    global _PM
+    if _PM is None:
+        p = Path(os.getenv("PHOTO_RATE_MODEL_PATH", Path(__file__).resolve().parents[2] / "data/photo_themes/photo_rate_model.json"))
+        _PM = json.loads(p.read_text(encoding="utf-8"))
+    return _PM
 
 
 def get_meta():
@@ -206,7 +218,14 @@ def topic_tones(text, m):
     return [(a / n if n else None) for a, n in sums], (allv / alln if alln else None)
 
 
-def tier_likelihood(flags, m, overall):
+def theme_list(photos):
+    cnt = {}
+    for t in photos:
+        cnt[t] = cnt.get(t, 0) + 1
+    return [(i, n) for i, n in cnt.items()]
+
+
+def tier_likelihood(flags, m, overall, photos=(), pm=None):
     names, classes = [t["id"] for t in m["topics"]], [1, 2, 3, 4, 5]
     w = None if overall is None else [0.75, 0.25, 0] if overall <= -0.2 else [0.2, 0.6, 0.2] if overall < 0.2 else [0, 0.1, 0.9]
     terms = []
@@ -215,6 +234,9 @@ def tier_likelihood(flags, m, overall):
         for j, n in enumerate(names):
             p = min(0.97, max(0.03, m["heat"][n][c - 1]))
             row.append(0.0 if flags[j] is None else math.log(p) if flags[j] else math.log(1 - p))
+        if pm and photos:
+            wt = 1 / math.sqrt(len(photos))
+            row += [n * wt * math.log(pm["rate"][str(c)][i]) for i, n in theme_list(photos)]
         if w:
             r = RATING_BY_TIER[c]
             row.append(math.log(sum(wi * v for wi, v in zip(w, r)) / sum(r)))
@@ -222,13 +244,15 @@ def tier_likelihood(flags, m, overall):
     probs = softmax([sum(r) for r in terms])
     expected = sum(pk * c for pk, c in zip(probs, classes))
     drivers = []
-    for j in range(len(names)):
+    n_drv = len(names) + (len(theme_list(photos)) if pm and photos else 0)
+    for j in range(n_drv):
         mean = sum(probs[k] * terms[k][j] for k in range(5))
         drivers.append(sum(probs[k] * (classes[k] - expected) * (terms[k][j] - mean) for k in range(5)))
     return probs, classes, expected, drivers
 
 
-def profile_text(text, tier, m):
+def profile_text(text, tier, m, photos=(), pm=None):
+    photos = [t for t in photos if pm and isinstance(t, int) and 0 <= t < len(pm["themes"])]
     text = str(text or "")[:20000]
     n_sent = len(sentence_tokens(text, m["_stop"]))
     raw, ok = topic_flags(text, m)
@@ -242,11 +266,13 @@ def profile_text(text, tier, m):
         else:
             f.append(None if re.search(r"staf|harga", t["id"], re.I) else v)
     res = {"n_sent": n_sent, "raw": raw, "flags": f, "tones": tone_t, "overall": tone_all,
-           "status": "too_few" if not ok else "few" if n_sent < 3 or n_topics < 2 else "ok"}
-    if not ok:
+           "status": "too_few" if not ok and not photos else "few" if (n_sent < 3 or n_topics < 2) and len(photos) < 3 else "ok"}
+    if not ok and not photos:
         return res
-    probs, classes, expected, drivers = tier_likelihood(f, m, tone_all)
-    res.update(probs=probs, classes=classes, expected=expected, drivers=drivers, tier_hat=classes[probs.index(max(probs))],
+    if not ok:  # hanya foto: teks tidak dihitung (JS: flags null, tanpa nada)
+        f, tone_all = [None] * len(f), None
+    probs, classes, expected, drivers = tier_likelihood(f, m, tone_all, photos, pm)
+    res.update(photos=photos, probs=probs, classes=classes, expected=expected, drivers=drivers, tier_hat=classes[probs.index(max(probs))],
                confidence="medium" if max(probs) >= 0.5 and res["status"] == "ok" else "low")
     return res
 
@@ -285,9 +311,9 @@ def profile_hotel(reviews, photos, region, tier):
     texts = [r.text for r in reviews]
     peer_tier = tier + 1 if tier < 5 else tier
     warnings = []
-    if photos:
-        warnings.append({"code": "photos_not_in_estimate",
-                         "message": "Foto dianalisis untuk tema fotonya, tetapi belum memengaruhi perkiraan bintang. Model bintang saat ini hanya memakai teks."})
+    pm = _photo_model()
+    theme_ids = [p.theme_id for p in photos if getattr(p, "theme_id", None) is not None]
+    photo_used = []
     use_multi = len(texts) >= m["min_qualified"]
     if use_multi:
         r = profile_reviews(texts, region, tier, m)
@@ -300,11 +326,14 @@ def profile_hotel(reviews, photos, region, tier):
                           "own_tier": {"q25": q[0], "median": q[1], "q75": q[2]} if q else None,
                           "next_tier": {"tier": peer_tier, "median": peer_med} if peer_med is not None else None,
                           "position": label})
+        if photos:
+            warnings.append({"code": "photos_not_in_estimate",
+                             "message": "Dengan 5 review atau lebih, perkiraan bintang memakai model teks saja. Foto dianalisis temanya, tetapi tidak ikut menghitung bintang."})
         scope, own = quartiles(m, region, tier)
         n_used, probs, drivers, conf, hat = r["nq"], r["probs"], r["drivers"], r["confidence"], r["tier_hat"]
         peers = {"scope": scope or "all", "n_hotels": int(own["n"]) if own else 0, "tier": tier, "next_tier": peer_tier}
     else:
-        r = profile_text(" ".join(texts) if len(texts) > 1 else texts[0], tier, m)
+        r = profile_text(" ".join(texts) if len(texts) > 1 else texts[0], tier, m, theme_ids, pm)
         if "probs" not in r:
             raise ApiError(422, "text_unreadable", "Teks terlalu pendek atau tidak ada kalimat yang bisa dibaca. Tulis beberapa kalimat tentang hotelmu.")
         if r["status"] == "few":
@@ -316,15 +345,18 @@ def profile_hotel(reviews, photos, region, tier):
                           "own_tier": None, "next_tier": None, "position": "unknown",
                           "said": bool(r["raw"][j]), "counted": fl == 1, "neutral": fl is None, "tone": r["tones"][j],
                           "tier_rate": m["heat"][t["id"]][tier - 1], "next_tier_rate": m["heat"][t["id"]][peer_tier - 1]})
+        photo_used = r["photos"]
         n_used, probs, drivers, conf, hat = 1, r["probs"], r["drivers"], r["confidence"], r["tier_hat"]
         peers = {"scope": "all", "n_hotels": int(m["data"]["hotels_per_tier"][str(tier)]), "tier": tier, "next_tier": peer_tier}
-    ids = [t["id"] for t in m["topics"]]
+    ids = [t["id"] for t in m["topics"]] + [f"photo_theme_{i}" for i, _ in theme_list(photo_used)]
+    if photos and not use_multi and len(photo_used) < len(photos):
+        warnings.append({"code": "photo_theme_missing", "message": "Sebagian foto belum punya tema, jadi tidak ikut menghitung bintang."})
     ps = [round(p, 6) for p in probs]
     ps[ps.index(max(ps))] += round(1 - sum(ps), 6)  # jumlah tepat 1 setelah pembulatan
     return {
         "model": {"version": VERSION, "is_dummy": False, "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds")},
         "input": {"n_reviews_received": len(texts), "n_duplicates": 0, "n_reviews_used": n_used, "n_photos_received": len(photos),
-                  "n_photos_used": 0, "language_mix": lang_mix(texts), "avg_rating": None},
+                  "n_photos_used": len(photo_used), "language_mix": lang_mix(texts), "avg_rating": None},
         "peers": peers,
         "estimate": {"probs": {str(k + 1): ps[k] for k in range(5)}, "tier_hat": hat, "confidence": conf},
         "features": feats,

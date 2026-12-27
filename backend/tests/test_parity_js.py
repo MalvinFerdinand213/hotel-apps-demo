@@ -16,6 +16,11 @@ SINGLE = [
     ("Great pool, friendly staff and delicious breakfast. The room was clean and the view was amazing. Definitely coming back.", 5, "bali"),
     ("Hotelnya biasa saja, tidak bersih tapi tidak kotor juga. Lumayan untuk harga segitu, sarapan standar.", 3, "jakarta"),
     ("zzz qqq", 3, "all"),
+    ("Kamarnya bersih dan luas, stafnya ramah sekali. Sarapan enak.", 3, "bali", [0, 0, 5, 9, 1]),
+    ("Kamar kotor, bau apek, stafnya jutek. Harga mahal.", 2, "jakarta", [8, 8, 16, 4]),
+    ("zzz qqq", 3, "all", [0, 1, 2]),
+    ("zzz qqq", 3, "all", [7]),
+    ("Hotelnya biasa saja.", 4, "all", [3, 3, 3, 3, 3, 3]),
     ("Murah. Dekat stasiun. Parkir luas. Kamar mandi bersih, shower air hangat. TV tidak ada netflix.", 1, "all"),
 ]
 MULTI = [
@@ -44,8 +49,9 @@ def close(a, b):
 
 def test_single_paragraph_matches_js(js):
     m = mm._model()
-    for (t, tier, region), j in zip(SINGLE, js["single"]):
-        r = mm.profile_text(t, tier, m)
+    pm = mm._photo_model()
+    for (t, tier, region, *ph), j in zip(SINGLE, js["single"]):
+        r = mm.profile_text(t, tier, m, ph[0] if ph else (), pm)
         assert r["status"] == j["status"], t
         if j["probs"] is None:
             assert "probs" not in r

@@ -112,7 +112,13 @@ def test_profile_runs_model_in_backend_and_analyses_photos(mal_client):
     pa = j["photo_analysis"]
     assert {t["theme"]: t["n_photos"] for t in pa["themes"]} == {"Bedroom": 1, "Bathroom": 2}
     assert any(f["kind"] == "photo_theme" and f["share"] > 0.6 for f in j["features"])
-    assert any(w["code"] == "photos_not_in_estimate" for w in j["warnings"])
+    # satu paragraf: tema foto ikut menghitung bintang (seperti profile.js ver-2)
+    assert not any(w["code"] == "photos_not_in_estimate" for w in j["warnings"])
+    assert {d["feature_id"] for d in j["drivers"]} >= {"photo_theme_5", "photo_theme_1"}
+    txt = "Kamarnya bersih dan luas, stafnya ramah sekali. Sarapan enak, lokasi strategis."
+    r0 = mal_client.post("/profile", json={"text": txt, "region": "all", "tier": 3})
+    assert r0.status_code == 200 and r0.json()["estimate"]["probs"] != j["estimate"]["probs"]
+    assert r0.status_code == 200 and r0.json()["estimate"]["probs"] != j["estimate"]["probs"]
 
 
 def test_user_can_correct_theme_after_prediction(mal_client):
