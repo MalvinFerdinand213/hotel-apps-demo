@@ -53,14 +53,14 @@ Coba alur tanpa torch: `PHOTOS_ENABLED=1 MODEL_ADAPTER=app.adapters.mal_text_mod
 | Model utama error, timeout (`ADAPTER_TIMEOUT_S`, bawaan 20 dtk), atau hasilnya melanggar kontrak | Pakai `FALLBACK_ADAPTER` (disarankan `mal_text_model`). Hasil bertanda `model.fallback=true`, `model.primary_error=<kode>`, plus warning `fallback_model`. |
 | Model utama dan cadangan sama-sama gagal | `503 model_unavailable` (`Retry-After: 30`). Tidak pernah mengarang angka. |
 | Model foto gagal di `/profile` | Teks tetap diproses. Warning `photo_model_unavailable`. Tema foto yang dipilih pengguna sendiri tetap dipakai (`predicted_theme_id: null`). |
-| Model foto gagal di `/photos` | `503 photo_model_unavailable` dengan `detail.choices` (17 tema) supaya website menampilkan dropdown manual. `web/api.js` sudah menanganinya (`manual: true`). |
+| Model foto gagal di `/photos` | `503 photo_model_unavailable` dengan `detail.choices` (16 tema) supaya website menampilkan dropdown manual. `web/api.js` sudah menanganinya (`manual: true`). |
 | Salah input pengguna (teks tak terbaca, tema tidak dikenal) | Galat 4xx biasa; TIDAK memicu cadangan. |
 
 Adapter `dummy` tidak boleh dipakai sebagai cadangan: angkanya karangan.
 
 ## Analisis foto (sungguhan, bukan placeholder)
 
-`POST /photos` mengubah tiap foto menjadi vektor OpenCLIP ViT-B-32 (laion2b_s34b_b79k), lalu memberi tema lewat 20 centroid K-means asli milik pipeline temanmu (`data/photo_themes/`, digabung jadi 17 tema). Hasil per foto: cluster, tema, jarak, margin, dan `uncertain` (lebih jauh dari 95% foto latih di cluster itu). Ringkasan: jumlah dan porsi foto per tema.
+`POST /photos` mengubah tiap foto menjadi vektor OpenCLIP ViT-B-32 (laion2b_s34b_b79k), lalu memberi tema lewat 20 centroid K-means asli milik pipeline temanmu (`data/photo_themes/`, digabung jadi 16 tema). Hasil per foto: cluster, tema, jarak, margin, dan `uncertain` (lebih jauh dari 95% foto latih di cluster itu). Ringkasan: jumlah dan porsi foto per tema.
 
 Aktifkan: `PHOTOS_ENABLED=1` dan pasang model (`pip install -r requirements-model.txt`, atau build Docker dengan `--build-arg WITH_PHOTO_MODEL=1`). Bobot model diunduh dari Hugging Face saat dipakai pertama kali.
 

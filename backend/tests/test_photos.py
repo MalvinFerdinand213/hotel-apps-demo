@@ -24,12 +24,13 @@ def test_assign_roundtrip_all_20_clusters():
 
 
 def test_cluster_to_theme_merges_pairs():
-    pt = PhotoThemes(D, FakeEncoder([0, 9, 5, 11, 3, 14, 4]))
-    r = pt.analyse([P(f"/tmp/{i}.jpg", f"f{i}") for i in range(7)])
+    pt = PhotoThemes(D, FakeEncoder([0, 9, 5, 11, 3, 14, 4, 7, 19]))
+    r = pt.analyse([P(f"/tmp/{i}.jpg", f"f{i}") for i in range(9)])
     names = {x["cluster_id"]: x["theme"] for x in r["photos"]}
     assert names[0] == names[9] == "Pools" and names[5] == names[11] == "Bedroom" and names[3] == names[14] == "Selfie"
-    assert names[4] == "Entrance"
-    assert abs(sum(t["share"] for t in r["themes"]) - 1) < 1e-3 and r["n_photos"] == 7
+    assert names[4] == "Garden / Villa Grounds"
+    assert names[7] == names[19] == "Food and Beverages"  # cluster 19 (minuman) digabung ke makanan
+    assert abs(sum(t["share"] for t in r["themes"]) - 1) < 1e-3 and r["n_photos"] == 9
 
 
 def test_theme_name_override():
@@ -137,7 +138,7 @@ def test_correction_validation(mal_client):
 
 def test_meta_lists_theme_choices(mal_client):
     ch = mal_client.get("/meta").json()["photo_themes"]
-    assert len(ch) == 17 and {"id": 5, "name": "Bedroom", "is_misc": False} in ch
+    assert len(ch) == 16 and {"id": 5, "name": "Bedroom", "is_misc": False} in ch
 
 
 def test_text_only_single_paragraph_via_api(mal_client):

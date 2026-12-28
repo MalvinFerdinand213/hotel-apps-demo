@@ -100,5 +100,5 @@ def test_photos_endpoint_503_includes_choices_for_manual_pick():
     c = photo_client()
     r = c.post("/photos", files=[("photos", ("a.png", png(), "image/png"))])
     e = r.json()["error"]
-    assert r.status_code == 503 and e["code"] == "photo_model_unavailable" and len(e["detail"]["choices"]) == 17 and e["detail"]["manual"] is True
+    assert r.status_code == 503 and e["code"] == "photo_model_unavailable" and len(e["detail"]["choices"]) == 16 and e["detail"]["manual"] is True
     assert "CUDA" not in r.text

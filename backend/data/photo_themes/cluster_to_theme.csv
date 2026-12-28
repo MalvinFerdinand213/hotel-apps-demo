@@ -3,7 +3,7 @@ cluster_id,merged_theme_id,merged_theme,is_misc
 1,1,Bathroom,False
 2,2,Beach,False
 3,3,Selfie,True
-4,4,Entrance,False
+4,4,Garden / Villa Grounds,False
 5,5,Bedroom,False
 6,6,Landscape View,False
 7,7,Food and Beverages,False
@@ -17,5 +17,5 @@ cluster_id,merged_theme_id,merged_theme,is_misc
 15,12,City View,False
 16,13,Nature,False
 17,14,Parking / Front View,False
-18,15,Balcony,False
-19,16,Drinks and Beverage Facility,True
+18,15,Bungalow / Villa Interior,False
+19,7,Food and Beverages,False

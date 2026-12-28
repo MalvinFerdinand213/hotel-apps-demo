@@ -17,7 +17,7 @@ SINGLE = [
     ("Hotelnya biasa saja, tidak bersih tapi tidak kotor juga. Lumayan untuk harga segitu, sarapan standar.", 3, "jakarta"),
     ("zzz qqq", 3, "all"),
     ("Kamarnya bersih dan luas, stafnya ramah sekali. Sarapan enak.", 3, "bali", [0, 0, 5, 9, 1]),
-    ("Kamar kotor, bau apek, stafnya jutek. Harga mahal.", 2, "jakarta", [8, 8, 16, 4]),
+    ("Kamar kotor, bau apek, stafnya jutek. Harga mahal.", 2, "jakarta", [8, 8, 15, 4]),
     ("zzz qqq", 3, "all", [0, 1, 2]),
     ("zzz qqq", 3, "all", [7]),
     ("Hotelnya biasa saja.", 4, "all", [3, 3, 3, 3, 3, 3]),
