@@ -22,7 +22,10 @@ from starlette.middleware import Middleware
 from starlette.middleware.cors import CORSMiddleware
 from starlette.requests import Request
 from starlette.responses import JSONResponse
-from starlette.routing import Route
+from pathlib import Path
+
+from starlette.routing import Mount, Route
+from starlette.staticfiles import StaticFiles
 
 from .adapters import load_adapter
 from .config import Settings
@@ -190,7 +193,8 @@ def create_app(settings: Settings | None = None, adapter=None, photo_analyzer=No
 
     app = Starlette(
         routes=[Route("/health", health), Route("/meta", get_meta), Route("/profile", profile, methods=["POST"]), Route("/photos", photos_route, methods=["POST"]),
-                Route("/jobs/{job_id}", job)],
+                Route("/jobs/{job_id}", job)]
+               + ([Mount("/", app=StaticFiles(directory=s.static_dir, html=True), name="web")] if Path(s.static_dir, "index.html").is_file() else []),
         middleware=[Middleware(CORSMiddleware, allow_origins=list(s.allowed_origins), allow_methods=["GET", "POST", "OPTIONS"],
                                allow_headers=["*"], expose_headers=["X-Request-ID", "Retry-After"], max_age=600)],
         exception_handlers={ApiError: api_error, HTTPException: http_error, Exception: crash},

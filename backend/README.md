@@ -114,3 +114,9 @@ if (!r.ok) throw new Error(data.message || data.code);
 ```
 
 Catatan: front end sekarang menghitung di browser (`profile.js`). Menyambung ke backend berarti mengganti `Profile.profileText(...)` dengan `fetch` di atas dan menyesuaikan `renderResults` ke bentuk kontrak.
+
+## Satu alamat untuk semuanya (tanpa Vercel)
+Kalau folder `static/` berisi `index.html`, backend ikut menyajikan halaman webnya di `/`, jadi frontend dan API satu alamat (tanpa CORS).
+- Isi `static/` dengan `python scripts/sync_frontend.py /jalan/ke/hotel-demo-apps-type-2/public`. Skrip membuang model foto di browser (±180 MB), mengganti alamat API jadi `"same"`, dan memperbaiki teks yang menyebut cadangan di browser.
+- `Dockerfile` sudah menyalin `static/`. Deploy tinggal satu layanan, misalnya Cloud Run: `gcloud run deploy profil-hotel --source backend --region asia-southeast1 --memory 2Gi --cpu 2 --max-instances 1 --allow-unauthenticated`.
+- Kalau frontend berubah, jalankan lagi skrip itu lalu commit `static/`.

@@ -19,6 +19,7 @@ class Settings:
     photos_enabled: bool = False                  # tahap awal: hanya teks. Aktifkan (PHOTOS_ENABLED=1) setelah model foto ada
     max_reviews: int = 1000
     max_text_chars: int = 3000                    # teks lebih panjang dipotong
+    static_dir: str = "static"                     # kalau ada, halaman web ikut disajikan dari sini (satu alamat untuk semuanya)
     photo_data_dir: str = "data/photo_themes"      # centroid + pemetaan tema foto dari pipeline temanmu
     max_photos: int = 60
     max_photo_bytes: int = 5 * 1024 * 1024        # per foto
@@ -47,6 +48,7 @@ class Settings:
             max_reviews=_int("MAX_REVIEWS", cls.max_reviews),
             max_text_chars=_int("MAX_TEXT_CHARS", cls.max_text_chars),
             photo_data_dir=os.getenv("PHOTO_DATA_DIR", cls.photo_data_dir),
+            static_dir=os.getenv("STATIC_DIR", cls.static_dir),
             max_photos=_int("MAX_PHOTOS", cls.max_photos),
             max_photo_bytes=_int("MAX_PHOTO_BYTES", cls.max_photo_bytes),
             max_total_photo_bytes=_int("MAX_TOTAL_PHOTO_BYTES", cls.max_total_photo_bytes),

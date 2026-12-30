@@ -14,6 +14,7 @@ RUN if [ "$WITH_PHOTO_MODEL" = "1" ]; then \
 COPY app ./app
 COPY schema ./schema
 COPY data ./data
+COPY static ./static
 ENV PORT=7860 PHOTOS_ENABLED=1 MODEL_ADAPTER=app.adapters.mal_text_model FALLBACK_ADAPTER=app.adapters.mal_text_model
 EXPOSE 7860
 CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT}"]
